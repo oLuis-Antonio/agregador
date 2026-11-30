@@ -12,6 +12,16 @@
       "siteUrl": "https://averdade.org.br/",
       "articles": [
         {
+          "id": "https://averdade.org.br/?p=63487",
+          "author": "Redação SP",
+          "description": "No estado de São Paulo, nos últimos anos, a Secretaria da Educação (SEDUC) tem buscado cercar as eleições de agremiações. Mas como nem tudo são flores, existem interesses da SEDUC e do governo que estão em conflito com os secundaristas. Lucas Roseno | São Paulo JUVENTUDE – No ano de 2026 a direção da escola […]",
+          "link": "https://averdade.org.br/2026/11/estudantes-combatem-controle-de-gremios-em-sao-paulo/",
+          "publishedOn": "2026-11-30T01:18:50.000Z",
+          "wordCount": 7715,
+          "title": "Estudantes combatem controle de grêmios em São Paulo",
+          "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/06/DSC_3791.jpg"
+        },
+        {
           "id": "https://averdade.org.br/?p=63538",
           "author": "Leonardo de Paula",
           "description": "Mesmo com alta de 31,89% nos casos de violência doméstica na cidade, a gestão municipal decidiu fechar o único abrigo municipal sigiloso em 31 de dezembro de 2026, reduzindo drasticamente as vagas de proteção. Alessandra Moreira e Silvia Amaro | Alto Tietê Mulheres – Ter pela primeira vez, uma mulher à frente da Prefeitura e […]",
@@ -100,16 +110,6 @@
           "wordCount": 7538,
           "title": "95 anos de Manoel Aleixo, herói negro do socialismo",
           "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/11/P4-Jorge-Ferreira.jpg"
-        },
-        {
-          "id": "https://averdade.org.br/?p=63496",
-          "author": "Jesse Lisboa",
-          "description": "A Frente Negra Revolucionária (FNR) defende a mobilização nas ruas contra o racismo, a violência e para conter o avanço da extrema-direita no Brasil. Frente Negra Revolucionária (FNR) BRASIL – O Dia da Consciência Negra, 20 de Novembro, feriado tornado oficial em 2023, celebra a luta e a imortalidade do líder do Quilombo dos Palmares, […]",
-          "link": "https://averdade.org.br/2026/11/o-dia-20-de-novembro-e-a-luta-antirracista/",
-          "publishedOn": "2026-11-27T22:46:47.000Z",
-          "wordCount": 7493,
-          "title": "O Dia 20 de Novembro e a luta antirracista",
-          "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/11/P.-4-ISABELLA-TANAJURA-1-683x1024.png"
         }
       ]
     },
@@ -118,6 +118,16 @@
       "feedUrl": "https://www.opiniaosocialista.com.br/feed",
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
+        {
+          "id": "6b0cb246b79e7a48925f7284",
+          "author": "Redação",
+          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
+          "link": "https://opiniaosocialista.com.br/escolha-de-trabuco-revela-muito-sobre-o-governo-lula/",
+          "publishedOn": "2026-11-29T23:17:24.000Z",
+          "wordCount": 451,
+          "title": "Escolha de Trabuco revela muito sobre o governo Lula",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
+        },
         {
           "id": "6b0a2a38b79e7a48925f7265",
           "author": "Roberto Aguiar",
@@ -144,7 +154,7 @@
           "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
           "link": "https://opiniaosocialista.com.br/o-que-ninguem-te-contou-sobre-a-aprovacao-do-ajuste-fiscal-ep-26/",
           "publishedOn": "2026-11-27T16:51:34.000Z",
-          "wordCount": 464,
+          "wordCount": 456,
           "title": "O que ninguém te contou sobre a APROVAÇÃO do AJUSTE FISCAL - EP #26",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
         },
@@ -187,26 +197,6 @@
           "wordCount": 1325,
           "title": "O combate à violência contra as mulheres é uma luta de todos os dias",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/11/Mulheres-em-Resist--ncia-Coletiva.webp"
-        },
-        {
-          "id": "6b0719c1b79e7a48925f7136",
-          "author": "LIT-QI",
-          "description": "A opressão das mulheres é uma questão central na luta contra o capitalismo e suas desigualdades estruturais",
-          "link": "https://opiniaosocialista.com.br/25n-nem-uma-mulher-a-menos-contra-a-violencia-machista-a-opressao-e-a-exploracao/",
-          "publishedOn": "2026-11-25T17:43:41.000Z",
-          "wordCount": 2031,
-          "title": "25N: Nem uma mulher a menos! Contra a violência machista, a opressão e a exploração!",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/11/25novembro.webp"
-        },
-        {
-          "id": "6b06e513b79e7a48925f710f",
-          "author": "PSTU-SC",
-          "description": "O prazo para a saída dita voluntária venceu em 9 de novembro. A ordem judicial escala PM, Polícia Federal e PRF para tirar famílias Laklãnõ-Xokleng e Kaingang de seu território ancestral. Em jogo, uma pergunta que interessa a todo trabalhador: de quem é a terra?",
-          "link": "https://opiniaosocialista.com.br/retomada-jug-og-pan-txi-sob-ameaca-em-tres-barras-sc-o-lucro-do-pinus-contra-a-vida-indigena/",
-          "publishedOn": "2026-11-25T13:46:17.000Z",
-          "wordCount": 2696,
-          "title": "Retomada Jug Óg Pãn Txi sob ameaça: em Três Barras (SC), o lucro do pinus contra a vida indígena",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/11/indigenas_sc.webp"
         }
       ]
     },
@@ -374,26 +364,6 @@
           "wordCount": null,
           "title": "O fim da escala 6x1 é uma vitória que revela a força social para enfrentar o bolsonarismo",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Saude-indigena-teve-apenas-2-de-aumento-no-seu-orcamento-desde-2014-e-pode-ser-afetada-por-cortes",
-          "author": "Redação",
-          "description": "O orçamento destinado à saúde indígena no Brasil permaneceu praticamente estagnado, em termos reais, ao longo da última década. Entre 2014 e 2026, a verba da Secretaria de Saúde Indígena (Sesai), vinculada ao Ministério da Saúde, teve um aumento de apenas 2,34%, considerando a correção monetária pelo Índice Geral de Preços – Mercado (IGP-M). O cenário de subfinanciamento histórico pode se agravar com as novas medidas de ajuste fiscal sancionadas ontem (24) pelo presidente Lula.\n25-11-2026\n\n/ Povos indígenas, Ajustes Fiscais, Indígenas, Incêndio, Pará, Governo Lula, Arcabouço Fiscal, ajuste fiscal",
-          "link": "https://www.esquerdadiario.com.br/Saude-indigena-teve-apenas-2-de-aumento-no-seu-orcamento-desde-2014-e-pode-ser-afetada-por-cortes",
-          "publishedOn": "2026-11-25T17:04:09.000Z",
-          "wordCount": null,
-          "title": "Saúde indígena teve apenas 2% de aumento no seu orçamento desde 2014 e pode ser afetada por cortes do governo Lula",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/80-das-mulheres-negras-dependem-do-SUS-atacado-pelo-ajuste-fiscal-do-governo-Lula",
-          "author": "Redação",
-          "description": "Diversos estudos apontam que é a população negra, em especial as mulheres, a que mais depende do SUS para o tratamento de doenças e para cuidados da gestação. O SUS teve cerca de R$10 bilhões cortados com o ajuste fiscal sancionado por Lula nesta terça-feira, 24, após aprovação no Congresso com apoio do PL, de Flávio Bolsonaro, e de vários partidos da direita.\n25-11-2026\n\n/ Política, Luta Antirracista, Ajustes Fiscais, Racismo, Quilombo Vermelho, SUS, Governo Lula, ajuste fiscal",
-          "link": "https://www.esquerdadiario.com.br/80-das-mulheres-negras-dependem-do-SUS-atacado-pelo-ajuste-fiscal-do-governo-Lula",
-          "publishedOn": "2026-11-25T14:41:15.000Z",
-          "wordCount": null,
-          "title": "80% das mulheres negras dependem do SUS, atacado pelo ajuste fiscal do governo Lula",
-          "imageUrl": null
         }
       ]
     },
@@ -463,16 +433,6 @@
           "wordCount": 7101,
           "title": "O sonho salvadorenho de Sérgio Moro",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/11/sergio-moro-ao-microfone.jpg.webp"
-        },
-        {
-          "id": "https://ponte.org/?p=164860",
-          "author": "Mariana Rosetti",
-          "description": "Entre janeiro de 2024 e agosto de 2026, 113 dos 261 feminicídios registrados no estado receberam essas classificação. Especialistas alertam que termos como \"passional\" e \"ciúmes\" reforçam a culpabilização das vítimas e contrariam diretrizes nacionais de investigação\nO conteúdo 43% dos feminicídios registrados no Paraná aparecem como ‘passionais’ em base oficial Pode ser acessado em Ponte Jornalismo.",
-          "link": "https://ponte.org/feminicidios-classificados-como-passionais-no-parana/",
-          "publishedOn": "2026-11-25T14:49:52.000Z",
-          "wordCount": 7905,
-          "title": "43% dos feminicídios registrados no Paraná aparecem como ‘passionais’ em base oficial",
-          "imageUrl": "https://ponte.org/wp-content/uploads/2026/11/ato-contra-feminicidio-mariana-rosetti-ponte-scaled.webp"
         }
       ]
     },
@@ -510,16 +470,6 @@
           "wordCount": 5343,
           "title": "Meir Margalit, historiador israelense: “se seguirmos nesse caminho, em dez anos Israel sucumbirá”",
           "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/11/israel.webp"
-        },
-        {
-          "id": "https://revistaopera.operamundi.uol.com.br/?p=74998",
-          "author": "Agência Pública",
-          "description": "m esquema de grilagem no sul do Piauí sem veredito na Justiça estadual há mais de dez anos, um megaprojeto de papel e celulose que permitiu a chegada do agronegócio da soja no leste do Maranhão e, com ele, ameaças contra quilombolas e o desmatamento de uma área do tamanho do Distrito Federal, mas de Cerrado nativo, no oeste […]",
-          "link": "https://revistaopera.operamundi.uol.com.br/2026/11/25/grileiros-ja-tomaram-area-do-tamanho-da-irlanda-no-matopiba-denuncia-estudo/",
-          "publishedOn": "2026-11-25T15:53:10.000Z",
-          "wordCount": 3276,
-          "title": "Grileiros já tomaram área do tamanho da Irlanda no Matopiba, denuncia estudo",
-          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/11/matopiba.jpg"
         }
       ]
     },
@@ -529,13 +479,73 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
+          "id": "https://operamundi.uol.com.br/?p=273144",
+          "author": "Rocio Paik",
+          "description": "Promotores militares israelenses declararam no domingo (29/11) que pretendem apresentar uma denúncia para aplicar a pena de morte a um palestino mantido preso pelo regime sionista. O exército fala em indiciar Qadri Samara, acusado pelas autoridades de Tel Aviv de ter supostamente matado a tiros o colono israelense Netanel Shukrun, perto de um assentamento ilegal […]\nO post Pela primeira vez, Israel pretende aplicar pena de morte a palestino sob nova lei  apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/israel-x-palestina/pela-primeira-vez-israel-pretende-aplicar-pena-de-morte-a-palestino-sob-nova-lei/",
+          "publishedOn": "2026-11-30T06:10:51.000Z",
+          "wordCount": 3830,
+          "title": "Pela primeira vez, Israel pretende aplicar pena de morte a palestino sob nova lei",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/glmissywoaaavyv.jpeg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273132",
+          "author": "Rocio Paik",
+          "description": "O diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom, fez um apelo aos Estados Unidos para que suspendam sanções à Cuba. Ele chegou ao país no dia 23 para avaliar a situação sanitária do país. “Acabei de retornar de Cuba e fiquei triste com o que vi. Corredores de hospitais cheios de mãozinhas cheias […]\nO post Diretor da OMS faz apelo por fim de sanções dos EUA a Cuba apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/diretor-da-oms-faz-apelo-por-fim-de-sancoes-dos-eua-a-cuba/",
+          "publishedOn": "2026-11-30T05:00:20.000Z",
+          "wordCount": 3993,
+          "title": "Diretor da OMS faz apelo por fim de sanções dos EUA a Cuba",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/fotos-tedros-c10ea564.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273141",
+          "author": "Rocio Paik",
+          "description": "O líder norte-coreano Kim Jong Un fará “em breve” uma visita de Estado à China a convite do presidente Xi Jinping, confirmou a agência estatal KCNA nesta segunda-feira (30/11), sem fornecer detalhes adicionais. Por sua vez, a chinesa Xinhua endossou a informação citando o anúncio feito pelo porta-voz do Departamento Internacional do Comitê Central do […]\nO post Kim Jong Un visita China ‘em breve’ a convite de Xi Jinping apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/asia/kim-jong-un-visita-china-em-breve-a-convite-de-xi-jinping/",
+          "publishedOn": "2026-11-30T03:50:50.000Z",
+          "wordCount": 4299,
+          "title": "Kim Jong Un visita China ‘em breve’ a convite de Xi Jinping",
+          "imageUrl": null
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273135",
+          "author": "Rocio Paik",
+          "description": "O presidente dos Estados Unidos, Donald Trump, comemorou a derrota do primeiro-ministro socialista da Espanha, Pedro Sánchez, nas eleições legislativas realizadas neste domingo (29/11). O vencedor do pleito foi o candidato conservador Alberto Núñez Feijóo, líder do Partido Popular (PP), que deverá governar com o apoio da extrema direita do partido VOX, de Santiago Abascal. […]\nO post Trump diz que Sánchez fez um ‘trabalho péssimo’ e ‘merecia perder’ eleição na Espanha apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/estados-unidos/trump-diz-que-sanchez-fez-um-trabalho-pessimo-na-espanha-e-merecia-perder-eleicao/",
+          "publishedOn": "2026-11-30T02:40:25.000Z",
+          "wordCount": 3969,
+          "title": "Trump diz que Sánchez fez um ‘trabalho péssimo’ e ‘merecia perder’ eleição na Espanha",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/55671522651_8397b93fca_k.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273129",
+          "author": "Rocio Paik",
+          "description": "O Ministério das Relações Exteriores de Israel anunciou neste domingo (29/11) que o governo aprovou o destacamento piloto da Força Internacional de Estabilização (ISF, na sigla em inglês), que é apoiada pelos Estados Unidos, para preparar o cenário pós-guerra na Faixa de Gaza. De acordo com o comunicado publicado pela plataforma X, a pasta esclareceu […]\nO post Israel aprova ‘destacamento piloto’ de forças estrangeiras em Gaza para ‘desarmar Hamas’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/israel-x-palestina/israel-aprova-destacamento-piloto-de-forcas-estrangeiras-em-gaza-para-desarmar-hamas/",
+          "publishedOn": "2026-11-30T01:40:03.000Z",
+          "wordCount": 4161,
+          "title": "Israel aprova ‘destacamento piloto’ de forças estrangeiras em Gaza para ‘desarmar Hamas’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/damage_in_gaza_strip_during_the_october_2023_-_29-2.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273126",
+          "author": "Rocio Paik",
+          "description": "O atual primeiro-ministro e líder do Partido Socialista Operário Espanhol (PSOE), Pedro Sánchez, reconheceu a vitória do Partido Popular (PP), de direita, que, junto com Vox, garantiu maioria absoluta no Parlamento da Espanha nas eleições gerais antecipadas realizadas neste domingo (29/11). “Não é o resultado que esperávamos. Esta noite é triste para o nosso país”, […]\nO post Sánchez reconhece vitória da direita e promete combater retrocessos: ‘quando ligarem a motosserra, vamos enfrentá-los’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/sanchez-reconhece-vitoria-da-direita-e-promete-combater-politicas-de-restricao/",
+          "publishedOn": "2026-11-30T00:27:03.000Z",
+          "wordCount": 4146,
+          "title": "Sánchez reconhece vitória da direita e promete combater retrocessos: ‘quando ligarem a motosserra, vamos enfrentá-los’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/captura-de-tela-2026-11-29-211840.png"
+        },
+        {
           "id": "https://operamundi.uol.com.br/?p=273110",
           "author": "Tabitha Ramalho",
-          "description": "O Partido Popular de direita (PP), do conservador Alberto Núñez Feijóo, venceu as eleições da Espanha, mas precisa do apoio da extrema direita Vox para governar com maioria. O cenário é a partir da boca de urna divulgada pela Televisão Nacional Espanhola (TVE), realizada pela Sigma Dos. A pesquisa dá 32% dos votos ao Partido […]\nO post Boca de urna aponta vitória da direita na Espanha, mas precisa da extrema direita para formar governo apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/boca-de-urna-aponta-vitoria-da-direita-na-espanha/",
+          "description": "A direita volta a governar na Espanha. O ganhador das eleições neste domingo (29/11) foi o candidato conservador Alberto Núñez Feijóo, líder do Partido Popular (PP), que terá que governar com o apoio da extrema direita do partido VOX, de Santiago Abascal. Com quase 100% das urnas apuradas, o PP conseguiu 32% dos votos, enquanto […]\nO post Direita vence na Espanha e pode governar com ultradireita após oito anos de Sánchez apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/direita-vence-na-espanha-e-pode-governar-com-ultradireita-apos-oito-anos-de-sanchez/",
           "publishedOn": "2026-11-29T19:04:25.000Z",
-          "wordCount": 5094,
-          "title": "Boca de urna aponta vitória da direita na Espanha, mas precisa da extrema direita para formar governo",
+          "wordCount": 5584,
+          "title": "Direita vence na Espanha e pode governar com ultradireita após oito anos de Sánchez",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/copia-de-nao-deletar-fotos-pb-breno-redacao-2.png"
         },
         {
@@ -544,7 +554,7 @@
           "description": "A decoração de Natal da Prefeitura de São Paulo, alvo de críticas e de pedidos de investigação por parlamentares, custou R$ 13,6 milhões aos cofres públicos, com determinados objetos alugados por R$ 47,5 mil, como a caixa postal do Papai Noel, e por R$ 11,6 mil, como os pinheiros artificiais. As informações foram divulgadas pelo […]\nO post Custos com decoração de Natal da Prefeitura de SP ultrapassam R$ 13 milhões e viram alvo de investigação apareceu primeiro em Opera Mundi.",
           "link": "https://operamundi.uol.com.br/brasil/custos-com-decoracao-de-natal-da-prefeitura-de-sp-ultrapassam-r-13-milhoes-e-viram-alvo-de-investigacao/",
           "publishedOn": "2026-11-29T19:00:55.000Z",
-          "wordCount": 4780,
+          "wordCount": 4773,
           "title": "Custos com decoração de Natal da Prefeitura de SP ultrapassam R$ 13 milhões e viram alvo de investigação",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/dec-natal-sp-1-1024x683.jpeg.webp"
         },
@@ -554,7 +564,7 @@
           "description": "O presidente Luiz Inácio Lula da Silva disse, neste domingo (29/11), que o quarto mandato presidencial será o “mandato de sua vida” com o objetivo de garantir crescimento econômico contínuo do país, sem retrocessos. “Eu estou predestinado a fazer esse país crescer […]. O Brasil tem 16,7% de investimento do PIB [Produto Interno Bruto] no […]\nO post Após críticas de ajuste fiscal, Lula diz que continuará a investir em educação no quarto mandato apareceu primeiro em Opera Mundi.",
           "link": "https://operamundi.uol.com.br/brasil/apos-criticas-de-ajuste-fiscal-lula-diz-que-continuara-a-investir-em-educacao-no-quarto-mandato/",
           "publishedOn": "2026-11-29T18:00:25.000Z",
-          "wordCount": 4226,
+          "wordCount": 4219,
           "title": "Após críticas de ajuste fiscal, Lula diz que continuará a investir em educação no quarto mandato",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/pzzb1795.jpg"
         },
@@ -564,69 +574,9 @@
           "description": "A intensificação do regime de apartheid e a violência do genocídio, propagados por Israel nos últimos três anos, superaram a marca de 74 mil mortes desde outubro de 2023 apenas na Faixa de Gaza, segundo dados do Ministério da Saúde local. Ao mesmo tempo, membros do movimento BDS (Boicoites, Desinvestimentos e Sanções) avaliam que o […]\nO post Com mais de 74 mil mortos em Gaza, movimento BDS aponta isolamento inédito de Israel e avanço da solidariedade global apareceu primeiro em Opera Mundi.",
           "link": "https://operamundi.uol.com.br/israel-x-palestina/com-mais-de-74-mil-mortos-em-gaza-movimento-bds-aponta-isolamento-inedito-de-israel-e-avanco-da-solidariedade-global/",
           "publishedOn": "2026-11-29T17:00:50.000Z",
-          "wordCount": 5566,
+          "wordCount": 5559,
           "title": "Com mais de 74 mil mortos em Gaza, movimento BDS aponta isolamento inédito de Israel e avanço da solidariedade global",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/07/israel-palestina.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273098",
-          "author": "Tabitha Ramalho",
-          "description": "Gadi Eisenkot, líder do partido Yashar, decidiu prosseguir com os esforços para formar um governo com os partidos de seu bloco. Ele deixou a porta aberta para a entrada do Likud, do primeiro-ministro Benjamin Netanyahu, em um momento posterior, disseram fontes familiarizadas com as negociações ao jornal israelense Haaretz. Uma fonte ligada ao Yashar acrescentou […]\nO post Eisenkot recusa governo de unidade com Netanyahu após reunião em Israel apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/israel/eisenkot-recusa-governo-de-unidade-com-netanyahu-apos-reuniao-em-israel/",
-          "publishedOn": "2026-11-29T15:55:15.000Z",
-          "wordCount": 4387,
-          "title": "Eisenkot recusa governo de unidade com Netanyahu após reunião em Israel",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/copia-de-nao-deletar-fotos-pb-breno-redacao-1-1.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273096",
-          "author": "Tabitha Ramalho",
-          "description": "A Relatora Especial da ONU para os territórios palestinos ocupados, Francesca Albanese, desembarcou neste sábado (28/11) na capital mexicana, onde dezenas de ativistas a receberam no Aeroporto Internacional da Cidade do México. Sua chegada pôs fim a uma situação tensa com a Costa Rica, cujo governo havia negado sua entrada e a acusado de ter […]\nO post Albanese chega ao México após ser barrada na Costa Rica e denuncia ‘tratamento repugnante’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/albanese-chega-ao-mexico-apos-ser-barrada-na-costa-rica-e-denuncia-tratamento-repugnante/",
-          "publishedOn": "2026-11-29T15:00:40.000Z",
-          "wordCount": 4056,
-          "title": "Albanese chega ao México após ser barrada na Costa Rica e denuncia ‘tratamento repugnante’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2025/11/albanese.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273093",
-          "author": "Tabitha Ramalho",
-          "description": "O vice-presidente Geraldo Alckmin aceitou o convite do presidente Luiz Inácio Lula da Silva para comandar o Ministério da Segurança Pública. A decisão foi tomada neste sábado (28/11), após uma conversa reservada entre os dois. O anúncio oficial deve ocorrer na próxima semana, junto com a nomeação de Camilo Santana para a Casa Civil. Alckmin […]\nO post Alckmin deve assumir Ministério da Segurança Pública, diz jornal apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/alckmin-deve-assumir-ministerio-da-seguranca-publica-diz-jornal/",
-          "publishedOn": "2026-11-29T14:10:59.000Z",
-          "wordCount": 4283,
-          "title": "Alckmin deve assumir Ministério da Segurança Pública, diz jornal",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2025/11/fiscalismo.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273091",
-          "author": "Tabitha Ramalho",
-          "description": "Mobilizações reuniram cerca de 44 mil pessoas em diversas cidades francesas neste sábado (28/11), segundo o Ministério do Interior. Os atos, organizados logo após o Dia Internacional de Luta contra a Violência contra as Mulheres, ocorreram em meio a uma onda de mobilizações sociais no país, marcada por protestos contra o alto custo de vida […]\nO post Milhares voltam às ruas na França em protestos contra violência de gênero e alta do custo de vida apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/milhares-voltam-as-ruas-na-franca-em-protestos-contra-violencia-de-genero-e-alta-do-custo-de-vida/",
-          "publishedOn": "2026-11-29T13:48:39.000Z",
-          "wordCount": 4068,
-          "title": "Milhares voltam às ruas na França em protestos contra violência de gênero e alta do custo de vida",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/franca-1.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273084",
-          "author": "Fernanda Oliveira",
-          "description": "A Espanha vai às urnas neste domingo (29/11) para escolher os representantes do Congresso, que terão a responsabilidade de definir o próximo primeiro-ministro ou garantir a continuidade de Pedro Sánchez no cargo. As eleições foram antecipadas diante do cenário de crise habitacional, alto custo de vida e desafios relacionados à questão migratória. Pressionado e desgastado […]\nO post Eleições espanholas colocam continuidade de Sánchez à prova diante do avanço da direita apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/eleicoes-espanholas-colocam-continuidade-de-sanchez-a-prova-diante-do-avanco-da-direita/",
-          "publishedOn": "2026-11-29T10:00:40.000Z",
-          "wordCount": 4845,
-          "title": "Eleições espanholas colocam continuidade de Sánchez à prova diante do avanço da direita",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/copia-de-nao-deletar-fotos-pb-breno-redacao-1.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273086",
-          "author": "Tabitha Ramalho",
-          "description": "Mais de 13,8 milhões de equatorianos são convocados às urnas neste domingo (29/11) para participar das eleições locais e das eleições para o Conselho de Participação Cidadã e Controle Social (CPCCS). No dia da eleição, segundo dados do Conselho Nacional Eleitoral (CNE), os eleitores elegerão 23 prefeitos e vice-prefeitos provinciais, 222 prefeitos municipais, 909 vereadores, […]\nO post Eleições locais no Equador: o que está em jogo para governo Noboa apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/eleicoes-locais-no-equador-o-que-esta-em-jogo-para-governo-noboa/",
-          "publishedOn": "2026-11-28T18:41:33.000Z",
-          "wordCount": 5602,
-          "title": "Eleições locais no Equador: o que está em jogo para governo Noboa",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/hxlr515xyaalwe7.png"
         }
       ]
     },
@@ -780,7 +730,7 @@
           "description": "Nova tecnologia não substitui a inteligência humana – mas assume tarefas cognitivas – e as automatiza e acelera ao máximo. Reorganizará as sociedades: para a igualdade e vidas dignas, ou a servidão? Como o Brasil participará desta disputa?\nThe post A grande batalha pelos sentidos da IA appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/a-grande-batalha-pelos-sentidos-da-ia/",
           "publishedOn": "2026-11-27T21:32:03.000Z",
-          "wordCount": 4423,
+          "wordCount": 4420,
           "title": "A grande batalha pelos sentidos da IA",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/0f253298-ee38-485c-9ffc-277048e989f2-1.jpg"
         },
@@ -790,7 +740,7 @@
           "description": "Das sociedades ancestrais aos ideais anarquistas e socialistas, elas bebem em experiências históricas de partilha do poder. Hoje, dois modelos de governança mostram como podem ser laboratórios vivos de autonomia, cooperação e descentralização política\nThe post Ecovilas: a arte de compartilhar o poder appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/terraeantropoceno/ecovilas-a-arte-de-compartilhar-o-poder/",
           "publishedOn": "2026-11-27T20:48:26.000Z",
-          "wordCount": 5343,
+          "wordCount": 5346,
           "title": "Ecovilas: a arte de compartilhar o poder",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/4922833524486770133.jpg"
         },
@@ -800,7 +750,7 @@
           "description": "Além da precarização, governo impõe a professores nova plataforma de avaliação agressiva de desempenho. Na disputa por vagas temporárias, serão submetidos a um “reality show” humilhante, em tendência de submissão letal do ensino público a empresas privadas\nThe post Os rituais de sofrimento da educação paulista appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/os-rituais-de-sofrimento-da-educacao-paulista/",
           "publishedOn": "2026-11-27T19:55:13.000Z",
-          "wordCount": 4791,
+          "wordCount": 4780,
           "title": "Os rituais de sofrimento da educação paulista",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/4922833524486770126.jpg"
         },
@@ -830,7 +780,7 @@
           "description": "As Jornadas de Outubro são página virada? É hora de romper com Lula? Que papel desempenham lideranças como Jones Manoel? E, acima de tudo: como passar da denúncia do rentismo a um novo projeto para o país e o orçamento do Estado?\nThe post Cinco hipóteses sobre o “ajuste fiscal” e o futuro appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/cinco-hipoteses-sobre-o-ajuste-fiscal/",
           "publishedOn": "2026-11-26T22:25:27.000Z",
-          "wordCount": 6787,
+          "wordCount": 6784,
           "title": "Cinco hipóteses sobre o “ajuste fiscal” e o futuro",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/4918241697641204923.jpg"
         },
@@ -850,7 +800,7 @@
           "description": "Propostas para Lula 4. Caixa de livro em cada unidade do Minha Casa Minha Vida. Clube do livro nacional que fomente circuitos culturais. Novos centros de cultura: livrarias e sebos. Navios-bibliotecas na Amazônia. Literatura pode ser guia, régua e compasso para o futuro\nThe post Pode o livro semear outro Brasil? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/pode-o-livro-semear-outro-brasil/",
           "publishedOn": "2026-11-26T20:28:00.000Z",
-          "wordCount": 4343,
+          "wordCount": 4346,
           "title": "Pode o livro semear outro Brasil?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/photo_4918241697641204887_y.jpg"
         }
@@ -894,7 +844,7 @@
           "description": "\"Quero enterrar a operação que transforma uma contagem parcial — de cadeiras parlamentares ou de filiados — em retrato completo do poder e uma posição conjuntural em destino. A falta de maioria pode justificar um recuo, uma negociação, um compromisso, mas reconhecer a necessidade de negociar não dá licença para apresentar toda concessão como necessária. Tampouco autoriza encerrar a disputa quando se fecham as urnas. Se a mobilização só for bem-vinda nas campanhas eleitorais e diante de ameaças de impeachment, a esquerda passará os intervalos enfraquecendo a força à qual recorrerá na emergência seguinte.\"",
           "link": "https://blogdaboitempo.com.br/2026/11/29/a-teoria-pecuaria-da-correlacao-de-forcas/",
           "publishedOn": "2026-11-29T11:00:00.000Z",
-          "wordCount": 10683,
+          "wordCount": 10852,
           "title": "A teoria pecuária da correlação de forças",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/maioridade_12-11-26-4_0.jpg?fit=1200%2C792&ssl=1"
         },
@@ -904,7 +854,7 @@
           "description": "Neste 29 de novembro acontecem as eleições antecipadas na Espanha. Neste texto, Moisés Alves Soares faz um resgate histórico dos movimentos políticos que levaram a Espanha ao momento atual.",
           "link": "https://blogdaboitempo.com.br/2026/11/27/as-vidas-de-pedro-sanchez-e-a-esquerda-espanhola-para-entender-as-eleicoes-do-29n/",
           "publishedOn": "2026-11-27T18:27:34.000Z",
-          "wordCount": 9406,
+          "wordCount": 9576,
           "title": "As vidas de Pedro Sánchez e a esquerda espanhola: para entender as eleições do 29N",
           "imageUrl": "https://blogdaboitempo.com.br/wp-content/uploads/2026/11/imagem_materia.jpg"
         },
@@ -914,7 +864,7 @@
           "description": "Nas universidades, romper com a lógica do compadrio e da indicação por razões de filiação grupal é, por isso, parte fundamental da democratização universitária. Sem isso, a inclusão de novos sujeitos em estruturas que permanecem intocadas corre o risco de repetir o impasse que Florestan Fernandes apontava em 1968: transformações que não chegam à reconstrução interna da universidade.",
           "link": "https://blogdaboitempo.com.br/2026/11/27/os-herdeiros-da-catedra-um-desafio-para-a-universidade-publica/",
           "publishedOn": "2026-11-27T11:00:00.000Z",
-          "wordCount": 5682,
+          "wordCount": 5851,
           "title": "Os herdeiros da cátedra: um desafio para a universidade pública",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/1280px-universidade_federal_do_parana.jpg?fit=1200%2C839&ssl=1"
         },
@@ -947,16 +897,6 @@
           "wordCount": 5740,
           "title": "“Junhofobia”: o pânico governista frente à sombra de 2013",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/20062013-abr20062013pzb_7467_1.jpg?fit=1200%2C912&ssl=1"
-        },
-        {
-          "id": "http://blogdaboitempo.com.br/?p=68639",
-          "author": "Boitempo",
-          "description": "Confira as livrarias, de Norte a Sul do Brasil, que participam da ação comercial de final de ano da Boitempo e Boitatá. A promoção acontece a partir de quarta, 25 e vai até o domingo, dia 29. De norte a sul do país, mais de 50 livrarias em 15 estados terão uma seleção com livros com descontos a partir de 30%.",
-          "link": "https://blogdaboitempo.com.br/2026/11/25/acao-comercial-boitempo-e-boitata-em-todo-o-brasil-editoras-na-28a-festa-do-livro-da-usp/",
-          "publishedOn": "2026-11-25T15:00:00.000Z",
-          "wordCount": 4564,
-          "title": "Ação comercial Boitempo e Boitatá em todo o Brasil + Editoras na 28ª Festa do Livro da USP",
-          "imageUrl": "https://blogdaboitempo.com.br/wp-content/uploads/2026/11/banner-blog-descontos-usp-2026_01-1.jpg"
         }
       ]
     }
