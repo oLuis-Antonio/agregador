@@ -51,26 +51,6 @@
           "wordCount": 8260,
           "title": "Polícia de Tarcisio de Freitas ataca e tortura mulheres em São Paulo",
           "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/11/IMG_0938.jpg"
-        },
-        {
-          "id": "https://averdade.org.br/?p=63487",
-          "author": "Redação SP",
-          "description": "No estado de São Paulo, nos últimos anos, a Secretaria da Educação (SEDUC) tem buscado cercar as eleições de agremiações. Mas como nem tudo são flores, existem interesses da SEDUC e do governo que estão em conflito com os secundaristas. Lucas Roseno | São Paulo JUVENTUDE – No ano de 2026 a direção da escola […]",
-          "link": "https://averdade.org.br/2026/11/estudantes-combatem-controle-de-gremios-em-sao-paulo/",
-          "publishedOn": "2026-11-30T01:18:50.000Z",
-          "wordCount": 7780,
-          "title": "Estudantes combatem controle de grêmios em São Paulo",
-          "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/06/DSC_3791.jpg"
-        },
-        {
-          "id": "https://averdade.org.br/?p=63538",
-          "author": "Leonardo de Paula",
-          "description": "Mesmo com alta de 31,89% nos casos de violência doméstica na cidade, a gestão municipal decidiu fechar o único abrigo municipal sigiloso em 31 de dezembro de 2026, reduzindo drasticamente as vagas de proteção. Alessandra Moreira e Silvia Amaro | Alto Tietê Mulheres – Ter pela primeira vez, uma mulher à frente da Prefeitura e […]",
-          "link": "https://averdade.org.br/2026/11/prefeitura-de-mogi-das-cruzes-quer-fechar-abrigo-para-mulheres/",
-          "publishedOn": "2026-11-29T22:27:32.000Z",
-          "wordCount": 8131,
-          "title": "Prefeitura de Mogi das Cruzes quer fechar abrigo para mulheres",
-          "imageUrl": "https://averdade.org.br/wp-content/uploads/2021/09/e2e25b52-base-01-thumbnail-para-facebook.png"
         }
       ]
     },
@@ -80,12 +60,62 @@
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
         {
+          "id": "6b12db39b79e7a48925f7514",
+          "author": "Redação",
+          "description": "OS 720\n\n\nOS 720.pdf\n3 MB\n\n.a{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5px;}download-circle",
+          "link": "https://opiniaosocialista.com.br/edicao-720/",
+          "publishedOn": "2026-12-04T15:25:41.000Z",
+          "wordCount": 356,
+          "title": "Edição 720",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Pagina----o-Ed.-720.webp"
+        },
+        {
+          "id": "6b12ce05b79e7a48925f74f8",
+          "author": "Redação",
+          "description": "Fechamos esta edição logo após as eleições no Estado Espanhol, onde o partido de direita, Partido Popular (PP), impôs uma derrota ao Partido Socialista Operário (PSOE) do primeiro-ministro Pedro Sánchez, há oito anos no poder",
+          "link": "https://opiniaosocialista.com.br/as-ruas-nao-sao-o-problema-sao-a-solucao/",
+          "publishedOn": "2026-12-04T14:40:30.000Z",
+          "wordCount": 1376,
+          "title": "As ruas não são o problema, são a solução",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Protesto-em-Madri-contra-o-alto-custo-dos-alugueis--1-.webp"
+        },
+        {
+          "id": "6b12cbe6b79e7a48925f74d8",
+          "author": "Diego Cruz",
+          "description": "Lula nomeou seu vice-presidente, Geraldo Alckmin, para o recém-criado Ministério da Segurança Pública. A pasta é vista como uma resposta a um dos principais problemas apontados pela população e como uma espécie de vitrine para quem eventualmente",
+          "link": "https://opiniaosocialista.com.br/alckmin-um-politico-que-tracou-sua-trajetoria-com-o-sangue-de-jovens-pretos-estudantes-e-professores/",
+          "publishedOn": "2026-12-04T14:24:29.000Z",
+          "wordCount": 1278,
+          "title": "Alckmin: Um político que traçou sua trajetória com o sangue de jovens pretos, estudantes e professores",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/alckmin-e-lula.webp"
+        },
+        {
+          "id": "6b12c882b79e7a48925f74b1",
+          "author": "Redação",
+          "description": "No final de novembro, ocorreu o Comboio Internacional de Solidariedade à Ucrânia, reunindo sindicalistas e ativistas de diversos países. Nesta entrevista, André Bucaresky, o Buca, da Frente Nacional dos Petroleiros, Weller Gonçalves, presidente do Sindicato dos Metalúrgicos de São",
+          "link": "https://opiniaosocialista.com.br/na-ucrania-ha-uma-luta-por-libertacao-nacional-por-parte-do-povo-ucraniano-contra-a-agressao-russa/",
+          "publishedOn": "2026-12-04T14:12:33.000Z",
+          "wordCount": 2065,
+          "title": "“Na Ucrânia, há uma luta por libertação nacional por parte do povo ucraniano contra a agressão russa”",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/comboio-a-ucrania.webp"
+        },
+        {
+          "id": "6b12bce2b79e7a48925f7491",
+          "author": "Rose Colombo, de Porto Alegre (RS)",
+          "description": "Neste 4 de dezembro completa-se 25 anos que André Behle, da oposição do sindicato dos municipários de Porto Alegre, foi vítima de três tiros num atentado político",
+          "link": "https://opiniaosocialista.com.br/25-anos-do-atentado-contra-a-oposicao-no-simpa-precisamos-lembrar/",
+          "publishedOn": "2026-12-04T13:21:52.000Z",
+          "wordCount": 1346,
+          "title": "25 anos do atentado contra a oposição no Simpa: Precisamos lembrar!",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/WhatsApp-Image-2026-12-03-at-15.44.42.webp"
+        },
+        {
           "id": "6b121a26b79e7a48925f7471",
           "author": "Joana Salay",
           "description": "Circula nas redes uma fotografia de nossos camaradas do PSTU durante o comboio de solidariedade à Ucrânia. Há quem equipare a solidariedade aos trabalhadores ucranianos ao apoio à OTAN, ao governo Zelensky ou ao nazismo. Essas acusações não resistem a uma simples",
           "link": "https://opiniaosocialista.com.br/por-que-os-revolucionarios-devem-apoiar-a-resistencia-ucraniana/",
           "publishedOn": "2026-12-04T01:47:13.000Z",
-          "wordCount": 2245,
+          "wordCount": 2241,
           "title": "Por que os revolucionários devem apoiar a resistência ucraniana",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/Maidan.webp"
         },
@@ -95,7 +125,7 @@
           "description": "Lula venceu a eleição apoiado por milhões de jovens e trabalhadores no país que lutaram para derrotar Flávio Bolsonaro, seus ataques às liberdades democráticas e seu tesouraço. Agora começa a montar seu quarto governo.",
           "link": "https://opiniaosocialista.com.br/o-banqueiro-na-fazenda-e-a-politica-economica-do-governo-lula/",
           "publishedOn": "2026-12-03T23:47:46.000Z",
-          "wordCount": 2101,
+          "wordCount": 2099,
           "title": "O banqueiro na Fazenda e a política econômica do governo Lula",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Luiz-Carlos-Trabuco.webp"
         },
@@ -115,7 +145,7 @@
           "description": "Quinta paralisação em menos de seis meses expõe a crise do transporte público na capital amapaense",
           "link": "https://opiniaosocialista.com.br/rodoviarios-da-nova-macapa-estao-em-greve-para-exigir-salarios-e-direitos/",
           "publishedOn": "2026-12-03T23:03:15.000Z",
-          "wordCount": 1127,
+          "wordCount": 1143,
           "title": "Rodoviários da Nova Macapá estão em greve para exigir salários e direitos",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/greve-rodoviarios.webp"
         },
@@ -155,7 +185,7 @@
           "description": "Na montagem do quarto governo, representantes do grande capital e da velha política ganham lugar à mesa. Trabalhadores e movimentos sociais seguem esperando",
           "link": "https://opiniaosocialista.com.br/banqueiros-centrao-e-valdemar-a-fila-de-lula-tem-prioridades/",
           "publishedOn": "2026-12-03T17:20:23.000Z",
-          "wordCount": 2149,
+          "wordCount": 2147,
           "title": "Banqueiros, Centrão e Valdemar: a fila de Lula tem prioridades",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/pzzb8183-2.webp"
         },
@@ -178,26 +208,6 @@
           "wordCount": 4214,
           "title": "Prostituição, propriedade privada e emancipação das mulheres: uma análise materialista",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/11/Colagem-Vintage-de-Poder-e-Dinheiro.webp"
-        },
-        {
-          "id": "6b0da4b4b79e7a48925f729e",
-          "author": "Érika Andreassy",
-          "description": "Já não se trata para o grande empresariado apenas dialogar e buscar influenciar decisões, mas de reivindicar para si o controle direto do espaço onde se definem as prioridades fiscais e econômicas.",
-          "link": "https://opiniaosocialista.com.br/trabuco-na-fazenda-o-projeto-do-empresariado-ganha-endereco-no-governo-lula/",
-          "publishedOn": "2026-11-30T16:43:16.000Z",
-          "wordCount": 2001,
-          "title": "Trabuco na Fazenda: o projeto do empresariado ganha endereço no governo Lula",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/11/trabuco-1.webp"
-        },
-        {
-          "id": "6b0cb246b79e7a48925f7284",
-          "author": "Redação",
-          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
-          "link": "https://opiniaosocialista.com.br/escolha-de-trabuco-revela-muito-sobre-o-governo-lula/",
-          "publishedOn": "2026-11-29T23:17:24.000Z",
-          "wordCount": 451,
-          "title": "Escolha de Trabuco revela muito sobre o governo Lula",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
         }
       ]
     },
@@ -341,7 +351,7 @@
           "description": "uando Malcolm X foi questionado, em dezembro de 1963, sobre o assassinato do presidente Kennedy, ele descreveu o caso como “o retorno do que se semeou”. Ele queria dizer que um país que havia feito da violência seu instrumento no exterior não deveria se surpreender ao encontrar essa violência batendo à sua própria porta. Mais […]",
           "link": "https://revistaopera.operamundi.uol.com.br/2026/12/02/como-o-sistema-testado-nos-palestinos-e-usado-contra-imigrantes-nos-eua/",
           "publishedOn": "2026-12-02T23:04:27.000Z",
-          "wordCount": 3997,
+          "wordCount": 4012,
           "title": "Como o sistema testado nos palestinos é usado contra imigrantes nos EUA",
           "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/palestino-ice-imigracao.webp"
         },
@@ -373,104 +383,104 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
-          "id": "https://operamundi.uol.com.br/?p=273565",
-          "author": "Tatiana Carlotti",
-          "description": "Montevidéu sediará a 69ª cúpula do Mercado Comum do Sul (Mercosul) nesta sexta-feira (04/12), onde se prevê um cenário de forte tensão diplomática entre os presidentes do Brasil, Lula da Silva, e da Argentina, Javier Milei. Os atritos vão além da arena política, atingindo a esfera comercial: o principal ponto de discórdia gira em torno […]\nO post Brasil dá ultimato ao Mercosul e ameaça negociar com Canadá por conta própria apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/brasil-da-ultimato-ao-mercosul-e-ameaca-negociar-com-canada-por-conta-propria/",
-          "publishedOn": "2026-12-04T09:55:23.000Z",
-          "wordCount": 5308,
-          "title": "Brasil dá ultimato ao Mercosul e ameaça negociar com Canadá por conta própria",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hynzzitwwaaadww.jpg"
+          "id": "https://operamundi.uol.com.br/?p=273632",
+          "author": "Paola Orlovas",
+          "description": "O ex-assessor de Segurança Nacional dos Estados Unidos John Bolton foi condenado nesta sexta-feira (04/12) a seis meses de prisão por manuseio indevido de documentos sigilosos. A sentença foi proferida pelo juiz federal Theodore Chuang, em um tribunal no estado de Maryland, segundo a emissora Al Jazeera. Bolton, de 78 anos, integrou a primeira administração […]\nO post Ex-assessor de Segurança Nacional de Trump é condenado a seis meses de prisão apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/estados-unidos/ex-assessor-trump-condenado-a-seis-meses-prisao/",
+          "publishedOn": "2026-12-04T20:00:02.000Z",
+          "wordCount": 4150,
+          "title": "Ex-assessor de Segurança Nacional de Trump é condenado a seis meses de prisão",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/33024361241_43bc41af5d_k.jpg"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=273562",
-          "author": "Rocio Paik",
-          "description": "O Ministério das Relações Exteriores da Rússia convocou na quinta-feira (03/12) os embaixadores do Reino Unido e da França após a divulgação da transcrição da conversa telefônica entre o primeiro-ministro britânico Andy Burnham e o presidente francês Emmanuel Macron em 16 de outubro, na qual ambos planejam ajudar a Ucrânia a tomar Kaliningrado e expulsar […]\nO post Rússia convoca embaixadores britânico e francês após conversa vazada entre Burnham e Macron apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/russia-convoca-embaixadores-britanico-e-frances-apos-conversa-vazada-entre-burnham-e-macron/",
-          "publishedOn": "2026-12-04T06:30:33.000Z",
-          "wordCount": 3923,
-          "title": "Rússia convoca embaixadores britânico e francês após conversa vazada entre Burnham e Macron",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1495187.jpg"
+          "id": "https://operamundi.uol.com.br/?p=273626",
+          "author": "Paola Orlovas",
+          "description": "O presidente de Cuba, Miguel Díaz-Canel, denunciou nesta sexta-feira (04/12) a violação do espaço aéreo cubano por uma aeronave que sobrevoou Havana e lançou panfletos contra o governo da ilha. O episódio ocorreu por volta do meio-dia, quando um avião sobrevoou a capital cubana distribuindo materiais que reivindicavam, entre outras medidas, a realização de eleições […]\nO post Cuba denuncia violação de espaço aéreo após avião lançar panfletos contra governo apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/cuba-denuncia-violacao-espaco-aereo-apos-aviao-lancar-panfletos-contra-governo/",
+          "publishedOn": "2026-12-04T19:01:13.000Z",
+          "wordCount": 3805,
+          "title": "Cuba denuncia violação de espaço aéreo após avião lançar panfletos contra governo",
+          "imageUrl": null
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=273559",
-          "author": "Rocio Paik",
-          "description": "A Meta não fez o suficiente para combater anúncios fraudulentos no Instagram e no Facebook, afirmou a Comissão Europeia nesta quinta-feira (03/12). Segundo o órgão, responsável pela aplicação das regras de tecnologia em toda a União Europeia (UE), a empresa violou a Lei de Serviços Digitais do bloco. A lei exige que as gigantes das […]\nO post União Europeia acusa Meta de falhar no combate a anúncios com fraude por IA apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/uniao-europeia-acusa-meta-de-falhar-no-combate-a-anuncios-com-fraude-por-ia/",
-          "publishedOn": "2026-12-04T05:10:02.000Z",
-          "wordCount": 3902,
-          "title": "União Europeia acusa Meta de falhar no combate a anúncios com fraude por IA",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/meta_headquarters_sign.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273556",
-          "author": "Rocio Paik",
-          "description": "O primeiro-ministro de Israel, Benjamin Netanyahu, estaria pressionando o presidente norte-americano Donald Trump a aprovar uma operação militar contra as infraestruturas energética e civil do Irã que resultaria na morte de milhares de cidadãos, relatou o repórter do jornal The New York Times, Jonathan Swan. O jornalista contou, durante um painel no Instituto de Política […]\nO post Netanyahu pressiona Trump para operação no Irã que mataria ‘milhares de civis’, diz NYT apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/netanyahu-pressiona-trump-para-operacao-no-ira-que-mataria-milhares-de-civis-diz-nyt/",
-          "publishedOn": "2026-12-04T04:00:02.000Z",
-          "wordCount": 3941,
-          "title": "Netanyahu pressiona Trump para operação no Irã que mataria ‘milhares de civis’, diz NYT",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/p20250929dt-1484_president_donald_trump_and_israeli_prime_minister_benjamin_netanyahu_hold_a_joint_press_conference.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273553",
-          "author": "Rocio Paik",
-          "description": "O líder Kim Jong Un agradeceu a “hospitalidade sincera” do governo chinês ao retornar à Coreia do Norte na madrugada desta sexta-feira (04/12), pelo horário de Seul, concluindo assim a sua primeira visita de Estado à China esta semana, durante a qual se reuniu com o presidente Xi Jinping para estreitar os laços bilaterais e […]\nO post Kim Jong Un diz que relações com China foram levadas a ‘novo patamar’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/asia/kim-jong-un-diz-que-relacoes-com-china-foram-levadas-a-novo-patamar/",
-          "publishedOn": "2026-12-04T02:57:48.000Z",
-          "wordCount": 3952,
-          "title": "Kim Jong Un diz que relações com China foram levadas a ‘novo patamar’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/260d6a0a-2c17-4d10-a5f8-9008d952ef9f.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273550",
-          "author": "Rocio Paik",
-          "description": "Autoridades sanitárias da Faixa de Gaza citadas pela agência Wafa informaram nesta quinta-feira (03/12) que receberam 13 corpos e 46 feridos, aumentando para 74.808 o número total de mortos e 176.416 de feridos em ataques israelenses ao longo do genocídio promovido pelo regime sionista, desde 7 de outubro de 2023. Ainda segundo o relatório, cinco […]\nO post Israel mata palestinos enquanto hospitais em Gaza param de funcionar por falta de combustível apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/israel-x-palestina/israel-mata-palestinos-enquanto-hospitais-em-gaza-param-de-funcionar-por-falta-de-combustivel/",
-          "publishedOn": "2026-12-04T01:30:37.000Z",
-          "wordCount": 3946,
-          "title": "Israel mata palestinos enquanto hospitais em Gaza param de funcionar por falta de combustível",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/071024_gaza_hd_0034.jpg-c55887f2-c761-432a-a5a8-3639d8c11af4.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273547",
-          "author": "Rocio Paik",
-          "description": "A Câmara dos Deputados aprovou, nesta quinta-feira (03/12), o projeto de lei (PL) que cria regras para concorrência em mercados digitais, setor amplamente controlado pelas chamadas big techs no Brasil. Foram 311 votos favoráveis, 160 contrários e duas abstenções. Agora, o texto vai passar por análise do Senado. Entre as medidas, o PL 4675/2025 cria […]\nO post PL das big techs: Câmara aprova projeto para regular concorrência em mercados digitais apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/pl-das-big-techs-camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais/",
-          "publishedOn": "2026-12-04T00:26:54.000Z",
-          "wordCount": 5628,
-          "title": "PL das big techs: Câmara aprova projeto para regular concorrência em mercados digitais",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/maioridade_1.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273544",
-          "author": "Rocio Paik",
-          "description": "O CEO da Nvidia, Jensen Huang, foi submetido a um interrogatório rigoroso no Senado dos Estados Unidos nesta quinta-feira (03/12), no contexto do caso envolvendo seu relacionamento extraconjugal com a empresária Alice Huang, suspeita de manter vínculos com os serviços de inteligência chineses. Ele admitiu que os chips de sua empresa estão sendo contrabandeados para […]\nO post Chips da Nvidia são contrabandeados para fora dos EUA, admite CEO apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/estados-unidos/chips-da-nvidia-sao-contrabandeados-para-fora-dos-eua-admite-ceo/",
-          "publishedOn": "2026-12-03T23:45:08.000Z",
-          "wordCount": 4697,
-          "title": "Chips da Nvidia são contrabandeados para fora dos EUA, admite CEO",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/jensen_huang_stanford_2026-04-30_035.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273535",
-          "author": "Tabitha Ramalho",
-          "description": "A pobreza monetária na Argentina atingiu 43,4% no terceiro trimestre de 2026, cerca de 9 pontos percentuais acima dos 34,4% estimados pela metodologia do Instituto Nacional de Estatística e Censos (INDEC) e muito superior aos 32,3% oficiais do primeiro semestre, segundo o relatório anual divulgado nesta quarta-feira (02/12) pelo Observatório Argentino da Dívida Social (ODSA) […]\nO post Estudo universitário aponta para aumento da pobreza e miséria no governo Milei apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/estudo-universitario-aponta-para-aumento-da-pobreza-e-miseria-no-governo-milei/",
-          "publishedOn": "2026-12-03T22:20:27.000Z",
-          "wordCount": 4398,
-          "title": "Estudo universitário aponta para aumento da pobreza e miséria no governo Milei",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/htiuoonxmaau5ez.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=273528",
+          "id": "https://operamundi.uol.com.br/?p=273613",
           "author": "Raissa Neves",
-          "description": "A utilização da legislação contra crimes cibernéticos para processar profissionais da imprensa voltou ao centro do debate na Nigéria após a detenção de dois jornalistas que investigavam suspeitas de corrupção no governo. O caso reacendeu as críticas de entidades internacionais e organizações da sociedade civil sobre as ameaças ao exercício do jornalismo no país. Daniel […]\nO post Nigéria prende jornalistas investigativos e provoca reação internacional apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/africa/nigeria-prende-jornalistas-investigativos-e-provoca-reacao-internacional/",
-          "publishedOn": "2026-12-03T21:40:28.000Z",
-          "wordCount": 4238,
-          "title": "Nigéria prende jornalistas investigativos e provoca reação internacional",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-03-154046.png"
+          "description": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta sexta-feira (04/12) que gosta do presidente brasileiro Luiz Inácio Lula da Silva (PT) e destacou que mantém uma boa relação com seu homólogo. A declaração ocorreu durante uma conversa com jornalistas, antes do republicano deixar a Casa Branca para viajar ao estado do Arizona. Questionado pela […]\nO post Trump diz que eleições no Brasil foram ‘injustas’, mas que ‘gosta’ do Lula apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/estados-unidos/trump-reafirma-que-gosta-de-lula-apesar-de-criticas-as-eleicoes-no-brasil/",
+          "publishedOn": "2026-12-04T18:00:10.000Z",
+          "wordCount": 3889,
+          "title": "Trump diz que eleições no Brasil foram ‘injustas’, mas que ‘gosta’ do Lula",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/p20261202dt-0717.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273607",
+          "author": "Tatiana Carlotti",
+          "description": "O chefe do Conselho Supremo de Segurança Nacional do Irã, Mohsen Rezaei, afirmou que o presidente dos Estados Unidos, Donald Trump, não tem coragem de admitir a derrota e reiterou que Teerã não fará concessões para a reabertura do Estreito de Ormuz. “Trump afirma que não precisa de um acordo com o Irã. Mas, como […]\nO post ‘Trump não tem coragem de admitir derrota’, diz chefe da segurança iraniana apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/trump-nao-tem-coragem-de-admitir-derrota-diz-chefe-da-seguranca-iraniana/",
+          "publishedOn": "2026-12-04T17:20:43.000Z",
+          "wordCount": 4003,
+          "title": "‘Trump não tem coragem de admitir derrota’, diz chefe da segurança iraniana",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/1-irna.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273616",
+          "author": "Paola Orlovas",
+          "description": "O presidente Luiz Inácio Lula da Silva (PT) discursou nesta sexta-feira (04/12) durante a 69ª Cúpula de Chefes de Estado do Mercosul, realizada em Montevidéu, no Uruguai. Em meio a divergências com Argentina e Uruguai, o mandatário brasileiro afirmou que acordos comerciais individuais “violam a letra e o espírito do Mercosul” e anunciou que o […]\nO post Leia o discurso de Lula na 69ª Cúpula do Mercosul na íntegra apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/leia-o-discurso-de-lula-na-69a-cupula-do-mercosul-na-integra/",
+          "publishedOn": "2026-12-04T16:30:51.000Z",
+          "wordCount": 7239,
+          "title": "Leia o discurso de Lula na 69ª Cúpula do Mercosul na íntegra",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/lula.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273612",
+          "author": "Paola Orlovas",
+          "description": "O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (04/12) as negociações comerciais conduzidas individualmente por integrantes do Mercado Comum do Sul (Mercosul) e anunciou que o Brasil também passará a negociar acordos com outros países de forma independente. Durante discurso na 69ª Cúpula de Chefes de Estado do Mercosul, realizada em Montevidéu, […]\nO post Sem citar nomes, Lula diz que acordos individuais ‘violam espírito’ do Mercosul apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/sem-citar-nomes-lula-diz-que-acordos-individuais-violam-espirito-do-mercosul/",
+          "publishedOn": "2026-12-04T16:24:29.000Z",
+          "wordCount": 4531,
+          "title": "Sem citar nomes, Lula diz que acordos individuais ‘violam espírito’ do Mercosul",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/screenshot-2026-12-04-at-13.20.13-1024x654.png"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273605",
+          "author": "Paola Orlovas",
+          "description": "Distante da realidade brasileira, o frio de temperaturas negativas do Leste Europeu é acompanhado de neve, mercadinhos natalinos, bebidas quentes e tudo aquilo que compõe o imaginário das festividades natalinas, mas há um porém: já imaginou ir ao banheiro e se deparar com uma carpa viva na sua banheira? Esta é a realidade de algumas […]\nO post Carpas na banheira? País europeu pode acabar com tradição de Natal apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/carpas-na-banheira-pais-europeu-pode-acabar-com-tradicao-de-natal/",
+          "publishedOn": "2026-12-04T15:35:37.000Z",
+          "wordCount": 5069,
+          "title": "Carpas na banheira? País europeu pode acabar com tradição de Natal",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/3141477230_cff2bf9a8b_k.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273596",
+          "author": "Tatiana Carlotti",
+          "description": "Reduzir a dependência dos automóveis, democratizar a ocupação dos espaços públicos e enfrentar as desigualdades na infraestrutura urbana estão entre os objetivos do novo plano de mobilidade apresentado pelo prefeito de Nova York, Zohran Mamdani nesta semana. “Nova York é a maior cidade do mundo. Nossas ruas devem refletir a grandeza das pessoas que caminham, […]\nO post Mamdani apresenta plano que promete ‘revolucionar’ mobilidade urbana em NY apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/estados-unidos/mamdani-apresenta-plano-que-promete-revolucionar-mobilidade-urbana-em-ny/",
+          "publishedOn": "2026-12-04T14:43:28.000Z",
+          "wordCount": 4053,
+          "title": "Mamdani apresenta plano que promete ‘revolucionar’ mobilidade urbana em NY",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/zohran-mamdani-streets-plan-announcement.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273586",
+          "author": "Tatiana Carlotti",
+          "description": "Os governos do Reino Unido e da França rechaçaram nesta sexta-feira (04/12) as acusações da Rússia sobre uma suposta conversa telefônica entre o primeiro-ministro britânico, Andy Burnham, e o presidente francês, Emmanuel Macron. A transcrição de um possível  diálogo entre as autoridades foi vazada pela imprensa russa. Nele, o premiê inglês e o presidente da […]\nO post Reino Unido e França negam conversa sobre suposto plano de ofensiva contra Moscou apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/reino-unido-e-franca-negam-conversa-sobre-suposto-plano-de-ofensiva-contra-moscou/",
+          "publishedOn": "2026-12-04T13:40:09.000Z",
+          "wordCount": 4891,
+          "title": "Reino Unido e França negam conversa sobre suposto plano de ofensiva contra Moscou",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/andy-macron-.png"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=273588",
+          "author": "Paola Orlovas",
+          "description": "Cinco funcionários do Centro Nuclear Federal da Rússia, localizado na cidade de Sarov, na região de Nijni Novgorod, morreram em um incêndio na noite de quinta-feira (03/12), informou nesta sexta-feira (04/12) o Ministério de Situações de Emergência do país. De acordo com o governo russo, o incidente ocorreu em um setor de “produção não nuclear”, […]\nO post Incêndio em centro de pesquisa nuclear na Rússia deixa cinco mortos apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/incendio-em-centro-de-pesquisa-nuclear-na-russia-deixa-cinco-mortos/",
+          "publishedOn": "2026-12-04T13:10:35.000Z",
+          "wordCount": 3901,
+          "title": "Incêndio em centro de pesquisa nuclear na Rússia deixa cinco mortos",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/aknongedudzkuqizcw0iwtqgo13bpjhq.jpg"
         }
       ]
     },
@@ -497,12 +507,72 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=237560",
+          "author": "Giovanna Maria",
+          "description": "Enquanto 108 municípios estão em situação de emergência por estiagem, o governo estadual abre uma comporta da Barragem de Carpina para atender à produção do latifúndio. A situação revela a lógica que subordina a água ao monopólio da terra, reservando ao campesinato a seca crônica, enquanto avança um projeto militar de cerca de R$ 2 bilhões que ameaça mananciais.",
+          "link": "https://anovademocracia.com.br/seca-latifundio-e-quarteis-de-quem-e-a-agua/",
+          "publishedOn": "2026-12-04T20:32:44.000Z",
+          "wordCount": 7899,
+          "title": "Seca, latifúndio e quartéis: de quem é a água?",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Capa.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=237556",
+          "author": "Giovanna Maria",
+          "description": "Durante a 263ª Romaria da Penha, estudantes levaram à procissão a denúncia dos moradores do quilombo da Praia da Penha contra as ameaças à pesca, às moradias e ao território.",
+          "link": "https://anovademocracia.com.br/pb-coletivo-aurora-democratica-se-solidariza-com-luta-dos-moradores-da-penha-em-tradicional-festa-religiosa/",
+          "publishedOn": "2026-12-04T20:05:33.000Z",
+          "wordCount": 7354,
+          "title": "PB: Coletivo Aurora Democrática se solidariza com luta dos moradores da Penha em tradicional festa religiosa",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/FOTO-CAPA-1.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=237552",
+          "author": "Giovanna Maria",
+          "description": "Trabalhadores deixaram os veículos nas garagens após o Consórcio Via JF descumprir o prazo de pagamento. Uma semana antes, a categoria já havia protestado contra agressões a motoristas.",
+          "link": "https://anovademocracia.com.br/mg-rodoviarios-de-juiz-de-fora-paralisam-onibus-e-conquistam-parcela-atrasada-do-13o/",
+          "publishedOn": "2026-12-04T19:44:44.000Z",
+          "wordCount": 7368,
+          "title": "MG: Rodoviários de Juiz de Fora paralisam ônibus e conquistam parcela atrasada do 13º",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-10-1024x461.jpeg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=237549",
+          "author": "Giovanna Maria",
+          "description": "Encontro em Vespasiano reuniu ativistas de organizações populares para debater a luta anti-imperialista, a luta pela terra, a causa palestina e os desafios da juventude proletária.",
+          "link": "https://anovademocracia.com.br/liga-anti-imperialista-debate-belo-horizonte/",
+          "publishedOn": "2026-12-04T14:48:44.000Z",
+          "wordCount": 7299,
+          "title": "MG: Liga Anti-Imperialista promove debate em Belo Horizonte sobre o papel da juventude na luta em defesa dos povos oprimidos",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-9.jpeg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=237541",
+          "author": "Giovanna Maria",
+          "description": "Entre 7 e 15 de outubro, o fogo consumiu roças e áreas de reflorestamento no Vale do Mucuri. Indígenas que combateram as chamas denunciam a ação de não indígenas e cobram água, alimentos e proteção ao território.",
+          "link": "https://anovademocracia.com.br/mg-incendio-devasta-dois-tercos-da-terra-maxakali-tikmuun/",
+          "publishedOn": "2026-12-04T13:41:49.000Z",
+          "wordCount": 8727,
+          "title": "MG: incêndio devasta dois terços da terra Maxakali; Tikmũ’ũn denunciam ataque e abandono do velho Estado",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-8.jpeg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=237533",
+          "author": "Redação de AND",
+          "description": "“Força de Estabilização” do “Conselho da Paz” de Trump promete 500 soldados em 60 dias para desarmar a Resistência Palestina e se declara “alinhada” ao Exército sionista, que já assassinou mais de 1,7 mil palestinos desde o cessar-fogo.",
+          "link": "https://anovademocracia.com.br/general-ianque-tropas-estrangeiras-gaza/",
+          "publishedOn": "2026-12-04T11:03:52.000Z",
+          "wordCount": 7559,
+          "title": "‘A bola foi entregue a nós’: general ianque anuncia 500 soldados estrangeiros para ‘desmilitarizar’ Gaza em 60 dias",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/F261203TSHPOOL05-1024x683.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=237526",
           "author": "Redação de AND",
           "description": "Em Guyraroká, a Tropa de Choque abriu caminho para os tratores do latifúndio com balas de borracha e bombas de gás. Já em Passo Piraju, a PM cercou a retomada após pistoleiros atirarem contra as famílias e incendiarem barracos.",
           "link": "https://anovademocracia.com.br/indigenas-guarani-kaiowa-processam-estado/",
           "publishedOn": "2026-12-03T23:49:32.000Z",
-          "wordCount": 7628,
+          "wordCount": 7641,
           "title": "Indígenas Guarani-Kaiowá processam velho Estado por repressão no MS e exigem demarcação",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/retomada_guyraroka_renato_santana-scaled-1.jpg"
         },
@@ -512,7 +582,7 @@
           "description": "A programação de 11 de dezembro, no Partisan da Lapa, reúne curtas-metragens, artes visuais e leitura das obras premiadas do IV Concurso Literário.",
           "link": "https://anovademocracia.com.br/mostra-de-filmes-anti-imperialista-exposicao-de-artes-e-feirinha-integram-o-festival-literario-de-and/",
           "publishedOn": "2026-12-03T22:23:38.000Z",
-          "wordCount": 6874,
+          "wordCount": 6887,
           "title": "Mostra de filmes Anti-imperialista, exposição de artes e feirinha integram o festival literário de AND",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-19.20.55.jpeg"
         },
@@ -522,7 +592,7 @@
           "description": "Movimentos populares, sindicatos e organizações anti-imperialistas ocuparam a Central do Brasil, no Rio de Janeiro, na tarde desta segunda-feira (30), em solidariedade à resistência palestina e contra a cumplicidade do velho Estado brasileiro com o sionismo.",
           "link": "https://anovademocracia.com.br/rj-manifestantes-ato-palestina-central/",
           "publishedOn": "2026-12-03T19:48:33.000Z",
-          "wordCount": 7703,
+          "wordCount": 7716,
           "title": "RJ: Manifestantes realizam ato em defesa da Resistência Nacional Palestina na Central do Brasil",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-4.jpeg"
         },
@@ -532,69 +602,9 @@
           "description": "“Parece que vão abrir o paciente mesmo”, disse o presidente do Santander entre banqueiros “animadíssimos”; economistas dos bancos cobram desvincular as aposentadorias do salário mínimo, e o governo já prepara, com aval de Trabuco, uma PEC para conter as despesas obrigatórias.",
           "link": "https://anovademocracia.com.br/banqueiro-trabuco-promete-arrocho-mercado/",
           "publishedOn": "2026-12-03T17:58:22.000Z",
-          "wordCount": 9018,
+          "wordCount": 9031,
           "title": "‘Condição necessária’: em banquete de banqueiros, Trabuco promete arrocho e anima o ‘mercado’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/trabuco-febraban.webp"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237502",
-          "author": "Giovanna Maria",
-          "description": "Bandas locais e discotecagem compuseram a atividade organizada pela Juventude Antifascista, que arrecadou mais de R$ 1 mil e alimentos para famílias ameaçadas de remoção policial.",
-          "link": "https://anovademocracia.com.br/sp-orquestra-vermelha-reune-apoio-a-comunidade-menino-jesus-em-sao-jose-dos-campos/",
-          "publishedOn": "2026-12-03T17:19:13.000Z",
-          "wordCount": 7486,
-          "title": "SP: Orquestra Vermelha reúne apoio à Comunidade Menino Jesus em São José dos Campos",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-1.jpeg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237494",
-          "author": "Giovanna Maria",
-          "description": "Mobilização ocorreu no Dia Internacional de Solidariedade ao Povo Palestino e contou com falas políticas, distribuição de materiais e caminhada até a Ponte Hercílio Luz.",
-          "link": "https://anovademocracia.com.br/sc-ato-em-defesa-da-palestina-reuniu-manifestantes-no-centro-de-florianopolis/",
-          "publishedOn": "2026-12-03T14:17:59.000Z",
-          "wordCount": 7071,
-          "title": "SC: Ato em defesa da Palestina reuniu manifestantes no Centro de Florianópolis",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image.png"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237490",
-          "author": "Giovanna Maria",
-          "description": "Com um memorial aos mártires palestinos, manifestantes denunciaram no Eixão do Lazer o genocídio promovido por “Israel” e exigiram o rompimento das relações diplomáticas do Brasil com a entidade sionista.",
-          "link": "https://anovademocracia.com.br/ato-politico-cultural-em-solidariedade-ao-povo-palestino-reune-manifestantes-em-brasilia/",
-          "publishedOn": "2026-12-03T12:38:54.000Z",
-          "wordCount": 7816,
-          "title": "Ato político-cultural em solidariedade ao povo palestino reúne manifestantes em Brasília",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image.jpeg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237477",
-          "author": "Redação de AND",
-          "description": "O lobby sionista exigiu que Ottawa impedisse a conferência e incluísse o Masar Badil na lista de “organizações terroristas”. A campanha teve a intervenção direta do governo de “Israel”, que enviou uma carta ao primeiro-ministro canadense, Mark Carney.",
-          "link": "https://anovademocracia.com.br/policia-canadense-ativistas-pro-palestina/",
-          "publishedOn": "2026-12-02T21:14:11.000Z",
-          "wordCount": 7891,
-          "title": "Masar Badil denuncia invasão policial de conferência pró-Palestina e prisões em massa no Canadá",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-conferencia-palestina-toronto.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237455",
-          "author": "Redação de AND",
-          "description": "Governadores eleitos do PL aplaudem a escolha do ex-governador sob cujo comando as polícias paulistas mataram perto de 9 mil pessoas; para ABRAPO, CEBRASPO e LAI, a PEC que ele vai coordenar formaliza “um verdadeiro Estado policial”.",
-          "link": "https://anovademocracia.com.br/alckmin-extrema-direita-seguranca-publica/",
-          "publishedOn": "2026-12-02T19:58:26.000Z",
-          "wordCount": 11727,
-          "title": "Aplaudido pela extrema direita, Alckmin é escolhido para chefiar o Ministério da Segurança Pública",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/geraldo-alckmin-1024x683.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237428",
-          "author": "Redação de AND",
-          "description": "Cruzamento inédito de AND mostra que quase seis de cada dez focos do ano caíram em fazendas e em florestas públicas cobiçadas pela grilagem. O fogo disparou depois do primeiro turno da farsa eleitoral, quando latifundiários e grileiros que apostavam na vitória da extrema direita ameaçaram indígenas e ribeirinhos.",
-          "link": "https://anovademocracia.com.br/latifundio-incendeia-amazonia-queimada/",
-          "publishedOn": "2026-12-01T23:42:14.000Z",
-          "wordCount": 11443,
-          "title": "Latifúndio incendeia a Amazônia: novembro tem o maior número de focos de queimada em 22 anos",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/realtime1_pecuaria_desmate_queimadas-1024x684.jpg"
         }
       ]
     },
@@ -610,13 +620,83 @@
       "siteUrl": "https://outraspalavras.net/",
       "articles": [
         {
+          "id": "https://outraspalavras.net/?p=3213198",
+          "author": "Ronaldo Tadeu de Souza",
+          "description": "O último volume de Em busca do tempo perdido mostra a decadência moral (e espiritual) da aristocracia francesa. Mas a própria literatura ganha centralidade como forma de mergulhar nas profundezas de si – e decifrar identidades, memórias e afetos\nThe post Para se encontrar nos labirintos de Proust appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/poeticas/para-se-encontrar-nos-labirintos-de-proust/",
+          "publishedOn": "2026-12-04T20:32:15.000Z",
+          "wordCount": 7282,
+          "title": "Para se encontrar nos labirintos de Proust",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/7b91e9ef-9545-4fea-9312-55d390287baf.jpeg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213261",
+          "author": "Patrícia Kalil",
+          "description": "Na vila paraense, queimadas destruíram área equivalente a 2.800 campos de futebol – e seguem. População está intoxicada. Povos originários exigem investigação federal dos crimes e apoio a brigadas comunitárias. “Toda vez que apaga um fogo, sobe uma cerca”, dizem\nThe post Alter do Chão: A luta indígena e o ciclo sem fim de fogo appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/descolonizacoes/alter-do-chao-a-luta-indigena-e-o-ciclo-sem-fim-de-fogo/",
+          "publishedOn": "2026-12-04T20:20:09.000Z",
+          "wordCount": 6653,
+          "title": "Alter do Chão: A luta indígena e o ciclo sem fim de fogo",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4945022296200515120-1.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213204",
+          "author": "Michel Goulart da Silva",
+          "description": "Feito para o consumo rápido, moldado por estereótipos simplistas e monetização intensiva, novo formato é sintoma de uma experiência fragmentada e viciada em estímulo ininterrupto. Contemplação e reflexão crítica perdem cada vez mais espaço para o audiovisual superficial\nThe post <i>Microdramas</i>: Entretenimento ultraprocessado appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/tecnologiaemdisputa/microdramas-entretenimento-ultraprocessado/",
+          "publishedOn": "2026-12-04T19:40:33.000Z",
+          "wordCount": 4385,
+          "title": "Microdramas: Entretenimento ultraprocessado",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4942770496386829497.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213213",
+          "author": "Instituto Ilumina",
+          "description": "Controladores privados descumprem um a um os compromissos assumidos na privatização. Demitem e sucateiam centro de pesquisas. Usam poder de mercado contra população e concorrentes. Resgate é primeiro ato para reconstruir sistema elétrico público\nThe post Como Lula 4 pode reestatizar a Eletrobrás appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/crise-brasileira/como-lula-4-pode-reestatizar-a-eletrobras/",
+          "publishedOn": "2026-12-04T19:15:45.000Z",
+          "wordCount": 4961,
+          "title": "Como Lula 4 pode reestatizar a Eletrobrás",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/toca_142-8040155-usina-hidreletrica-de-tucurui-pa-rui-faquini-copiar-1200x790-1.jpeg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213195",
+          "author": "Célio Turino",
+          "description": "Em Paulo Freire, Darcy Ribeiro e Anísio Teixeira, as sementes para superar estruturas injustas. Mas isso só é possível com o fortalecimento e valorização das raízes culturais. Uma nova lei, de 2026, pode unir estes campos fundamentais para a emancipação em Lula 4\nThe post <i>Sementeira</i>: Educação e Cultura para interrogar a realidade appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/descolonizacoes/sementeira-educacao-e-cultura-para-interrogar-a-realidade/",
+          "publishedOn": "2026-12-04T17:59:55.000Z",
+          "wordCount": 7626,
+          "title": "Sementeira: Educação e Cultura para interrogar a realidade",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4942770496386829501.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213182",
+          "author": "Erick Kayser",
+          "description": "Quando o primeiro Godzilla emergiu das águas, em 1954, o monstro não era fantasia escapista, mas alegoria quase literal: meses […]\nThe post Godzilla Minus Zero: quando o monstro é a própria civilização appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/leia-tambem/godzilla-minus-zero-quando-o-monstro-e-a-propria-civilizacao/",
+          "publishedOn": "2026-12-04T15:41:49.000Z",
+          "wordCount": 3398,
+          "title": "Godzilla Minus Zero: quando o monstro é a própria civilização",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3213172",
+          "author": "Gabriel Henrique dos Santos",
+          "description": "A incorporação de critérios ambientais, sociais e de governança (ESG) ao universo das finanças corporativas foi apresentada como um dos […]\nThe post ESG: O capital aceita financiar a sustentabilidade? appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/leia-tambem/esg-o-capital-aceita-a-financiar-a-sustentabilidade/",
+          "publishedOn": "2026-12-04T15:37:35.000Z",
+          "wordCount": 4070,
+          "title": "ESG: O capital aceita financiar a sustentabilidade?",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
+        },
+        {
           "id": "https://outraspalavras.net/?p=3213001",
           "author": "Jeff Xiong",
-          "description": "País debate paradoxo: automação eleva produtividade, mas faz despencar salários, elimina empregos e concentra riquezas. Setores de tecnologia e cultura são grandes vítimas. Saídas emergem: da Renda Básica à regulação do ritmo das inovações\nThe post Desemprego: Assim a China encara a Era da IA appeared first on Outras Palavras.",
+          "description": "País enfrenta o paradoxo: automação eleva produtividade, mas pressiona salários, elimina ocupações e concentra riquezas. Tecnologia e audiovisual são mais afetados. Estado estuda saídas: da regulação do ritmo das inovações à reda básica\nThe post IA: Assim a China encara o desemprego appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/desemprego-assim-a-china-encara-a-era-da-ia/",
           "publishedOn": "2026-12-03T21:52:20.000Z",
-          "wordCount": 4690,
-          "title": "Desemprego: Assim a China encara a Era da IA",
+          "wordCount": 4667,
+          "title": "IA: Assim a China encara o desemprego",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Sem-titulo1.jpg"
         },
         {
@@ -632,82 +712,12 @@
         {
           "id": "https://outraspalavras.net/?p=3213010",
           "author": "Jailma Lopes",
-          "description": "Regularização não é democratização da terra, ao contrário da confusão que o governo faz. Mais que disputar narrativas nas redes, o momento é de enfrentar o ruralismo, cada vez mais financeirizado. Os bilhões destinados ao Plano Safra mostram: não é falta recurso, é escolha de projeto\nThe post Lula 4 e a inadiável luta pela Reforma Agrária appeared first on Outras Palavras.",
+          "description": "Regularização não é democratização da terra, ao contrário da confusão que o governo faz. Mais que disputar narrativas nas redes, o momento é de enfrentar o ruralismo, cada vez mais financeirizado. Os bilhões destinados ao Plano Safra mostram: não é falta recurso, é escolha de projeto\nThe post MST: Lula 4 e a inadiável luta pela Reforma Agrária appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/lula-4-e-a-inadiavel-luta-pela-reforma-agraria/",
           "publishedOn": "2026-12-03T21:03:43.000Z",
-          "wordCount": 4881,
-          "title": "Lula 4 e a inadiável luta pela Reforma Agrária",
+          "wordCount": 4883,
+          "title": "MST: Lula 4 e a inadiável luta pela Reforma Agrária",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/cover_issue_15_es_ES-696x463-1.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3213046",
-          "author": "Wibsson Ribeiro",
-          "description": "Tudo Pode Ser Visto, de Nathan Fielder, conta a história de ex-CEO da área de biotecnologia, antes de ser presa por fraude corporativa. Há um habilidoso truque: a ficção encontra lugar no documentário. Filme é uma aula sobre como o espectador deseja ser enganado pelo verossímil\nThe post Cinema: A realidade em crise? appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/poeticas/cinema-a-realidade-em-crise/",
-          "publishedOn": "2026-12-03T19:26:13.000Z",
-          "wordCount": 4234,
-          "title": "Cinema: A realidade em crise?",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4940518696573144411_w.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3212961",
-          "author": "Douglas Oliveira",
-          "description": "Liderança dos professores analisa o Farol, sistema punitivo de avaliação e monitoramento de docentes na rede estadual. Explica como reforça a não permanência em escolas, a insegurança e gera sobrecarga de trabalho. Categoria convoca protesto para 4 de dezembro\nThe post SP: A repressão tecnológica adentra as escolas appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/alemdamercadoria/sp-repressao-tecnologica-adentra-as-escolas/",
-          "publishedOn": "2026-12-03T19:02:37.000Z",
-          "wordCount": 4794,
-          "title": "SP: A repressão tecnológica adentra as escolas",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-03-at-16-20-44-fg342068.jpg-imagem-JPEG-2048-%C3%97-1365-pixels-Redimensionada-47.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3213000",
-          "author": "Mateus Muradas",
-          "description": "Gregory Ferreira, cientista da quebrada que se veste como os jovens do funk, tem trabalho notável na luta contra o superaquecimento dos data centers. Seu caso mostra – e ele sabe: precisamos falar menos em “ajuste fiscal” e mais em investimento estratégico\nThe post O que Doutor Cria, gênio das periferias, diz às política públicas appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/movimentoserebeldias/o-que-doutor-cria-genio-periferias-diz-as-politica-publicas/",
-          "publishedOn": "2026-12-03T18:37:34.000Z",
-          "wordCount": 3750,
-          "title": "O que Doutor Cria, gênio das periferias, diz às política públicas",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/copia-de-area-1-2026-11-30t205843.731.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3212675",
-          "author": "Assiatu Diallo",
-          "description": "Exame da mobilização notável promovida pelo Sindicato dos Inquilinos. Como ele mostra o esgotamento dos “protestos autonomistas”, resgatando a ideia de uma organização forte? Por que aposta nos territórios e formação de lideranças, para além de partidos?\nThe post Espanha: A luta pela moradia enfrenta o retrocesso appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/outras-cidades/espanha-a-luta-pela-moradia-enfrenta-o-retrocesso/",
-          "publishedOn": "2026-12-03T18:08:37.000Z",
-          "wordCount": 8157,
-          "title": "Espanha: A luta pela moradia enfrenta o retrocesso",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/images.jpeg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3212980",
-          "author": "Susana Prizendt",
-          "description": "O tempo é o eterno construtor de antigamentesMia Couto, O último voo do flamingo Para Márcio Stanziani (em memória)  Seis […]\nThe post SP: Os rumos da agroecologia após as eleições appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/leia-tambem/sp-os-rumos-da-agroecologia-apos-as-eleicoes/",
-          "publishedOn": "2026-12-03T17:26:41.000Z",
-          "wordCount": 6444,
-          "title": "SP: Os rumos da agroecologia após as eleições",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3212966",
-          "author": "Ricardo Gesteira Ramos de Almeida",
-          "description": "Ao ler as últimas notícias sobre os acordos da União Europeia (UE) que visam deportar pessoas migrantes para Ruanda, imediatamente […]\nThe post A Europa é indefensável appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/leia-tambem/a-europa-e-indefensavel/",
-          "publishedOn": "2026-12-03T17:19:05.000Z",
-          "wordCount": 3586,
-          "title": "A Europa é indefensável",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3212852",
-          "author": "Thiago Gama",
-          "description": "Pouco conhecido no Brasil, pensador espanhol volta a Marx, Benjamin e Polanyi para buscar no Comum alternativas ao capitalismo tardio. E debate rentismo, internet, implosão política e econômica da Europa e os rumos sombrios de seu país\nThe post César Rendueles, sociólogo do pós-capitalismo appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/pos-capitalismo/cesar-renduales-sociologo-do-pos-capitalismo/",
-          "publishedOn": "2026-12-02T22:19:10.000Z",
-          "wordCount": 10232,
-          "title": "César Rendueles, sociólogo do pós-capitalismo",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4936488531190811915.jpg"
         }
       ]
     },
@@ -722,7 +732,7 @@
           "description": "A ligação íntima das lutas e dos lugares de produção é o factor decisivo. Por João Bernardo",
           "link": "https://passapalavra.info/2026/12/160559/",
           "publishedOn": "2026-12-03T07:57:21.000Z",
-          "wordCount": 7661,
+          "wordCount": 8325,
           "title": "Marxismo. Realidade e ilusões",
           "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/11/Hopper-1.jpg"
         },
@@ -744,14 +754,34 @@
       "siteUrl": "https://blogdaboitempo.com.br",
       "articles": [
         {
+          "id": "https://blogdaboitempo.com.br/?p=69093",
+          "author": "Boitempo",
+          "description": "As festas de fim de ano estão chegando, e a gente vem dar aquela mãozinha para quem quer presentear seus camaradas ou até aproveitar para completar a estante. São obras da Boitempo e Boitatá pela metade do preço! Confira aqui os livros selecionados para a promoção.",
+          "link": "https://blogdaboitempo.com.br/2026/12/04/camarada-da-livro-de-presente-em-2026-livros-com-50-de-desconto/",
+          "publishedOn": "2026-12-04T20:00:15.000Z",
+          "wordCount": 3753,
+          "title": "Camarada dá livro de presente em 2026: livros com até 50% de desconto",
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/banner-email-promo-fim-ano-boitempo_01.jpg?fit=720%2C500&ssl=1"
+        },
+        {
+          "id": "https://blogdaboitempo.com.br/?p=68979",
+          "author": "Boitempo",
+          "description": "Em 19 de novembro de 2026, em Peixoto de Azevedo, Mato Grosso, o presidente Lula participou da cerimônia de assinatura da portaria declaratória da Terra Indígena Kapôt Nhĩnore, território onde nasceu e cresceu o cacique Raoni. São 362 mil hectares, entre Mato Grosso e Pará, reconhecidos como posse permanente dos povos Mẽbêngôkre e Yudjá. Aos 94 anos, gravemente enfermo, Raoni não pôde assistir à cerimônia. Mas a terra de onde ele e seu povo foram expulsos, e pela qual lutou durante décadas, finalmente começa a voltar às suas mãos. Peixoto de Azevedo (MT), 19/11/2026 – Presidente da República, Luiz Inácio Lula da Silva, durante visita ao Cacique Raoni Metuktire. Foto: Ricardo Stuckert/PR Por Samuel Kilsztajn Não quero e, como terapeuta chinês, não devo consumir sorvetes porque, além de gelados, são bombas calóricas fabricadas essencialmente com gordura e açúcar. Em Praga, nos idos tempos da Cortina de Ferro, havia apenas dois sabores de sorvete disponíveis nas sorveterias, creme e chocolate. Na quitanda ao lado, você poderia encontrar frutas e castanhas para compor uma infinidade de sabores a seu gosto. Mas isso era considerado uma afronta ao livre arbítrio dos tchecos, que sabiam que no ocidente você tinha à sua disposição sorveterias [...]",
+          "link": "https://blogdaboitempo.com.br/2026/12/04/o-preco-da-modernidade/",
+          "publishedOn": "2026-12-04T11:00:00.000Z",
+          "wordCount": 4848,
+          "title": "O preço da modernidade",
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/55662565031_5655d87c94_o.webp?fit=1024%2C768&ssl=1"
+        },
+        {
           "id": "https://blogdaboitempo.com.br/?p=68883",
           "author": "Boitempo",
           "description": "No texto de hoje, Mariana Roncato faz uma análise das relações entre trabalho, capitalismo e relações sociais na série \"Amor possível\", de Lee Chang-dong.",
           "link": "https://blogdaboitempo.com.br/2026/12/03/o-desejo-e-a-luta-de-classes-em-amor-possivel-possible-love-de-lee-chang-dong/",
           "publishedOn": "2026-12-03T11:00:00.000Z",
-          "wordCount": 5105,
+          "wordCount": 5110,
           "title": "O desejo e a luta de classes em Amor possível (Possible Love), de Lee Chang-dong",
-          "imageUrl": "https://blogdaboitempo.com.br/wp-content/uploads/2026/12/81f961_bd808bd5f54b4eef98d3c4e0c4508488mv2.avif"
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/download.webp?fit=1200%2C675&ssl=1"
         },
         {
           "id": "https://blogdaboitempo.com.br/?p=68855",
@@ -759,7 +789,7 @@
           "description": "Resenha de ANTUNES, Ricardo. A trilogia do trabalho: intermitência, uberização e desantropomorfização na era da IA (de)generativa. São Paulo: Boitempo, 2026. Por Erik Chiconelli Gomes Ricardo Antunes abre a nota inicial de A trilogia do trabalho com uma declaração de propósito. O livro, escreve, “tem como fio condutor compreender os tantos dilemas e tragédias que não param de afligir o mundo do trabalho contemporâneo” (Antunes, 2026). Reúne artigos e capítulos “revisados e bastante alterados” para formar uma sequência. Esta resenha interpela o argumento programático do volume, tal como se condensa na nota inicial, no sumário e na formulação do capítulo 1, e pergunta o que essa arquitetura permite saber sobre a experiência histórica de quem trabalha. O livro se organiza por duas tríades que não se sucedem como etapas. A primeira dá nome ao subtítulo e descreve tendências atuais. A resultante do processo está, segundo a nota, “estampada na tríade intermitência, uberização e desantropomorfização” (Antunes, 2026). A intermitência aparece como processo de devastação que “abriu a porteira” para o trabalho intermitente e impulsionou a uberização, “aprofundando ainda mais a subsunção real do trabalho ao capital”. Intermitência, nessa chave, é fragmentação e imprevisibilidade do trabalho, do rendimento e do tempo disponível. [...]",
           "link": "https://blogdaboitempo.com.br/2026/12/02/a-triade-do-trabalho-e-a-pergunta-pela-experiencia/",
           "publishedOn": "2026-12-02T11:00:00.000Z",
-          "wordCount": 5596,
+          "wordCount": 5591,
           "title": "A tríade do trabalho e a pergunta pela experiência",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/0g0a2569.webp?fit=1024%2C768&ssl=1"
         },
