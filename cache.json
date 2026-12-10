@@ -6,6 +6,16 @@
       "siteUrl": "https://jornalofuturo.com.br",
       "articles": [
         {
+          "id": "TxUOqZ",
+          "author": null,
+          "description": "Enquanto as queimadas avançam sobre territórios indígenas e comunidades rurais, a expansão agropecuária e a austeridade fiscal aprofundam a destruição ambiental",
+          "link": "https://jornalofuturo.com.br/artigo/TxUOqZ-o-agronegocio-incendeia-a-amazonia",
+          "publishedOn": "2026-12-10T03:00:00.000Z",
+          "wordCount": 1876,
+          "title": "O agronegócio incendeia a Amazônia",
+          "imageUrl": "https://media.jornalofuturo.com.br/queimadas-1000x666.webp"
+        },
+        {
           "id": "OwUoZS",
           "author": null,
           "description": "Sob o mote “Em defesa dos povos indígenas”, mobilizações reuniram indígenas e apoiadores, entre estudantes e trabalhadores, para denunciar a escalada da violência e cobrar a garantia de seus direitos",
@@ -44,16 +54,6 @@
           "wordCount": 2837,
           "title": "Avançam a conciliação e os acordos de cúpula em favor dos golpistas",
           "imageUrl": "https://media.jornalofuturo.com.br/O%20FUTURO_n28_modificado-4-923x700.png"
-        },
-        {
-          "id": "mBkTpm",
-          "author": null,
-          "description": "Após o segundo turno, o então ministro da Fazenda, Dário Durigan, procurou tranquilizar os bancos e fundos de investimento ao anunciar que o governo Lula-Alckmin trabalharia para aproximar o resultado das contas públicas do centro da meta fiscal",
-          "link": "https://jornalofuturo.com.br/artigo/mBkTpm-ajuste-fiscal-de-lula-expoe-os-limites-da-frente-ampla",
-          "publishedOn": "2026-12-06T03:00:00.000Z",
-          "wordCount": 2903,
-          "title": "Ajuste fiscal de Lula expõe os limites da frente ampla",
-          "imageUrl": "https://media.jornalofuturo.com.br/unnamed-1280x769.jpg"
         }
       ]
     },
@@ -165,10 +165,157 @@
       ]
     },
     {
+      "title": "Opinião Socialista",
+      "feedUrl": "https://www.opiniaosocialista.com.br/feed",
+      "siteUrl": "https://opiniaosocialista.com.br/",
+      "articles": [
+        {
+          "id": "6b1ab439c63e300306484aaa",
+          "author": "Direção Nacional do PSTU",
+          "description": "Merendeira foi presa em uma agência do INSS. O marido e o filho pequeno haviam sido executados pela Polícia Militar durante a chamada \"Operação Verão\"",
+          "link": "https://opiniaosocialista.com.br/liberdade-para-beatriz-silva/",
+          "publishedOn": "2026-12-10T14:21:22.000Z",
+          "wordCount": 929,
+          "title": "Liberdade para Beatriz Silva, mãe do menino Ryan",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/liberdade-beatriz.webp"
+        },
+        {
+          "id": "6b1a9beec63e300306484a95",
+          "author": "Redação",
+          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
+          "link": "https://opiniaosocialista.com.br/as-artimanhas-do-novo-ajuste-fiscal-de-lula/",
+          "publishedOn": "2026-12-10T12:33:13.000Z",
+          "wordCount": 428,
+          "title": "As artimanhas do NOVO AJUSTE FISCAL de Lula",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
+        },
+        {
+          "id": "6b196799b79e7a48925f7780",
+          "author": "Érika Andreassy",
+          "description": "A decisão da Suprema Corte da Espanha de confirmar a absolvição de Daniel Alves, acusado de estupro de uma jovem em Barcelona, é revoltante e representa mais um episódio de violência institucional contra as mulheres.\nEstamos falando de uma mulher que",
+          "link": "https://opiniaosocialista.com.br/daniel-alves-foi-absolvido-e-quem-faz-justica-a-mulher/",
+          "publishedOn": "2026-12-09T14:43:24.000Z",
+          "wordCount": 1427,
+          "title": "Daniel Alves foi absolvido. E quem faz justiça à mulher?",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/daniel-alves_absolvido.webp"
+        },
+        {
+          "id": "6b18885fb79e7a48925f7746",
+          "author": "Joana Salay",
+          "description": "A ida de parte da Revolução Solidária para o PT abre a disputa pela maioria na bancada e pela direção do PSOL. Na primeira reunião do Diretório Nacional sob essa nova correlação de forças, o partido decidiu seguir na base de Lula",
+          "link": "https://opiniaosocialista.com.br/boulos-vai-para-o-pt-e-o-psol-para-onde-vai/",
+          "publishedOn": "2026-12-08T22:55:19.000Z",
+          "wordCount": 1939,
+          "title": "Boulos vai para o PT. E o PSOL, para onde vai?",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/guilherme-boulos-Foto-Renato-Araujo-Camara-dos-Deputados.webp"
+        },
+        {
+          "id": "6b187404b79e7a48925f7721",
+          "author": "Redação",
+          "description": "O governo Lula apresentou nesta segunda-feira, 7, uma nova rodada do ajuste fiscal iniciado no chamado \"Plano Moretti\" e que ainda promete novas medidas de cortes de gastos. Anunciado pelo atual ministro Dario Durigan, ao lado do futuro ministro, o banqueiro Luiz Trabuco, esse novo ajuste aprofunda ainda",
+          "link": "https://opiniaosocialista.com.br/por-tras-das-cortinas-de-fumaca-novo-ajuste-fiscal-atinge-em-cheio-os-trabalhadores/",
+          "publishedOn": "2026-12-08T21:34:12.000Z",
+          "wordCount": 2149,
+          "title": "Por trás das cortinas de fumaça, novo ajuste fiscal atinge em cheio os trabalhadores",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/Trabuco-e-Durigan.webp"
+        },
+        {
+          "id": "6b172ac8b79e7a48925f76fd",
+          "author": "Renata França",
+          "description": "O balanço das privatizações promovidas por Tarcísio de Freitas em São Paulo não tardou a aparecer! Além dos acidentes e descarrilamentos que se tornaram cotidianos nos trens das linhas concedidas à Trivia, a conta da privatizaç",
+          "link": "https://opiniaosocialista.com.br/o-fracasso-da-privatizacao-da-sabesp-a-conta-fica-para-o-povo-e-os-lucros-para-os-acionistas/",
+          "publishedOn": "2026-12-07T21:56:18.000Z",
+          "wordCount": 1526,
+          "title": "O fracasso da privatização da Sabesp: a conta fica para o povo, e os lucros para os acionistas",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/tarcisio.jpeg"
+        },
+        {
+          "id": "6b170ab1b79e7a48925f76b6",
+          "author": "PSTU-SP",
+          "description": "Grupo de homens invadiu a ocupação organizada pelo movimento no bairro do Bom Retiro neste domingo, 6, efetuou disparos de arma de fogo e agrediu fisicamente as mulheres que estavam no local",
+          "link": "https://opiniaosocialista.com.br/toda-solidariedade-a-ocupacao-laudelina-de-campos-melo-repudio-a-agressao-fascista/",
+          "publishedOn": "2026-12-07T19:49:43.000Z",
+          "wordCount": 986,
+          "title": "Toda solidariedade à ocupação Laudelina de Campos Melo! Repúdio à agressão fascista!",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/olga-benario--1--1.webp"
+        },
+        {
+          "id": "6b16aee4b79e7a48925f75f0",
+          "author": "Glauco Aiex Corrêa, de Barra do Piraí (RJ)",
+          "description": "Na segunda-feira, num dia quase sem chuva, a usina do Funil soltou mais água do que recebia para esvaziar a represa, seguindo uma regra do ONS. Essa água leva de 18 a 20 horas até Barra do Piraí e chegou na terça, junto com a água da chuva forte da madrugada, na hora do pico.",
+          "link": "https://opiniaosocialista.com.br/barra-do-pirai-a-cheia-de-1o-de-dezembro-saiu-de-um-gabinete/",
+          "publishedOn": "2026-12-07T19:32:29.000Z",
+          "wordCount": 3971,
+          "title": "Barra do Piraí: a cheia de 1º de dezembro saiu de um gabinete",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/barra-do-pirai-whatsapp-image-2026-11-26-at-09.47.02.jpg"
+        },
+        {
+          "id": "6b16ee32b79e7a48925f7660",
+          "author": "CSP Conlutas",
+          "description": "A CSP-Conlutas manifesta total solidariedade às mulheres do Movimento Olga Benário, vítimas de um ataque armado neste domingo (6), no centro de São Paulo. Um grupo de homens invadiu a ocupação organizada pelo movimento no bairro do Bom Retiro, efetuou",
+          "link": "https://opiniaosocialista.com.br/toda-solidariedade-ao-movimento-olga-benario-e-repudio-aos-ataques-contra-mulheres-em-sao-paulo/",
+          "publishedOn": "2026-12-07T17:36:56.000Z",
+          "wordCount": 1007,
+          "title": "Toda solidariedade ao Movimento Olga Benário e repúdio aos ataques contra mulheres em São Paulo",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/olga-benario--1-.webp"
+        },
+        {
+          "id": "6b16b0fab79e7a48925f7607",
+          "author": "Vera, de São Paulo (SP)",
+          "description": "Soberania e reparação histórica negra e indígena: tudo a ver",
+          "link": "https://opiniaosocialista.com.br/novembro-acabou-mas-a-luta-por-reparacao-e-soberania-nao/",
+          "publishedOn": "2026-12-07T13:35:10.000Z",
+          "wordCount": 3032,
+          "title": "Novembro acabou, mas a luta por reparação e soberania, não!",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/marcha_periferia.webp"
+        },
+        {
+          "id": "6b15fa65b79e7a48925f759d",
+          "author": "Vanessa Mendonça",
+          "description": "Ato em 3 de dezembro marcou o início da jornada de luta e reuniu famílias ameaçadas de despejo, movimentos populares e organizações que exigem uma política de moradia digna para a classe trabalhadora",
+          "link": "https://opiniaosocialista.com.br/natal-sem-despejo-ocupacoes-e-movimentos-populares-vao-as-ruas-em-defesa-da-moradia/",
+          "publishedOn": "2026-12-07T00:20:30.000Z",
+          "wordCount": 1203,
+          "title": "Natal sem despejo: Ocupações e movimentos populares vão às ruas em defesa da moradia",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/despejjo-zero.webp"
+        }
+      ]
+    },
+    {
       "title": "Esquerda Diário",
       "feedUrl": "https://www.esquerdadiario.com.br/spip.php?page=backend",
       "siteUrl": "https://www.esquerdadiario.com.br/",
       "articles": [
+        {
+          "id": "https://www.esquerdadiario.com.br/Manifestacoes-em-todo-o-pais-exigem-demarcacao-e-defesa-da-Amazonia-denunciando-queimadas",
+          "author": "Redação",
+          "description": "Povos Indígenas e organizações políticas realizaram atos por todo o país nesta quarta-feira, denunciando as queimadas criminosas e as invasões nos territórios indígenas, e exigindo demarcação.\n10-12-2026\n\n/ Política, Povos indígenas, Indígenas, resistência indígena, Queimadas, Crise ecológica",
+          "link": "https://www.esquerdadiario.com.br/Manifestacoes-em-todo-o-pais-exigem-demarcacao-e-defesa-da-Amazonia-denunciando-queimadas",
+          "publishedOn": "2026-12-10T14:38:37.000Z",
+          "wordCount": null,
+          "title": "Manifestações em todo o país exigem demarcação e defesa da Amazônia, denunciando queimadas criminosas",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Camilo-Santana-tentou-dar-o-calote-no-fim-da-6x1-na-calada-da-noite",
+          "author": "Redação",
+          "description": "Na madrugada desta quinta-feira (09) o líder do PT Camilo Santana, teve que voltar atrás com o trecho da PEC do Ajuste Fiscal em que atacava a escala 6x1, conquistada com muita mobilização e luta dos trabalhadores, após pressão popular.\n10-12-2026\n\n/ Política, Camilo Santana (PT), Escala 6x1, ajuste fiscal",
+          "link": "https://www.esquerdadiario.com.br/Camilo-Santana-tentou-dar-o-calote-no-fim-da-6x1-na-calada-da-noite",
+          "publishedOn": "2026-12-10T12:37:18.000Z",
+          "wordCount": null,
+          "title": "Camilo Santana tentou dar o calote no fim da 6x1 na calada da noite",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Nova-PEC-de-ajuste-fiscal-subordina-os-direitos-sociais-a-trajetoria-da-divida",
+          "author": "Pedro Oliveira",
+          "description": "Com a nova PEC de ajuste fiscal do governo Lula, os gastos sociais passam a ser determinados pelo aumento da relação dívida/PIB, tornando ainda mais restritivas as regras do Arcabouço Fiscal que já vem gerando inúmeros cortes e contingenciamentos de gastos. \n O novo pacote fiscal apresentado por Lula e Trabuco torna o Arcabouço Fiscal ainda mais restritivo. Além dos cortes já anunciados na educação, no BPC e em outras áreas ele cria um precedente bastante perverso: inscreve na Constituição (…)\n09-12-2026\n\n/ Política, Governo Lula-Alckmin, Arcabouço Fiscal, ajuste fiscal",
+          "link": "https://www.esquerdadiario.com.br/Nova-PEC-de-ajuste-fiscal-subordina-os-direitos-sociais-a-trajetoria-da-divida",
+          "publishedOn": "2026-12-10T02:50:01.000Z",
+          "wordCount": null,
+          "title": "Nova PEC de ajuste fiscal subordina os direitos sociais à trajetória da dívida",
+          "imageUrl": null
+        },
         {
           "id": "https://www.esquerdadiario.com.br/Em-meio-ao-caos-no-transporte-de-Sao-Paulo-bolsonarista-Nunes-associa-o-fim-da-6x1-a-um-possivel",
           "author": "Redação",
@@ -347,6 +494,21 @@
       "siteUrl": "https://www.intercept.com.br/",
       "articles": [
         {
+          "id": "https://www.intercept.com.br/?p=445990",
+          "author": "Gisele Lobato",
+          "description": "Desde 2023, lobby associa falsamente projetos contrários a interesses das plataformas a suposta tentativa de controle das redes pelo governo; estratégia voltou a ser usada na discussão de mercados digitais\nO post Extrema direita e big techs ressuscitam mentira sobre censura para barrar regulação das redes apareceu primeiro em Intercept Brasil.",
+          "link": "https://www.intercept.com.br/2026/12/10/extrema-direita-big-techs-mentira-censura/",
+          "publishedOn": "2026-12-10T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Extrema direita e big techs ressuscitam mentira sobre censura para barrar regulação das redes",
+          "enclosure": {
+            "url": "https://uploads.intercept.com.br/2026/12/Headerfeat-1-7.jpg",
+            "length": "1",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerfeat-1-7.jpg"
+        },
+        {
           "id": "https://www.intercept.com.br/?p=445982",
           "author": "Isabella Mota",
           "description": "Presidente aposta em frente ampla com Centrão e mercado para blindar 2027, mas enfrenta dilema de sucessão e representação.\nO post Novo governo Lula: os riscos da frente ampla, a escolha por Trabuco e o jogo para 2030 apareceu primeiro em Intercept Brasil.",
@@ -384,12 +546,22 @@
       "siteUrl": "https://ponte.org/",
       "articles": [
         {
+          "id": "https://ponte.org/?p=165185",
+          "author": "Paulo Batistella",
+          "description": "Iniciativa do projeto \"Os 9 Que Perdemos\" foi produzida por pesquisadoras do Caaf, um centro de estudos vinculado à Unifesp, em parceria com as famílias. Caso completou sete anos em 1º de dezembro, à espera do júri dos PMs réus\nO conteúdo Série relembra jovens mortos no Massacre de Paraisópolis a partir de pequenos objetos e memórias Pode ser acessado em Ponte Jornalismo.",
+          "link": "https://ponte.org/serie-relembra-vitimas-massacre-paraisopolis/",
+          "publishedOn": "2026-12-10T14:54:28.000Z",
+          "wordCount": 4365,
+          "title": "Série relembra jovens mortos no Massacre de Paraisópolis a partir de pequenos objetos e memórias",
+          "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/os-9-que-perdemos-caaf-ausencia-viva-reproducao.webp"
+        },
+        {
           "id": "https://ponte.org/?p=165202",
           "author": "Paulo Batistella",
           "description": "Familiares de vítimas da violência estatal formaram o movimento Vozes da Periferia, agora homenageado pela OAB local. Caso de uma delas repercutiu nacionalmente após policiais militares terem invadido um velório\nO conteúdo Mães recebem prêmio por combate à violência policial no interior de SP Pode ser acessado em Ponte Jornalismo.",
           "link": "https://ponte.org/maes-violencia-policial-premio-oab-bauru/",
           "publishedOn": "2026-12-09T18:06:23.000Z",
-          "wordCount": 3990,
+          "wordCount": 3935,
           "title": "Mães recebem prêmio por combate à violência policial no interior de SP",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/BCD467FD-D1FF-4013-A61C-5B5C1FCC3AD7.webp"
         },
@@ -409,7 +581,7 @@
           "description": "Congresso Nacional tem em tramitação uma PEC que pretende reduzir a maioridade penal para 16 anos. A Ponte listou perguntas e respostas sobre a medida, que, segundo indicam evidências científicas, deve piorar a segurança\nO conteúdo Tudo o que você precisa saber sobre a redução da maioridade penal Pode ser acessado em Ponte Jornalismo.",
           "link": "https://ponte.org/reducao-da-maioridade-penal-perguntas-e-respostas/",
           "publishedOn": "2026-12-08T13:11:40.000Z",
-          "wordCount": 6407,
+          "wordCount": 6467,
           "title": "Tudo o que você precisa saber sobre a redução da maioridade penal",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/10/charge-juniao-reducao-maioridade-penal.jpg.webp"
         },
@@ -440,6 +612,16 @@
       "feedUrl": "https://revistaopera.operamundi.uol.com.br/feed/",
       "siteUrl": "https://revistaopera.operamundi.uol.com.br",
       "articles": [
+        {
+          "id": "https://revistaopera.operamundi.uol.com.br/?p=75086",
+          "author": "Mondoweiss",
+          "description": "a última semana, protestos intensos eclodiram por todo o Líbano, levando a confrontos entre o Exército Libanês e simpatizantes da resistência libanesa. A atual onda de mobilização foi desencadeada, em grande parte, após 1º de dezembro, quando o gabinete libanês encaminhou o caso Dahr al-Baydar ao Conselho Judicial, um tribunal criminal excepcional com jurisdição sobre […]",
+          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/10/como-a-tentativa-de-processar-o-hezbollah-incendiou-as-ruas-do-libano/",
+          "publishedOn": "2026-12-10T16:22:32.000Z",
+          "wordCount": 4025,
+          "title": "Como a tentativa de processar o Hezbollah incendiou as ruas do Líbano",
+          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/hezbollah-libano.webp"
+        },
         {
           "id": "https://revistaopera.operamundi.uol.com.br/?p=75078",
           "author": "Agência Pública",
@@ -478,104 +660,104 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
-          "id": "https://operamundi.uol.com.br/?p=274050",
-          "author": "Rocio Paik",
-          "description": "Mais de mil alunos foram expulsos definitivamente de seus estabelecimentos de ensino desde o início da mobilização estudantil que sacode a França nos últimos meses, segundo anunciou nesta quarta-feira (09/12) o ministro da Educação, Édouard Geffray. O governo atribui as punições a episódios de violência, intimidação, depredação e bloqueios em escolas e universidades. Ao participar […]\nO post França expulsa mais de mil alunos após protestos estudantis: ‘tolerância zero’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/franca-expulsa-mais-de-mil-alunos-apos-protestos-estudantis-tolerancia-zero/",
-          "publishedOn": "2026-12-10T02:40:07.000Z",
-          "wordCount": 3594,
-          "title": "França expulsa mais de mil alunos após protestos estudantis: ‘tolerância zero’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hzbctvlxcaaz69s.jpeg"
+          "id": "https://operamundi.uol.com.br/?p=274131",
+          "author": "Tabitha Ramalho",
+          "description": "Em discurso, o primeiro-ministro cessante, Benjamin Netanyahu, atacou seu opositor, Gadi Eisenkot, que deve liderar o próximo governo de Israel. O Parlamento israelense, o Knesset, vota nesta quinta-feira (10/12) para decidir se aprova a coalizão de governo anunciada pelo partido Yashar, de Eisenkot, que depende de um voto de confiança para destituir o atual premiê. […]\nO post Netanyahu ataca Eisenkot e diz que futuro governo será ‘controlado por apoiadores do terrorismo’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/israel/netanyahu-ataca-eisenkot-e-diz-que-futuro-governo-sera-controlado-por-apoiadores-do-terrorismo/",
+          "publishedOn": "2026-12-10T19:00:25.000Z",
+          "wordCount": 4027,
+          "title": "Netanyahu ataca Eisenkot e diz que futuro governo será ‘controlado por apoiadores do terrorismo’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-10-154935-1024x542.png"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274047",
-          "author": "Rocio Paik",
-          "description": "O secretário do Conselho Supremo de Segurança Nacional do Irã, Mohsen Rezaei, expressou nesta quarta-feira (09/12) rejeição com relação às iniciativas do governo do Líbano, pressionado pelos Estados Unidos e Israel, de desarmar o movimento de resistência Hezbollah. Em um comentário direcionado à gestão de Joseph Aoun, o oficial iraniano reiterou que um povo não […]\nO post Irã garante que tentativa de desarmar Hezbollah está ‘fadada ao fracasso’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-israel-x-libano/ira-garante-que-tentativa-de-desarmar-hezbollah-esta-fadada-ao-fracasso/",
-          "publishedOn": "2026-12-10T01:40:28.000Z",
-          "wordCount": 4192,
-          "title": "Irã garante que tentativa de desarmar Hezbollah está ‘fadada ao fracasso’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1405090909205270039168754.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274044",
-          "author": "Rocio Paik",
-          "description": "O Parlamento de Israel, Knesset, vota nesta quinta-feira (10/12) para decidir se aprova a coalizão de governo anunciada pelo líder do partido Yashar, Gadi Eisenkot, que depende de um voto de confiança para destituir o primeiro-ministro Benjamin Netanyahu. A sessão foi inicialmente convocada às 14h pelo horário local (09h pelo horário de Brasília). Na quarta-feira […]\nO post Parlamento de Israel vota para aprovar governo Eisenkot nesta quinta (10) apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/israel/parlamento-de-israel-vota-para-aprovar-governo-eisenkot-nesta-quinta-10/",
-          "publishedOn": "2026-12-10T00:34:14.000Z",
-          "wordCount": 3960,
-          "title": "Parlamento de Israel vota para aprovar governo Eisenkot nesta quinta (10)",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hzguaeexwaamrol.jpeg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274009",
+          "id": "https://operamundi.uol.com.br/?p=274121",
           "author": "Raissa Neves",
-          "description": "O Congresso dos Estados Unidos retirou da versão final da Lei de Autorização de Defesa Nacional (NDAA, por sua sigla em inglês) para o ano fiscal de 2027 duas propostas que buscavam aprofundar a cooperação militar e o compartilhamento de informações de inteligência com Israel nesta segunda-feira (07/12). As disposições foram excluídas do texto divulgado […]\nO post Congresso dos EUA retira propostas de ampliação de cooperação militar com aliados apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/estados-unidos/congresso-dos-eua-retira-propostas-de-ampliacao-de-cooperacao-militar-com-aliados/",
-          "publishedOn": "2026-12-09T22:00:18.000Z",
-          "wordCount": 3784,
-          "title": "Congresso dos EUA retira propostas de ampliação de cooperação militar com aliados",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-09-134650.png"
+          "description": "O senador Flávio Bolsonaro (PL-RJ) contratou um escritório de advocacia especializado em imigração, com sede em Miami, na Flórida, para representá-lo nos Estados Unidos. A banca, chamada Arce Immigration Law, tem entre seus clientes a atriz francesa Rebecca Dayan, que interpretou a estilista italiana Elsa Peretti na minissérie Halston, da Netflix, e afirma ter ajudado […]\nO post Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/flavio-bolsonaro-indica-endereco-de-escritorio-de-imigracao-nos-eua-em-processo-no-stf/",
+          "publishedOn": "2026-12-10T18:10:30.000Z",
+          "wordCount": 4975,
+          "title": "Flávio Bolsonaro indica endereço de escritório de imigração nos EUA em processo no STF",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/fb-768x483-1.webp"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274035",
+          "id": "https://operamundi.uol.com.br/?p=273714",
           "author": "Raissa Neves",
-          "description": "A Suprema Corte dos Estados Unidos ouviu nesta quarta-feira (09/12) os argumentos das partes em um julgamento que questiona a legalidade das deportações de imigrantes para países terceiros, prática realizada pelo governo do presidente Donald Trump. Desde o início do segundo mandato do republicano em janeiro de 2025, mais de 29 mil imigrantes foram deportados […]\nO post Desde 2025, governo Trump já deportou quase 30 mil para países terceiros apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/direitos-humanos/desde-2025-governo-trump-ja-deportou-quase-30-mil-para-paises-terceiros/",
-          "publishedOn": "2026-12-09T20:44:55.000Z",
+          "description": "As redes sociais estão sendo bombardeadas por informações falsas e distorcidas sobre as mulheres do Afeganistão. Nesse cenário, estereótipos sobre o país e sua população são reforçados, especialmente em relação à situação feminina sob o governo do Talibã. O alerta é da antropóloga e docente da Universidade de São Paulo (USP) Francirosy Campos. Embora violações efetivas […]\nO post ‘Mulheres afegãs seguem resistindo’, destaca antropóloga ao analisar cenário sob Talibã apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/direitos-humanos/mulheres-afegas-seguem-resistindo-destaca-antropologa-ao-analisar-cenario-sob-taliba/",
+          "publishedOn": "2026-12-10T17:20:39.000Z",
+          "wordCount": 5687,
+          "title": "‘Mulheres afegãs seguem resistindo’, destaca antropóloga ao analisar cenário sob Talibã",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/download-6.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274115",
+          "author": "Paola Orlovas",
+          "description": "Oito meses após assumir a Presidência do Chile, o ultradireitista José Antonio Kast enfrenta uma queda de popularidade em meio aos cortes de gastos públicos e à alta dos preços dos combustíveis, conforme levanta reportagem publicada pelo jornal britânico Guardian nesta quinta-feira (10/12). De acordo com o instituto de pesquisas chileno Criteria, a aprovação de […]\nO post Chile: Kast perde apoio em meio a cortes de gastos públicos e alta dos combustíveis apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/chile-kast-perde-apoio-cortes-de-gastos-publicos-e-alta-dos-combustiveis/",
+          "publishedOn": "2026-12-10T16:40:58.000Z",
+          "wordCount": 4510,
+          "title": "Chile: Kast perde apoio em meio a cortes de gastos públicos e alta dos combustíveis",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/03/captura-de-tela-2026-03-27-103356.png"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274112",
+          "author": "Raissa Neves",
+          "description": "O jazz é anti-guerra; é contra a guerra no Vietnã; é a favor de Cuba; é pela libertação de todos os povos. Essa é a natureza do jazz. E isso não é exagero. Por quê? Porque o jazz é uma música nascida da opressão, nascida da escravidão do meu povo.” Em 1966, o saxofonista Archie […]\nO post Comunismo Free Jazz: vanguarda musical e libertação negra apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/comunismo-free-jazz-vanguarda-musical-e-libertacao-negra/",
+          "publishedOn": "2026-12-10T16:01:43.000Z",
+          "wordCount": 4943,
+          "title": "Comunismo Free Jazz: vanguarda musical e libertação negra",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/shepp_workman_mergentheim_07-scaled.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274095",
+          "author": "Paola Orlovas",
+          "description": "Seis em cada dez peruanos desaprovam a atuação do governo da presidente Keiko Fujimori diante dos efeitos do fenômeno climático El Niño, segundo pesquisa realizada pelo instituto Ipsos Peru e divulgada pela emissora teleSUR nesta quarta-feira (09/12). De acordo com o levantamento, realizado nos dias 3 e 4 de dezembro, 60% dos entrevistados desaprovam a […]\nO post Peru: 60% da população desaprova resposta do governo Fujimori aos efeitos do El Niño apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/peru-60-populacao-desaprova-resposta-do-governo-fujimori-ao-el-nino/",
+          "publishedOn": "2026-12-10T15:55:10.000Z",
+          "wordCount": 3593,
+          "title": "Peru: 60% da população desaprova resposta do governo Fujimori aos efeitos do El Niño",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/10/55589471724_3983b69c58_c.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274109",
+          "author": "Raissa Neves",
+          "description": "“Os maiores erros são a pressa antes do tempo, e a lentidão diante da oportunidade.” – Provérbio popular árabe Diz a sabedoria popular que “há males que vêm para bem”. Foi o que ocorreu com a surpresa da “onda vermelha” em outubro. A derrota avassaladora do primeiro turno de 4 de outubro foi um trauma […]\nO post Oportunidades perdidas apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/oportunidades-perdidas/",
+          "publishedOn": "2026-12-10T15:54:35.000Z",
+          "wordCount": 6057,
+          "title": "Oportunidades perdidas",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55690816024_a2048b7e47_c.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274098",
+          "author": "Tabitha Ramalho",
+          "description": "Em 1º de novembro de 2025, o Egito abriu oficialmente as portas de um projeto que levou mais de duas décadas para sair do papel: o Grande Museu Egípcio, conhecido pela sigla GEM, erguido a cerca de 2 quilômetros das pirâmides de Gizé. Um ano depois, o balanço vai além do número de visitantes. O […]\nO post Um ano depois, Grande Museu Egípcio muda o turismo no Egito e reacende o debate sobre peças levadas ao exterior apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opera-conteudo/um-ano-depois-grande-museu-egipcio-muda-o-turismo-no-egito-e-reacende-o-debate-sobre-pecas-levadas-ao-exterior/",
+          "publishedOn": "2026-12-10T14:51:17.000Z",
+          "wordCount": 6075,
+          "title": "Um ano depois, Grande Museu Egípcio muda o turismo no Egito e reacende o debate sobre peças levadas ao exterior",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/pexels-george-wang-2156194248-34467242-scaled.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274093",
+          "author": "Tabitha Ramalho",
+          "description": "O secretário de Defesa dos Estados Unidos, Pete Hegseth, comentou a tentativa de ataque contra Abelardo de la Espriella, denunciada pelo próprio presidente da Colômbia, que ameaçou encontrar e matar os autores. “Aos narcoterroristas: se vocês atacarem nossos parceiros da A3C [Coalizão das Américas contra os Cartéis], nós os caçaremos e os mataremos. Trabalharemos com […]\nO post EUA prometem ‘caçar e matar’ responsáveis por ataque contra presidente da Colômbia apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/eua-prometem-cacar-e-matar-responsaveis-por-ataque-contra-presidente-da-colombia/",
+          "publishedOn": "2026-12-10T14:36:29.000Z",
+          "wordCount": 4684,
+          "title": "EUA prometem ‘caçar e matar’ responsáveis por ataque contra presidente da Colômbia",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/08/colombian_president_abelardo_de_la_espriella-1-750x422-1-1.png"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274080",
+          "author": "Tabitha Ramalho",
+          "description": "O presidente da Argentina, Javier Milei, retirou a inscrição da entrada do Banco Central da República Argentina nesta quarta-feira (09/12), em Buenos Aires. O texto removido estabelecia que o órgão financeiro tinha o dever de impulsionar a estabilidade monetária e financeira, a geração de empregos e o avanço econômico com equidade social. A desinstalação física […]\nO post Milei arranca letreiro sobre emprego e equidade social do Banco Central argentino apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/milei-arranca-letreiro-sobre-emprego-e-equidade-social-do-banco-central-argentino/",
+          "publishedOn": "2026-12-10T13:50:43.000Z",
           "wordCount": 4229,
-          "title": "Desde 2025, governo Trump já deportou quase 30 mil para países terceiros",
-          "imageUrl": null
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274016",
-          "author": "Tatiana Carlotti",
-          "description": "Os confrontos entre as tropas do governo da Somália, presidido por Hassan Sheikh Mohamud, e as forças leais ao ex-governador do Estado do Sudoeste, Abdiaziz Hassan Mohamed Laftagareen, deixaram pelo menos três mortos e mais de 100 feridos em Baidoa, segundo a organização Médicos Sem Fronteiras (MSF). Os confrontos tiveram início no domingo (06/12) em […]\nO post Confrontos entre Exército e forças locais na Somália agravam crise humanitária apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/africa/confrontos-entre-exercito-e-forcas-locais-na-somalia-agravam-crise-humanitaria/",
-          "publishedOn": "2026-12-09T20:10:54.000Z",
-          "wordCount": 4119,
-          "title": "Confrontos entre Exército e forças locais na Somália agravam crise humanitária",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/525027004_1208070594697411_9197279318045998672_n.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274032",
-          "author": "Raissa Neves",
-          "description": "O ano era 1987. O Brasil vivenciava os estertores da ditadura militar e a transição para a democracia. Na tribuna, os parlamentares eleitos para a Assembleia Constituinte discutiam os direitos e garantias fundamentais que seriam incorporados à nova Constituição. Mas longe dali, na Região Amazônica, os discursos grandiloquentes sobre liberdade e democracia seguiam abafados pelos […]\nO post Massacre de São Bonifácio: chacina esquecida dos garimpeiros de Serra Pelada apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/pensar-a-historia/massacre-de-sao-bonifacio-chacina-esquecida-dos-garimpeiros-de-serra-pelada/",
-          "publishedOn": "2026-12-09T19:45:26.000Z",
-          "wordCount": 5179,
-          "title": "Massacre de São Bonifácio: chacina esquecida dos garimpeiros de Serra Pelada",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/3568.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274022",
-          "author": "Raissa Neves",
-          "description": "O cantor porto-riquenho, Bad Bunny, afirmou que a Casa Branca se tornou um “maldito show de comédia” e criticou o uso de sua música La Mudanza em vídeos do Serviço de Imigração e Alfândega dos Estados Unidos (ICE) sobre deportações de imigrantes. A canção considerada uma das maiores faixas do cantor em plataformas de streaming […]\nO post Bad Bunny critica governo dos EUA: ‘Casa Branca é show de comédia’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/estados-unidos/bad-bunny-critica-governo-dos-eua-casa-branca-e-show-de-comedia/",
-          "publishedOn": "2026-12-09T19:20:18.000Z",
-          "wordCount": 4123,
-          "title": "Bad Bunny critica governo dos EUA: ‘Casa Branca é show de comédia’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/imagem-do-whatsapp-de-2025-10-03-as-08.07.39_6b4adb64-1.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274024",
-          "author": "Paola Orlovas",
-          "description": "A eleição de Ulrich Siegmund, da Alternativa para a Alemanha (AfD), para chefiar o governo da Saxônia-Anhalt nesta terça-feira (08/12) foi noticiada por veículos da imprensa europeia como a primeira ascensão de um político de extrema direita ao comando de um estado alemão desde o fim da Segunda Guerra Mundial. Embora inédita para a AfD, […]\nO post Antes da AfD: como ex-nazistas voltaram ao poder após 1945 na Alemanha Ocidental apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/antes-da-afd-como-ex-nazistas-voltaram-ao-poder-apos-1945-alemanha-ocidental/",
-          "publishedOn": "2026-12-09T18:45:36.000Z",
-          "wordCount": 5540,
-          "title": "Antes da AfD: como ex-nazistas voltaram ao poder após 1945 na Alemanha Ocidental",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/kas-kiesinger_kurt_georg-bild-776-15-scaled-e1796841642929.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274007",
-          "author": "Paola Orlovas",
-          "description": "A União Europeia (UE) não chegou a um acordo na votação desta quarta-feira (09/12) sobre a retomada das importações de carne de frango e mel do Brasil, adiando novamente a decisão. O Comitê Permanente de Plantas, Animais, Alimentos e Rações (ScoPAFF, na sigla em inglês) do bloco se reuniu para votar o relatório de uma […]\nO post UE adia decisão sobre importação de frango e mel brasileiros apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/ue-adia-decisao-sobre-importacao-de-frango-e-mel-brasileiros/",
-          "publishedOn": "2026-12-09T18:30:23.000Z",
-          "wordCount": 3795,
-          "title": "UE adia decisão sobre importação de frango e mel brasileiros",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/honeycomb-3515871_1280.jpg"
+          "title": "Milei arranca letreiro sobre emprego e equidade social do Banco Central argentino",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hzibx2dwuaa0o55.jpg"
         }
       ]
     },
@@ -591,12 +773,22 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=237819",
+          "author": "Editor Executivo",
+          "description": "Em entrevista ao The New York Times, a presidente interina da Venezuela fez da imposição militar ianque seu programa de governo: eletricidade aberta aos monopólios estrangeiros, receitas do petróleo nas mãos do Tesouro do EUA e Pentágono de volta aos quartéis. Nas ruas, cresce o repúdio do povo venezuelano à entrega da nação.",
+          "link": "https://anovademocracia.com.br/delcy-rodriguez-sequestro-maduro-trump/",
+          "publishedOn": "2026-12-10T19:20:21.000Z",
+          "wordCount": 8031,
+          "title": "Lacaia Delcy Rodríguez chama sequestro de Maduro de ‘início de uma transformação’ e bajula Trump",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/BYPNIBD4URKLDGJGRLJ6WCXLZU-1024x683.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=237784",
           "author": "Redação de AND",
           "description": "Acordo com participação do banqueiro Trabuco reduz de R$ 17,2 bilhões para R$ 10,8 bilhões o corte nas emendas parlamentares de 2027. Ao mesmo tempo, o Congresso de corruptos quer impor um teto de gastos ainda mais rígido, como exige o “mercado”. Intocadas, as emendas individuais seguem irrigando os currais eleitorais do “centrão” e da extrema direita.",
           "link": "https://anovademocracia.com.br/governo-congresso-emendas-teto-de-gastos/",
           "publishedOn": "2026-12-09T21:55:07.000Z",
-          "wordCount": 8704,
+          "wordCount": 8701,
           "title": "Governo e Congresso aliviam corte nas emendas e negociam apertar o teto de gastos",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/lula-motta-alcolumbre-1024x683.jpg"
         },
@@ -606,7 +798,7 @@
           "description": "A mesa reunirá João Cláudio Pitillo, do canal Guerra Patriótica, Victor Bellizia, diretor de A Nova Democracia, uma representante da Liga Anti-imperialista no Rio de Janeiro e Luiz Mergulhão, da Associação Cultural José Martí. O debate precederá a premiação do IV Concurso Literário de AND.",
           "link": "https://anovademocracia.com.br/iv-concurso-literario-joao-claudio-pitillo-do-canal-guerra-patriotica-e-associacao-cultural-jose-marti-estarao-na-mesa-de-situacao-politica/",
           "publishedOn": "2026-12-09T20:42:53.000Z",
-          "wordCount": 7165,
+          "wordCount": 7162,
           "title": "IV Concurso Literário: João Cláudio Pitillo, do canal ‘Guerra Patriótica’ e Associação Cultural José Martí estarão na mesa de situação política",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-17.13.57.jpeg"
         },
@@ -616,7 +808,7 @@
           "description": "Gadi Eisenkot integrou o gabinete de guerra do genocídio em Gaza, é o autor da doutrina da “força desproporcional” contra bairros inteiros e já prometeu a Trump realizar o sonho ianque de desarmar a Resistência Palestina. Isolada no mundo desde o Dilúvio de Al-Aqsa, a entidade sionista troca de carrasco para tentar “virar a página” da ocupação.",
           "link": "https://anovademocracia.com.br/chefe-exercito-sionista-governo-netanyahu/",
           "publishedOn": "2026-12-09T11:52:52.000Z",
-          "wordCount": 10432,
+          "wordCount": 10429,
           "title": "Troca de carrasco: ex-chefe do Exército sionista costura governo para tirar Netanyahu e ‘virar a página’ da ocupação",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/eisenkot-netanyahu-1024x683.webp"
         },
@@ -626,7 +818,7 @@
           "description": "Com medidas de vitrine contra “privilégios”, o pacote de “ajuste fiscal” apresentado em 7 de dezembro tenta apagar o desgaste do “tesouraço”, mas poupa os juros da dívida, os supersalários dos togados e mantém de pé o que engorda a extrema direita: o calote do latifúndio, as emendas recordes do “centrão” e do PL e o domínio das Big Techs.",
           "link": "https://anovademocracia.com.br/ajuste-fiscal-cocegas-mercado-tira-do-povo/",
           "publishedOn": "2026-12-09T00:16:17.000Z",
-          "wordCount": 9662,
+          "wordCount": 9659,
           "title": "Pente-fino no aposentado, cócegas no banqueiro: novo ‘ajuste fiscal’ tira do povo e ainda é pouco para o ‘mercado’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/dario-durigan-luiz-carlos-trabuco-1024x683.jpg"
         },
@@ -636,7 +828,7 @@
           "description": "Oito dias depois de a PM espancar as ocupantes, entre 30 e 40 homens armados feriram ao menos nove mulheres no Bom Retiro e saíram livres, com o ataque registrado pela polícia como “rixa”; diante de três anos seguidos de recorde de feminicídios, o Movimento Feminino Popular conclama as mulheres do povo a organizar a autodefesa.",
           "link": "https://anovademocracia.com.br/bando-fascista-ataca-ocupacao-mulheres-sp/",
           "publishedOn": "2026-12-08T22:27:44.000Z",
-          "wordCount": 9917,
+          "wordCount": 9914,
           "title": "Bando armado fascista ataca ocupação de mulheres em SP e é liberado pela polícia",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ocupacao-olga-benario-sp.webp"
         },
@@ -646,7 +838,7 @@
           "description": "Moradores do Guarani denunciam o abandono do poder público e cobram assistência. Das 20 medidas urgentes de drenagem previstas entre 2014 e 2016, só uma havia saído do papel em 2024, e apenas em parte.",
           "link": "https://anovademocracia.com.br/povo-cabo-frio-alagamentos/",
           "publishedOn": "2026-12-08T14:47:39.000Z",
-          "wordCount": 7741,
+          "wordCount": 7738,
           "title": "RJ: Povo de Cabo Frio perde tudo nos alagamentos enquanto burocracia municipal acumula promessas",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1_captura_de_tela_2026_11_26_135312-39766935.png"
         },
@@ -656,7 +848,7 @@
           "description": "Um aposentado de 76 anos mostrou uma conta de R$ 241 enquanto enfrentava a falta d’água em casa. Moradores de Arraial do Cabo afirmam que o problema se repete a cada verão.",
           "link": "https://anovademocracia.com.br/rj-sem-agua-ha-mais-de-tres-semanas-moradores-do-morro-da-cabocla-denunciam-cobranca-da-prolagos/",
           "publishedOn": "2026-12-08T13:53:01.000Z",
-          "wordCount": 7340,
+          "wordCount": 7337,
           "title": "RJ: Sem água há mais de três semanas, moradores do Morro da Cabocla denunciam cobrança da Prolagos",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-7.png"
         },
@@ -666,7 +858,7 @@
           "description": "A ABRAPO reuniu advogados populares, lideranças indígenas e movimentos sociais na Faculdade de Direito da UERJ para debater a PEC da Segurança Pública, a origem colonial do aparato repressivo e a criminalização da luta popular.",
           "link": "https://anovademocracia.com.br/rj-abrapo-e-organizacoes-populares-denunciam-estado-policial-em-palestra-na-uerj/",
           "publishedOn": "2026-12-08T12:46:19.000Z",
-          "wordCount": 7894,
+          "wordCount": 7891,
           "title": "RJ: ABRAPO e organizações populares denunciam Estado policial em palestra na UERJ",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-16.jpeg"
         },
@@ -676,19 +868,9 @@
           "description": "Beatriz Bissio, Fernando Resende, André Queiroz e representante do Movimento Arapuca, da Escola de Belas Artes da UFRJ, participarão do debate que abrirá a programação do festival, nesta sexta-feira (11/12), na Lapa, Rio de Janeiro.",
           "link": "https://anovademocracia.com.br/festival-literario-de-and-reunira-intelectuais-e-artistas-em-mesa-sobre-arte-e-anti-imperialismo/",
           "publishedOn": "2026-12-08T00:31:02.000Z",
-          "wordCount": 7287,
+          "wordCount": 7284,
           "title": "Festival Literário de AND reunirá intelectuais e artistas em mesa sobre arte e anti-imperialismo",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-22-at-11.17.25-1.jpeg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237685",
-          "author": "Redação de AND",
-          "description": "Em entrevista ao AND, o coordenador da Comissão Guarani Yvyrupa, Ilson Soares, denuncia que o povo Avá-Guarani “sobreviveu a uma tentativa de extermínio” por parte dos latifundiários e das polícias, com um Judiciário que serve de “empregado jurídico para fazendeiros cometerem crimes e saírem impunes”.",
-          "link": "https://anovademocracia.com.br/policia-ava-guarani-despejo-parana/",
-          "publishedOn": "2026-12-08T00:28:34.000Z",
-          "wordCount": 10454,
-          "title": "Polícia derruba casas e fere indígenas Avá-Guarani em despejo no Paraná",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/AG01_cimi_tratores.jpg.jpeg"
         }
       ]
     },
@@ -703,6 +885,36 @@
       "feedUrl": "http://www.outraspalavras.net/feed/",
       "siteUrl": "https://outraspalavras.net/",
       "articles": [
+        {
+          "id": "https://outraspalavras.net/?p=3214083",
+          "author": "Ernenek Mejía",
+          "description": "Movimentos de Chiapas organizam caravanas para apoiar famílias que tiveram entes sequestrados. Em país de violência endêmica, há mais de 130 mil desaparecidos. Solidariedade, escuta e cuidado reforçam traço comum de autonomia diante de resposta vazia das instituições\nThe post México: os zapatistas encontram-se com os “buscadores” appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/crise-civilizatoria/mexico-os-zapatistas-encontram-se-com-os-buscadores/",
+          "publishedOn": "2026-12-10T19:20:09.000Z",
+          "wordCount": 4342,
+          "title": "México: os zapatistas encontram-se com os “buscadores”",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4960776571249692028_y.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214064",
+          "author": "Guilherme Mucelin",
+          "description": "Durante muito tempo, a Amazônia foi vista como reserva de recursos naturais ou território à espera do “desenvolvimento”. Hoje, satélites, […]\nThe post Amazônia e IA: caminhos para o futuro do Direito e o Direito do futuro appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/leia-tambem/amazonia-e-ia-caminhos-para-o-futuro-do-direito-e-o-direito-do-futuro/",
+          "publishedOn": "2026-12-10T17:09:03.000Z",
+          "wordCount": 3138,
+          "title": "Amazônia e IA: caminhos para o futuro do Direito e o Direito do futuro",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214059",
+          "author": "Jean Marc von der Weid",
+          "description": "Depois do espetacular movimento espontâneo da sociedade, nas ruas e nas redes, derrotando a direita golpista no segundo turno das […]\nThe post Qual deveria ser o programa de governo de Lula 4 appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/leia-tambem/qual-deveria-ser-o-programa-de-governo-de-lula-4/",
+          "publishedOn": "2026-12-10T17:03:56.000Z",
+          "wordCount": 6122,
+          "title": "Qual deveria ser o programa de governo de Lula 4",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
+        },
         {
           "id": "https://outraspalavras.net/?p=3213889",
           "author": "Ivan da Costa Marques",
@@ -719,7 +931,7 @@
           "description": "Livro ainda inédito no Brasil conta a história da Copa do Mundo sob a perspectiva sul-americana. Da falha de Barbosa em 1950, passando pelo 7 a 1 e a idolatria por Neymar, autores dissecam instituições como a Fifa, corrupção e questões de gênero que atravessam essa história\nThe post <i>Mundiales</i>: Decifrando a cultura e os vilões no futebol appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/mundiales-decifrando-a-cultura-e-os-viloes-no-futebol/",
           "publishedOn": "2026-12-09T21:31:32.000Z",
-          "wordCount": 10474,
+          "wordCount": 10471,
           "title": "Mundiales: Decifrando a cultura e os vilões no futebol",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4958524771436006759.jpg"
         },
@@ -729,7 +941,7 @@
           "description": "Em conferências internacionais, Lula rejeita ambições dos EUA. Mas elas insinuam-se em aquisições de jazidas e contratos que aviltam a soberania. Em breve, decisões cruciais dirão que movimento prevalecerá. Roteiro para entender o que está em jogo\nThe post Terras raras: por onde escorre a riqueza do Brasil appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/alemdamercadoria/terrasraras-por-onde-escorre-a-riqueza-do-brasil/",
           "publishedOn": "2026-12-09T20:38:30.000Z",
-          "wordCount": 5676,
+          "wordCount": 5701,
           "title": "Terras raras: por onde escorre a riqueza do Brasil",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Sem-titulo1-2.jpg"
         },
@@ -739,7 +951,7 @@
           "description": "Ao Nosso Presidente reeleito Lula e à nossa Primeira-Dama Janja da Silva,Ao Nosso Vice-Presidente reeleito Geraldo e à Vice-Primeira-Dama Lu […]\nThe post Manifesto da Frente digital “Ana Clara” appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/sem-categoria/manifesto-da-frente-digital-ana-clara/",
           "publishedOn": "2026-12-09T19:38:55.000Z",
-          "wordCount": 10967,
+          "wordCount": 10985,
           "title": "Manifesto da Frente digital “Ana Clara”",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/11/img_default1-1500x900.png"
         },
@@ -749,7 +961,7 @@
           "description": "Planejamento integrado, essencial nas altas temporadas, é quase inexistente na capital paraibana. O transporte continua precário, o abastecimento de água é problemático e faltam políticas de geração de empregos. A grande beneficiada é a especulação imobiliária…\nThe post João Pessoa: O que acontece nos novos pólos turísticos  appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/outras-cidades/joao-pessoa-o-que-acontece-nos-novos-polos-turisticos/",
           "publishedOn": "2026-12-09T19:06:36.000Z",
-          "wordCount": 5437,
+          "wordCount": 5444,
           "title": "João Pessoa: O que acontece nos novos pólos turísticos",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4958524771436006748_x.jpg"
         },
@@ -769,39 +981,9 @@
           "description": "Houve conquistas sociais com Sánchez e luta por moradia tomou as ruas. Mas a ultradireita mobilizou discurso xenófobo para encontrar culpados – e conquistou votos em bairros populares e jovens homens. Quais devem ser os próximos passos da esquerda?\nThe post Espanha: Como a ultradireita chegou ao poder appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/espanha-como-a-ultradireita-chegou-ao-poder/",
           "publishedOn": "2026-12-09T18:26:41.000Z",
-          "wordCount": 5419,
+          "wordCount": 5408,
           "title": "Espanha: Como a ultradireita chegou ao poder",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4958524771436006730_y.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3213915",
-          "author": "Clemente Ganz Lúcio",
-          "description": "Nesta quinta-feira, 10 de dezembro, o Conselho de Desenvolvimento Econômico Social Sustentável (CDESS), o Conselhão, entrega ao presidente Luiz Inácio […]\nThe post Uma estratégia nacional para enfrentar as desigualdades appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/leia-tambem/uma-estrategia-nacional-para-enfrentar-as-desigualdades/",
-          "publishedOn": "2026-12-09T18:20:34.000Z",
-          "wordCount": 3367,
-          "title": "Uma estratégia nacional para enfrentar as desigualdades",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3213774",
-          "author": "Pedro Paulo Zahluth Bastos",
-          "description": "Examinamos o “ajuste fiscal” em duas etapas. Há cortes de direitos. Medidas afetam despesa social e infraestrutura – e poupam os juros. Teto de gastos volta à Constituição. Tributação do andar de cima, o gol a favor, dependerá do Congresso\nThe post No pós-eleição, 3×1 para os mercados appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/crise-brasileira/no-pos-eleicao-3x1-para-os-mercados/",
-          "publishedOn": "2026-12-08T22:10:55.000Z",
-          "wordCount": 8291,
-          "title": "No pós-eleição, 3×1 para os mercados",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/261208-Derrota.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3213696",
-          "author": "Chico Whitaker",
-          "description": "Turquia propõe a produção de drones que matam sem comando humano também no país. Governo parece se interessar. Mas qual a fronteira entre segurança nacional e estímulo à indústria bélica? Busca por receitas vale o risco, mesmo que indireto, de participar de crimes de guerra?\nThe post O Brasil deve produzir armas autônomas? appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/tecnologiaemdisputa/o-brasil-deve-ter-digitais-em-guerras/",
-          "publishedOn": "2026-12-08T21:12:13.000Z",
-          "wordCount": 3475,
-          "title": "O Brasil deve produzir armas autônomas?",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/261209-ArmasAutonomas.jpg"
         }
       ]
     },
@@ -828,12 +1010,22 @@
       "siteUrl": "https://blogdaboitempo.com.br",
       "articles": [
         {
+          "id": "https://blogdaboitempo.com.br/?p=69209",
+          "author": "Boitempo",
+          "description": "Leia a resenha de Cauana Mestre e Pedro Jucá sobre \"Tudo pode ser visto\", documentário  de Nathan Fielder e Lance Oppenheim.",
+          "link": "https://blogdaboitempo.com.br/2026/12/10/tudo-pode-mesmo-ser-visto/",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": 3583,
+          "title": "Tudo pode mesmo ser visto?",
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/mnu5cNfijdbuU4iWrV2Lg7AfM0J.webp?fit=827%2C1200&ssl=1"
+        },
+        {
           "id": "https://blogdaboitempo.com.br/?p=69151",
           "author": "Boitempo",
           "description": "Para Renata Cardoso e Guilherme Djean, a insistência do mercado em ficar silente revela menos um diagnóstico técnico e mais as disputas pelo fundo público e o exercício das causas contrariantes, que servem como paliativos de curto e médio prazo à queda tendencial da taxa de lucro. Por isso, todo ajuste fiscal será insuficiente para a Faria Lima.",
           "link": "https://blogdaboitempo.com.br/2026/12/09/todo-ajuste-fiscal-sera-insuficiente-a-faria-lima/",
           "publishedOn": "2026-12-09T11:00:00.000Z",
-          "wordCount": 5661,
+          "wordCount": 5677,
           "title": "Todo ajuste fiscal será insuficiente à Faria Lima",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/maioridade_12-11-26-3_0.jpg?fit=1200%2C785&ssl=1"
         },
