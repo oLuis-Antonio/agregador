@@ -14,16 +14,6 @@
           "wordCount": 2357,
           "title": "A vitrine da \"inclusão\" e os mortos do CRUSP: o que a USP esconde por trás do abandono e das grades",
           "imageUrl": "https://media.jornalofuturo.com.br/IMG_6714.JPG-1200x630.jpg"
-        },
-        {
-          "id": "iKO86a",
-          "author": null,
-          "description": "Enquanto os governos europeus ampliam os gastos militares, trabalhadores se levantam contra a austeridade, os baixos salários, a crise habitacional e a precarização dos serviços públicos",
-          "link": "https://jornalofuturo.com.br/artigo/iKO86a-greves-na-europa-crise-e-ameaca-de-guerras-imperialistas-empurram-trabalhadores-as-ruas",
-          "publishedOn": "2026-12-11T03:00:00.000Z",
-          "wordCount": 2649,
-          "title": "Greves na Europa: crise e ameaça de guerras imperialistas empurram trabalhadores às ruas",
-          "imageUrl": "https://media.jornalofuturo.com.br/O%20FUTURO_n28_modificado-8-1280x805.png"
         }
       ]
     },
@@ -33,12 +23,22 @@
       "siteUrl": "https://averdade.org.br/",
       "articles": [
         {
+          "id": "https://averdade.org.br/?p=63657",
+          "author": "Leonardo de Paula",
+          "description": "Há anos, os moradores do Conjunto Residencial da USP denunciam as péssimas condições de permanência dentro da universidade, que vão desde os problemas estruturais, como as infiltrações, o mofo e o abandono de espaços coletivos dos blocos, até as condições de saúde mental que têm acometido essa parcela dos estudantes. Em memória aos moradores que […]",
+          "link": "https://averdade.org.br/2026/12/moradores-do-crusp-protestam-apos-duas-mortes-na-moradia-estudantil-da-usp/",
+          "publishedOn": "2026-12-16T01:12:22.000Z",
+          "wordCount": 7853,
+          "title": "Moradores do CRUSP protestam após duas mortes na moradia estudantil da USP",
+          "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/12/IMG_2038-1024x683.jpg"
+        },
+        {
           "id": "https://averdade.org.br/?p=63646",
           "author": "Felipe Annunziata",
           "description": "6º Congresso da UJR se reuniu na Universidade Federal Rural do Rio de Janeiro reunindo delegações de vários estados do pais e do exterior.  Kethlyn Kethriny e Yasmin Campos | Seropédica (RJ) JUVEMTUDE – Ser jovem é ter vontade de mudar o mundo, é se rebelar diante de cada injustiça, é ser desapegado com as […]",
           "link": "https://averdade.org.br/2026/12/6o-congresso-da-ujr-socialismo/",
           "publishedOn": "2026-12-15T02:10:22.000Z",
-          "wordCount": 8508,
+          "wordCount": 8496,
           "title": "6º Congresso da UJR reafirma compromisso com a luta pelo socialismo",
           "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/12/LULAFALCAO5.png"
         },
@@ -51,16 +51,6 @@
           "wordCount": 7464,
           "title": "Motoristas de Vitória (ES) fazem greve contra o aumento da jornada e cortes nos direitos",
           "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/12/Fernando-Madeira-_-A-Gazeta-ES-2.jpg"
-        },
-        {
-          "id": "https://averdade.org.br/?p=63631",
-          "author": "Rafael Freire",
-          "description": "Serley Leal | FORTALEZA (CE) BRASIL | Logo após as eleições, foi aprovado o PL 299, que aprofunda o arcabouço fiscal dentro da lógica do “ajuste fiscal”, limitando o crescimento dos gastos sociais a 2% acima da inflação e mantendo sem quaisquer limites os abusivos pagamentos de juros e amortizações da Dívida Pública. Agora, o […]",
-          "link": "https://averdade.org.br/2026/12/ajuste-fiscal-banqueiros-governo-e-congresso-em-novo-ataque-contra-o-povo/",
-          "publishedOn": "2026-12-11T11:59:43.000Z",
-          "wordCount": 7662,
-          "title": "Ajuste fiscal: banqueiros, Governo e Congresso aprovam novo ataque contra o povo",
-          "imageUrl": "https://averdade.org.br/wp-content/uploads/2026/12/mao-tesoura_1.jpg.jpeg"
         }
       ]
     },
@@ -69,6 +59,16 @@
       "feedUrl": "https://www.opiniaosocialista.com.br/feed",
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
+        {
+          "id": "6b212c07c63e300306484b61",
+          "author": "Roberto Aguiar",
+          "description": "Uma trajetória marcada pela luta contra a destruição da floresta e pela cobrança permanente para que os direitos indígenas saiam do papel",
+          "link": "https://opiniaosocialista.com.br/raoni-uma-vida-de-luta-pelos-povos-da-floresta/",
+          "publishedOn": "2026-12-15T12:13:30.000Z",
+          "wordCount": 2562,
+          "title": "Raoni: uma vida de luta pelos povos da floresta",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/cacique-raoni.webp"
+        },
         {
           "id": "6b1fe312c63e300306484b2a",
           "author": "PSTU-BA",
@@ -116,6 +116,146 @@
       "feedUrl": "https://www.esquerdadiario.com.br/spip.php?page=backend",
       "siteUrl": "https://www.esquerdadiario.com.br/",
       "articles": [
+        {
+          "id": "https://www.esquerdadiario.com.br/Abaixo-a-repressao-policial-contra-os-rodoviarios-de-BH-Greve-e-um-direito",
+          "author": "Nossa Classe - MG",
+          "description": "Há 5 dias em greve, os trabalhadores rodoviários de Belo Horizonte que lutam há mais de 60 dias por um reajuste salarial digno frente ao descaso da patronal, estão sofrendo forte repressão policial, com casos não só de agressão física mas também de detenção. Repudiamos os ataques dessa prefeitura reacionária de Damião que coloca a polícia para agredir os trabalhadores que sustentam o funcionamento da cidade.\nMatérias\n\n/ Repressão, Greve, precarização, Greve Geral, Precarização do Transporte Público, Repressão policial, Brutalidade policial, polícia, Precarização do trabalho",
+          "link": "https://www.esquerdadiario.com.br/Abaixo-a-repressao-policial-contra-os-rodoviarios-de-BH-Greve-e-um-direito",
+          "publishedOn": "2026-12-16T00:32:45.000Z",
+          "wordCount": null,
+          "title": "Abaixo a repressão policial contra os rodoviários de BH. Greve é um direito!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Damiao-e-responsavel-pela-crise-do-transporte-Atendimento-ja-das-demandas-da-greve-e-abaixo-a",
+          "author": "Nossa Classe - MG",
+          "description": "Diante da greve dos transportes de Belo Horizonte, a prefeitura insiste em lavar as mãos. Se repete a velha ladainha da terceirização: a empresa joga a responsabilidade para a prefeitura e a prefeitura finge que a responsabilidade é apenas da empresa. A população fica privada do direito à mobilidade, que já não tem plenamente. Os trabalhadores lutam sob a repressão da Guarda Municipal que Damião quer transformar em polícia. Pelo atendimento imediato das demandas da greve e abaixo a repressão!\nMatérias\n\n/ Greve, precarização, Precarização do Transporte Público, Estatização sob controle dos trabalhadores, Precarização do trabalho, judiciário, Álvaro Damião",
+          "link": "https://www.esquerdadiario.com.br/Damiao-e-responsavel-pela-crise-do-transporte-Atendimento-ja-das-demandas-da-greve-e-abaixo-a",
+          "publishedOn": "2026-12-15T23:54:26.000Z",
+          "wordCount": null,
+          "title": "Damião é responsável pela crise do transporte. Atendimento já das demandas da greve e abaixo a repressão!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Logo-apos-Tarcisio-pedir-paciencia-com-as-empresas-privadas-e-obrigado-a-anunciar-intervencao-na",
+          "author": "Nossa Classe Metroviários",
+          "description": "A medida, que prevê o afastamento da atual direção da empresa e a nomeação de um interventor do governo, é resultado de uma sequência de falhas que há anos penalizam os passageiros das linhas 8-Diamante e 9-Esmeralda. \n Apenas quatro dias depois de sair em defesa da Trivia Trens, alegando que era preciso dar mais tempo para a empresa realizar os investimentos previstos e melhorar a operação, Tarcísio de Freitas se vê obrigado a anunciar uma intervenção em outra concessionária privada, a (…)\n15-12-2026\n\n/ Classe trabalhadora, Política, Privatização, Tarcísio de Freitas, CPTM, Via Mobilidade, acidente, Falhas",
+          "link": "https://www.esquerdadiario.com.br/Logo-apos-Tarcisio-pedir-paciencia-com-as-empresas-privadas-e-obrigado-a-anunciar-intervencao-na",
+          "publishedOn": "2026-12-15T23:48:07.000Z",
+          "wordCount": null,
+          "title": "Logo após Tarcísio pedir \"paciência\" com as empresas privadas, é obrigado a anunciar intervenção na ViaMobilidade",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/OPERACAO-LINGUICAO-PT2-A-luta-dos-rodoviarios-de-BH-e-regiao-metropolitana-hoje",
+          "author": "Redação",
+          "description": "Nesta segunda-feira (14) logo após o resultado da audiência de conciliação da greve dos motoristas de BH, vimos a retomada da histórica tática da Operação Linguição: filas enormes de ônibus ocupando o centro de Belo Horizonte e estações, remetendo diretamente aos registros das grandes mobilizações dos anos 90 \n Linguição / Jacaré nos anos 90 e atualmente \n15-12-2026",
+          "link": "https://www.esquerdadiario.com.br/OPERACAO-LINGUICAO-PT2-A-luta-dos-rodoviarios-de-BH-e-regiao-metropolitana-hoje",
+          "publishedOn": "2026-12-15T22:49:39.000Z",
+          "wordCount": null,
+          "title": "OPERAÇÃO LINGUIÇÃO PT2: A luta dos rodoviários de BH e região metropolitana hoje",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Jornadas-de-ate-80-horas-semanais-e-indicios-de-trabalho-analogo-a-escravidao-nas-obras-da-BYD",
+          "author": "João Paulo de Lima",
+          "description": "Oitenta horas de trabalho em uma única semana! Essa é a realidade denunciada por operários chineses na BYD\n15-12-2026\n\n/ Classe trabalhadora, Indústria, China, Terceirização, Bahia, Movimento Operário, Acidentes de Trabalho, Trabalho Precário, Reforma Trabalhista, Imigrantes, Ministério do Trabalho, Indústria Automotiva, Trabalhadores Terceirizados, Brasil, Denúncias operárias, Nordeste, Trabalhadores da indústria, Precarização do trabalho, Governo Lula-Alckmin, Trabalho análogo à escravidão, jornada de trabalho",
+          "link": "https://www.esquerdadiario.com.br/Jornadas-de-ate-80-horas-semanais-e-indicios-de-trabalho-analogo-a-escravidao-nas-obras-da-BYD",
+          "publishedOn": "2026-12-15T22:26:55.000Z",
+          "wordCount": null,
+          "title": "Jornadas de até 80 horas semanais e indícios de trabalho análogo à escravidão nas obras da BYD",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Outro-onibus-pegou-fogo-na-regiao-de-BH-escancarando-a-precarizacao",
+          "author": "Redação",
+          "description": "Em meio a greve dos motoristas de ônibus, na tarde de terça-feira (15), outro ônibus pegou fogo na região metropolitana de Belo Horizonte. O ocorrido aconteceu no Vale do Jatobá no Barreiro. Já é o segundo caso registrado nos últimos dias, escancarando a precarização profunda nos transportes mineiros que joga as passagens caras e o trabalho precário nas costas dos trabalhadores.\nMatérias\n\n/ Sociedade, precarização, Precarização do Transporte Público, Precarização do trabalho, Álvaro Damião",
+          "link": "https://www.esquerdadiario.com.br/Outro-onibus-pegou-fogo-na-regiao-de-BH-escancarando-a-precarizacao",
+          "publishedOn": "2026-12-15T21:44:25.000Z",
+          "wordCount": null,
+          "title": "Outro ônibus pegou fogo na região de BH, escancarando a precarização",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Outro-onibus-pegou-fogo-na-regiao-de-BH-escancarando-a-precarizacao-nos-transportes",
+          "author": "Redação",
+          "description": "Em meio a greve dos motoristas de ônibus, na tarde de terça-feira (15), outro ônibus pegou fogo na região metropolitana de Belo Horizonte. O ocorrido aconteceu no Vale do Jatobá no Barreiro. Já é o segundo caso registrado nos últimos dias, escancarando a precarização profunda nos transportes mineiros que joga as passagens caras e o trabalho precário nas costas dos trabalhadores.\nMatérias\n\n/ Greve, Precarização do Transporte Público, Precarização do trabalho, Álvaro Damião",
+          "link": "https://www.esquerdadiario.com.br/Outro-onibus-pegou-fogo-na-regiao-de-BH-escancarando-a-precarizacao-nos-transportes",
+          "publishedOn": "2026-12-15T21:40:26.000Z",
+          "wordCount": null,
+          "title": "Outro ônibus pegou fogo na região de BH escancarando a precarização nos transportes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Todo-apoio-a-luta-contra-a-mineracao-na-regiao-da-Serra-do-Cipo",
+          "author": "Nossa Classe - MG",
+          "description": "A cidade mineira de Santana do Pirapama, na região da Serra do Cipó, está sendo alvo de mais um empreendimento predatório de mineração. A empresa WL Mineração Ltda, pretende explorar mais de 80 mil toneladas de manganês por ano na comunidade de Rio Preto. O governo de Romeu Zema e Matheus Simões, liberou para que a mineradora instalasse suas estruturas na região. Segundo denúncias dos moradores, os maquinários da empresa já estão operando na região e romperam a fiação de bombas de água de algumas famílias, dificultando o acesso à água de várias casas da comunidades.\nMatérias\n\n/ Meio Ambiente, Crime Ambiental , Mineração, ALMG (Assembleia Legislativa de Minas Gerais)",
+          "link": "https://www.esquerdadiario.com.br/Todo-apoio-a-luta-contra-a-mineracao-na-regiao-da-Serra-do-Cipo",
+          "publishedOn": "2026-12-15T19:09:53.000Z",
+          "wordCount": null,
+          "title": "Todo apoio à luta contra a mineração na região da Serra do Cipó",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Em-nome-da-divida-publica-o-reajuste-do-salario-minimo-e-insuficiente-para-sobreviver",
+          "author": "Arthur Carvalho Santos",
+          "description": "Após a divulgação do INPC de novembro, o Ministério do Planejamento e Orçamento confirmou o valor de R$1.743 para o salário mínimo de 2027. Por outro lado, o salário mínimo necessário previsto pelo DIEESE para o mês de novembro é de R$8.556,34, escancarando a fragilidade imposta à população trabalhadora em favor do contínuo pagamento da dívida pública e satisfação dos interesses dos banqueiros.\nMatérias\n\n/ salário mínimo, Salário, Ataques a Salários, Arcabouço Fiscal, ajuste fiscal",
+          "link": "https://www.esquerdadiario.com.br/Em-nome-da-divida-publica-o-reajuste-do-salario-minimo-e-insuficiente-para-sobreviver",
+          "publishedOn": "2026-12-15T18:46:50.000Z",
+          "wordCount": null,
+          "title": "Em nome da dívida pública, o reajuste do salário mínimo é insuficiente para sobreviver",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Nao-tem-parte-boa-A-manobra-politica-do-ajuste-fiscal-que-fez-o-Bradesco-sair-no-lucro",
+          "author": "Ítalo Gimenes",
+          "description": "Pouco se tem falado de uma parte do segundo pacote de ajuste fiscal do governo Lula que irá tornar praticamente nulo o aumento do imposto sobre o lucro líquido dos bancos, dita como a “parte boa” do ajuste. Uma manobra política, incluída no pacote, irá permitir os bancos a compensarem o aumento de impostos sobre os lucros através de outras isenções, que para alguns bancos pode sair até mais lucrativo. Não tem parte boa do ajuste feito sob medida e alinhada aos interesses da Febraban.\n15-12-2026\n\n/ Política, Economia, Não ao pagamento da dívida pública!, Bradesco, ajuste fiscal, Luiz Trabuco",
+          "link": "https://www.esquerdadiario.com.br/Nao-tem-parte-boa-A-manobra-politica-do-ajuste-fiscal-que-fez-o-Bradesco-sair-no-lucro",
+          "publishedOn": "2026-12-15T16:56:31.000Z",
+          "wordCount": null,
+          "title": "Não tem parte boa: A manobra política do ajuste fiscal que fez o Bradesco sair no lucro",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Depois-do-ajuste-fiscal-de-Lula-por-que-o-PSOL-segue-na-base-do-governo1",
+          "author": "Vitória Camargo",
+          "description": "Poucas semanas após a derrota de Flávio Bolsonaro nas urnas e as manifestações que tomaram as ruas, os compromissos do governo Lula 4 com a agenda dos dos grandes bancos e da direita estão mais nítidos do que nunca. O anúncio do banqueiro Luiz Carlos Trabuco (Bradesco) para o Ministério da Fazenda foi seguido pela aprovação em tempo recorde de duas rodadas de ajuste fiscal contra os serviços públicos e os direitos sociais. A PEC 26 constitucionaliza um teto de gastos comparado à Emenda da Morte de Temer e entrega o orçamento ainda mais aos bancos. Mesmo após a saída da corrente Revolução Solidária (de Boulos e Érika Hilton) para o PT e a aprovação desses ataques, o PSOL se mantém na base do governo. Por que, neste cenário, o PSOL sustenta essa posição?\n15-12-2026\n\n/ Política, PSOL, Ajustes Fiscais, Lula, Governo Lula-Alckmin",
+          "link": "https://www.esquerdadiario.com.br/Depois-do-ajuste-fiscal-de-Lula-por-que-o-PSOL-segue-na-base-do-governo1",
+          "publishedOn": "2026-12-15T16:21:24.000Z",
+          "wordCount": null,
+          "title": "Depois do ajuste fiscal de Lula, por que o PSOL segue na base do governo?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Uma-conquista-das-ruas-que-aponta-o-caminho",
+          "author": "Diego Nunes",
+          "description": "A implementação da escala 5x2 começa nesta quarta-feira (16). A tremenda pressão das ruas colocou o senado e o STF contra a parede e impôs o fim da escala 6x1. Isso mostra a potência da nossa classe quando organizada nas ruas. Esse é o caminho para derrotar o ajuste fiscal de Lula-Alckmin-Trabuco e impor a demarcação das terras indígenas contra as queimadas e todo o agronegócio que destrói a natureza e gera eventos climáticos extremos. Garantir um salário mínimo digno, não permitir nenhum (…)\n15-12-2026\n\n/ Classe trabalhadora, Senado, STF, Luta contra os ajustes, Luta indígena, Luta de Classes, jornada de trabalho, Escala 6x1",
+          "link": "https://www.esquerdadiario.com.br/Uma-conquista-das-ruas-que-aponta-o-caminho",
+          "publishedOn": "2026-12-15T15:25:01.000Z",
+          "wordCount": null,
+          "title": "Uma conquista das ruas que aponta o caminho",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Divida-publica-credito-e-escravidao-uma-historia-brasileira",
+          "author": "Thiago Flamé",
+          "description": "O novo ajuste fiscal do governo Lula e a nomeação de um dos mais poderosos banqueiros do país para o Ministério da Fazenda colocou no primeiro plano as discussões sobre política econômica e, também, os aspectos fiscais e monetários da economia capitalista. Trouxe de volta também as discussões sobre o problema da dívida pública.\n14-12-2026\n\n/ Economia, Dívida pública, Não ao pagamento da dívida pública!, Escravidão , Escravidão moderna",
+          "link": "https://www.esquerdadiario.com.br/Divida-publica-credito-e-escravidao-uma-historia-brasileira",
+          "publishedOn": "2026-12-15T13:00:45.000Z",
+          "wordCount": null,
+          "title": "Dívida pública, crédito e escravidão: uma história brasileira",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Motoristas-de-onibus-de-BH-seguem-firmes-no-terceiro-dia-de-paralisacao",
+          "author": "Júlia Santana",
+          "description": "Os motoristas de ônibus de BH seguem em greve apesar da intransigência dos empresários e prefeitura de Damião e da traição da direção sindical. \n Nesta terça-feira (15), os motoristas de ônibus de Belo Horizonte seguem mobilizados em seu segundo dia de greve e terceiro de paralisação iniciada na última sexta-feira (11). As estações Diamante e Barreiro foram fechadas, a Pampulha paralisada e dezenas de ônibus ocupam a avenida Afonso Pena, em frente à Prefeitura de Belo Horizonte. \n14-12-2026\n\n/ Classe trabalhadora, Minas Gerais, Trabalhadores dos Transportes, Belo Horizonte , Greve dos Transportes",
+          "link": "https://www.esquerdadiario.com.br/Motoristas-de-onibus-de-BH-seguem-firmes-no-terceiro-dia-de-paralisacao",
+          "publishedOn": "2026-12-15T11:11:53.000Z",
+          "wordCount": null,
+          "title": "Motoristas de ônibus de BH seguem firmes no terceiro dia de paralisação",
+          "imageUrl": null
+        },
         {
           "id": "https://www.esquerdadiario.com.br/Todo-apoio-a-greve-dos-trabalhadores-rodoviarios-de-Belo-Horizonte",
           "author": "Redação",
@@ -265,66 +405,6 @@
           "wordCount": null,
           "title": "O povo não pode pagar a conta do rombo do BRB! Investigação independente!",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Retomando-Temer-governo-Lula-aprova-constitucionalizacao-do-teto-de-gastos",
-          "author": "Chris Amelio Castañeda",
-          "description": "​Por 356 votos a 116, Câmara dá aval em 1º turno à PEC 26/26, que impõe arrocho permanente, congela salários de servidores e ataca precatórios e o BPC para garantir o pagamento da dívida aos banqueiros.\n11-12-2026\n\n/ Política, Ajustes Fiscais, Não ao pagamento da dívida pública!, Governo Lula, Arcabouço Fiscal, BPC, Luiz Trabuco",
-          "link": "https://www.esquerdadiario.com.br/Retomando-Temer-governo-Lula-aprova-constitucionalizacao-do-teto-de-gastos",
-          "publishedOn": "2026-12-11T14:59:59.000Z",
-          "wordCount": null,
-          "title": "Retomando Temer, governo Lula aprova constitucionalização do teto de gastos",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Motoristas-de-onibus-de-BH-antecipam-greve-contra-a-patronal-que-nega-o-reajuste",
-          "author": "Redação",
-          "description": "Após a patronal marcar outra reunião e não comparecer, os motoristas de ônibus anteciparam sua greve da próxima segunda, 14/12, para hoje 11/12.\n10-12-2026\n\n/ Classe trabalhadora, Belo Horizonte, Minas Gerais, Precarização do Transporte Público, Greve dos Transportes, motoristas, Álvaro Damião",
-          "link": "https://www.esquerdadiario.com.br/Motoristas-de-onibus-de-BH-antecipam-greve-contra-a-patronal-que-nega-o-reajuste",
-          "publishedOn": "2026-12-11T11:48:02.000Z",
-          "wordCount": null,
-          "title": "Motoristas de ônibus de BH antecipam greve contra a patronal que nega o reajuste",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/O-acordao-dos-de-cima-por-ajuste-fiscal-e-impunidade-coloca-a-esquerda-radical-a-prova",
-          "author": "Mateus Torres",
-          "description": "É grave o que está em curso no Brasil pós-2º turno e trata-se de um verdadeiro teste do que há de esquerda consequente no país.\n10-12-2026\n\n/ Debates na esquerda, PSOL, Jones Manoel, ajuste fiscal",
-          "link": "https://www.esquerdadiario.com.br/O-acordao-dos-de-cima-por-ajuste-fiscal-e-impunidade-coloca-a-esquerda-radical-a-prova",
-          "publishedOn": "2026-12-10T23:51:14.000Z",
-          "wordCount": null,
-          "title": "O acordão dos de cima por ajuste fiscal e impunidade coloca a esquerda radical à prova",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Derrotar-os-ataques-de-Tarcisio-com-as-nossas-forcas-Pela-construcao-de-um-bloco-independente-no",
-          "author": "MRT - São Paulo",
-          "description": "Com a dobradinha reacionária de Tarcísio e Nunes em São Paulo, é preciso construir uma força independente que enfrente cada um de seus ataques, unificando nossa classe com a juventude e todos setores oprimidos que mais sentem na pele as políticas dessa extrema direita. Veja as declarações de alguns referentes do Nossa Classe e da Faísca em São Paulo a respeito, convocando o importante ato no domingo contra Tarcísio e Nunes!\n10-12-2026\n\n/ Classe trabalhadora, Educação, SINTUSP, Tarcísio de Freitas, São Paulo, Metrô de São Paulo",
-          "link": "https://www.esquerdadiario.com.br/Derrotar-os-ataques-de-Tarcisio-com-as-nossas-forcas-Pela-construcao-de-um-bloco-independente-no",
-          "publishedOn": "2026-12-10T23:49:55.000Z",
-          "wordCount": null,
-          "title": "Derrotar os ataques de Tarcísio com as nossas forças! Pela construção de um bloco independente no ato de domingo",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/STF-referenda-que-Estado-avance-projetos-sobre-territorios-indigenas-mesmo-sem-consentimento",
-          "author": "Redação",
-          "description": "STF reafirma avanço de projetos em territórios indígenas quilombolas e de comunidades tradicionais, mesmo sem consentimento. \n Nesta quarta-feira (09), em julgamento da Ação Direta de Inconstitucionalidade (ADI) 5905, o Supremo Tribunal Federal reafirmou que povos indígenas, quilombolas e comunidades tradicionais devem ser consultados previamente e informados sobre os projetos e seus possíveis impactos, quando estes tiveram abrangência dentro de seus territórios. No entanto, a decisão (…)\n10-12-2026\n\n/ Povos indígenas, Indígenas, STF, Queimadas, Invasão de terras indígenas",
-          "link": "https://www.esquerdadiario.com.br/STF-referenda-que-Estado-avance-projetos-sobre-territorios-indigenas-mesmo-sem-consentimento",
-          "publishedOn": "2026-12-10T23:44:21.000Z",
-          "wordCount": null,
-          "title": "STF referenda que Estado avance projetos sobre territórios indígenas mesmo sem consentimento",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/PT-inclui-arrocho-salarial-para-o-funcionalismo-na-PEC-do-ajuste-em-acordo-com-PL",
-          "author": "Ítalo Gimenes",
-          "description": "Foi aprovada no Senado, na tarde desta quinta-feira (10), a PEC do ajuste fiscal do governo Lula. Entre as alterações no texto, foi incluída uma proposta acordada entre o PT e o PL de congelamento dos salários do funcionalismo público. Junto da extrema direita, o governo Lula garante que o lucro dos banqueiros e empresários com títulos da dívida pública seja pago com o salário das professoras, enfermeiras, bancários e outras categorias essenciais para qualidade dos serviços públicos.\n10-12-2026\n\n/ Política, Pacote de ajustes, Ajustes Fiscais, Não ao pagamento da dívida pública!, Camilo Santana (PT), Funcionalismo público, Ataques a Salários, congelamento, Governo Lula, Arcabouço Fiscal",
-          "link": "https://www.esquerdadiario.com.br/PT-inclui-arrocho-salarial-para-o-funcionalismo-na-PEC-do-ajuste-em-acordo-com-PL",
-          "publishedOn": "2026-12-10T23:30:32.000Z",
-          "wordCount": null,
-          "title": "PT inclui arrocho salarial para o funcionalismo na PEC do ajuste, em acordo com PL",
-          "imageUrl": null
         }
       ]
     },
@@ -362,21 +442,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerwide-20.jpg"
-        },
-        {
-          "id": "https://www.intercept.com.br/?p=446043",
-          "author": "Eduardo Goulart",
-          "description": "Ação policial se baseou em testemunha anônima e foi criticada pelo próprio Ministério Público.\nO post Líder Pataxó é presa sem provas na Bahia após denunciar avanço do tráfico em terra indígena apareceu primeiro em Intercept Brasil.",
-          "link": "https://www.intercept.com.br/2026/12/11/lider-pataxo-presa-sem-provas-na-bahia-apos-denunciar-avanco-do-trafico/",
-          "publishedOn": "2026-12-11T09:30:00.000Z",
-          "wordCount": null,
-          "title": "Líder Pataxó é presa sem provas na Bahia após denunciar avanço do tráfico em terra indígena",
-          "enclosure": {
-            "url": "https://uploads.intercept.com.br/2026/12/Uruba-Pataxo-solta-prisao-1.mp4",
-            "length": "0",
-            "type": "video/mp4"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -386,12 +451,22 @@
       "siteUrl": "https://ponte.org/",
       "articles": [
         {
+          "id": "https://ponte.org/?p=165304",
+          "author": "Paulo Batistella",
+          "description": "PMs tentaram atribuir crimes de tráfico e desobediência a jovens, mas Polícia Civil negou haver suposto flagrante. Agentes alegaram terem sido ameaçados de morte e atingidos por cuspes, mas vídeo só mostra jovem questionando conduta violenta\nO conteúdo PMs agridem mulher em batalha de rima e tentam prender MC ao relatarem flagrante sem provas Pode ser acessado em Ponte Jornalismo.",
+          "link": "https://ponte.org/pms-agridem-mulher-batalha-rima-uberlandia/",
+          "publishedOn": "2026-12-15T16:55:15.000Z",
+          "wordCount": 5034,
+          "title": "PMs agridem mulher em batalha de rima e tentam prender MC ao relatarem flagrante sem provas",
+          "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/prints-de-agressoes-de-pms-a-jovem-mulher-em-batalha-de-rima-em-uberlandia.webp"
+        },
+        {
           "id": "https://ponte.org/?p=165281",
           "author": "Catarina Duarte",
           "description": "O Brasil tem pressa de punir, mas não de proteger, e insiste em políticas de segurança pública que ignoram as evidências científicas\nO conteúdo Da Redação | E lá vamos nós dobrar a dose do xarope Pode ser acessado em Ponte Jornalismo.",
           "link": "https://ponte.org/da-redacao-e-la-vamos-nos-dobrar-a-dose-do-xarope/",
           "publishedOn": "2026-12-14T13:18:15.000Z",
-          "wordCount": 4249,
+          "wordCount": 4189,
           "title": "Da Redação | E lá vamos nós dobrar a dose do xarope",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/encarceramento-em-massa-seguranca-publica-brasil-juniao.webp"
         },
@@ -411,7 +486,7 @@
           "description": "A Ponte reconstituiu o ataque que deixou ao menos dez feridos no Bom Retiro e identificou falhas na atuação da Polícia Militar e nos primeiros passos da investigação da Polícia Civil\nO conteúdo ‘Eles estão matando nossas companheiras’: a violência que a polícia chamou de rixa Pode ser acessado em Ponte Jornalismo.",
           "link": "https://ponte.org/ataque-movimento-olga-benario-sp-policia-rixa/",
           "publishedOn": "2026-12-11T19:29:15.000Z",
-          "wordCount": 6646,
+          "wordCount": 6627,
           "title": "‘Eles estão matando nossas companheiras’: a violência que a polícia chamou de rixa",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/Ocupacao_Laudelina_de_Campos.webp"
         }
@@ -422,6 +497,16 @@
       "feedUrl": "https://revistaopera.operamundi.uol.com.br/feed/",
       "siteUrl": "https://revistaopera.operamundi.uol.com.br",
       "articles": [
+        {
+          "id": "https://revistaopera.operamundi.uol.com.br/?p=75111",
+          "author": "El Salto",
+          "description": "o dia 4 de dezembro, uma sexta-feira, um pequeno avião sobrevoou a baixa altitude o céu de Havana, sem entrar em contato com o controle de tráfego aéreo, lançando panfletos sobre bairros densamente povoados. No dia seguinte, em um fórum sobre defesa realizado na Biblioteca Presidencial Ronald Reagan, na Califórnia, o diretor da CIA, John […]",
+          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/15/a-ameaca-como-metodo-cuba-e-a-lei-do-mais-forte/",
+          "publishedOn": "2026-12-15T16:29:25.000Z",
+          "wordCount": 4229,
+          "title": "A ameaça como método: Cuba e a lei do mais forte",
+          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/cuba.webp"
+        },
         {
           "id": "https://revistaopera.operamundi.uol.com.br/?p=75105",
           "author": "Globetrotter",
@@ -441,16 +526,6 @@
           "wordCount": 4059,
           "title": "GTA VI e a ilusão da rebeldia",
           "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/GTA.webp"
-        },
-        {
-          "id": "https://revistaopera.operamundi.uol.com.br/?p=75092",
-          "author": "Pedro Marin",
-          "description": "Casa Civil não é um ministério qualquer, é o coração do governo. Efetivamente, seu ministro é o braço direito do presidente, é quem coordena o trabalho de todos os ministérios, acompanha as votações no Legislativo, articula as relações com deputados e senadores. O senador Camilo Santana (PT-CE), ex-ministro da Educação e coordenador da última campanha […]",
-          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/10/o-curioso-lexico-de-camilo-santana/",
-          "publishedOn": "2026-12-10T19:40:48.000Z",
-          "wordCount": 3432,
-          "title": "O curioso léxico de Camilo Santana",
-          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/camilo-santana.webp"
         }
       ]
     },
@@ -460,104 +535,104 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
-          "id": "https://operamundi.uol.com.br/?p=274421",
+          "id": "https://operamundi.uol.com.br/?p=274528",
           "author": "Rocio Paik",
-          "description": "Peru e Equador declararam estado de emergência por 90 dias neste domingo (13/12), diante do agravamento dos efeitos do fenômeno climático El Niño. Enquanto o Equador enfrenta chuvas intensas e inundações que já deixaram 63 mortos, o Peru registra um forte aumento dos casos de dengue, associado às temperaturas excepcionalmente elevadas. No Equador, a decisão […]\nO post Peru e Equador declaram estado de emergência por efeitos do El Niño apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/peru-e-equador-declaram-estado-de-emergencia-por-efeitos-do-el-nino/",
-          "publishedOn": "2026-12-15T04:10:06.000Z",
-          "wordCount": 4514,
-          "title": "Peru e Equador declaram estado de emergência por efeitos do El Niño",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hykfuu3xmaazpjw.jpeg"
+          "description": "O presidente Lula disse nesta terça-feira (15/12) que nenhum país deve buscar supremacia sobre os outros. E que o Brasil precisa ser respeitado, da mesma forma como respeita países ricos como Estados Unidos e China.  As declarações foram dadas durante entrevista coletiva em Miami (EUA), após a Cúpula do G20, o encontro que reúne as […]\nO post Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros/",
+          "publishedOn": "2026-12-16T02:10:28.000Z",
+          "wordCount": 4021,
+          "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/lulag20-1.webp"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274415",
+          "id": "https://operamundi.uol.com.br/?p=274523",
           "author": "Rocio Paik",
-          "description": "O líder norte-coreano Kim Jong Un inspecionou uma base de armas nucleares e estabeleceu metas abrangentes para o programa nuclear nacional em meio às crescentes ameaças militares do exterior, de acordo com a agência estatal KCNA nesta terça-feira (15/12). Conforme o veículo, o vice-diretor da Comissão Militar Central do Partido dos Trabalhadores da Coreia, Kim […]\nO post Coreia do Norte desafia objetivos de ‘desnuclearização’ dos EUA e anuncia expansão do programa apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/asia/coreia-do-norte-desafia-objetivos-dos-eua-de-desnuclearizacao-e-anuncia-expansao-do-programa/",
-          "publishedOn": "2026-12-15T03:00:25.000Z",
-          "wordCount": 4224,
-          "title": "Coreia do Norte desafia objetivos de ‘desnuclearização’ dos EUA e anuncia expansão do programa",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/b69f61fe-2ad0-4a5f-aa30-7faa63d1effa.jpg"
+          "description": "O Brasil é o único que não aparece entre os países que assinaram a Declaração de Doral, texto divulgado pela Casa Branca na terça-feira (15/12) após a cúpula do G20, em Miami, que delineia as prioridades especialmente para temas como crescimento econômico, comércio internacional, segurança energética e inteligência artificial. O documento foi endossado por todas […]\nO post Brasil não assina documento final do G20 divulgado pelos EUA apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/brasil-nao-assina-documento-final-do-g20-divulgado-pelos-eua/",
+          "publishedOn": "2026-12-16T01:12:34.000Z",
+          "wordCount": 3997,
+          "title": "Brasil não assina documento final do G20 divulgado pelos EUA",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55710441324_7675165a52_k.jpg"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274412",
+          "id": "https://operamundi.uol.com.br/?p=274517",
           "author": "Rocio Paik",
-          "description": "O presidente da Rússia, Vladimir Putin, afirmou nesta segunda-feira (14/12) que a assinatura de um acordo de paz com a Ucrânia depende da confirmação da legitimidade das atuais autoridades de Kiev e do Tribunal Constitucional ucraniano. A declaração foi durante sua participação por videoconferência na cúpula de líderes do G20, realizada em Miami, nos EUA, […]\nO post No G20, Putin rejeita termo ‘invasão’ da Ucrânia e defende negociação com EUA e Europa apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/no-g20-putin-rejeita-termo-invasao-da-ucrania-e-defende-negociacao-com-eua-e-europa/",
-          "publishedOn": "2026-12-15T01:40:03.000Z",
-          "wordCount": 4437,
-          "title": "No G20, Putin rejeita termo ‘invasão’ da Ucrânia e defende negociação com EUA e Europa",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1496349.jpg"
+          "description": "O presidente dos Estados Unidos, Donald Trump, afirmou que o novo primeiro-ministro Gadi Eisenkot tem “um estilo muito diferente” de seu predecessor Benjamin Netanyahu, e que ele impedirá o Irã de ter uma arma nuclear. A posição se deu em coletiva nesta terça-feira (15/12) durante uma cerimônia de assinatura no âmbito da cúpula do G20, […]\nO post Trump ameaça atacar montanha Pickaxe e diz que Eisenkot impedirá programa nuclear do Irã apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/trump-ameaca-atacar-montanha-pickaxe-e-diz-que-eisenkot-impedira-programa-nuclear-do-ira/",
+          "publishedOn": "2026-12-16T00:12:56.000Z",
+          "wordCount": 3838,
+          "title": "Trump ameaça atacar montanha Pickaxe e diz que Eisenkot impedirá programa nuclear do Irã",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55697922319_3bc38310d4_k.jpg"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274409",
+          "id": "https://operamundi.uol.com.br/?p=274513",
           "author": "Rocio Paik",
-          "description": "A presidente interina da Venezuela, Delcy Rodríguez, anunciou nesta segunda-feira (14/12) que o país passou a libertar mais de mil pessoas processadas ou condenadas nas duas últimas décadas por atos de violência ou desestabilização política, além das chamadas vítimas da “criminalização da pobreza”. “O Programa para a Paz e a Convivência Democrática anuncia ao país […]\nO post Delcy Rodríguez anuncia indulto 1.200 pessoas, incluindo 300 presos políticos: ‘maior perdão da história’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/delcy-rodriguez-anuncia-indulto-a-mais-de-mil-presos-politicos-maior-perdao-da-historia/",
-          "publishedOn": "2026-12-15T00:40:46.000Z",
-          "wordCount": 3881,
-          "title": "Delcy Rodríguez anuncia indulto 1.200 pessoas, incluindo 300 presos políticos: ‘maior perdão da história’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/jc_l9854-scaled-1.jpg"
+          "description": "Há 136 anos, em 15 de dezembro de 1890, o chefe indígena Touro Sentado era assassinado por policiais norte-americanos na reserva de Standing Rock, em Dakota do Sul. Pertencente à nação Lakota, Touro Sentado foi um dos mais importantes líderes indígenas da história dos Estados Unidos, desempenhando papel fundamental na organização da resistência nativa contra […]\nO post Touro Sentado e a resistência dos povos indígenas à ‘conquista do Oeste’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/pensar-a-historia/touro-sentado-e-a-resistencia-dos-povos-indigenas-a-conquista-do-oeste/",
+          "publishedOn": "2026-12-15T23:13:15.000Z",
+          "wordCount": 5623,
+          "title": "Touro Sentado e a resistência dos povos indígenas à ‘conquista do Oeste’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/sitting_bull-1-e1797376340747.jpg"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274406",
-          "author": "Rocio Paik",
-          "description": "O presidente brasileiro Luiz Inácio Lula da Silva prestou uma homenagem ao cacique Raoni Metuktire, líder indígena do povo Mebêngôkre (Kayapó), que faleceu nesta segunda-feira (14/12), aos 94 anos. Ao lamentar sua morte, o mandatário decretou luto oficial de três dias. Em publicação nas redes sociais, Lula chamou Raoni de “gigante” e destacou que ele […]\nO post Lula lamenta morte de cacique Raoni e decreta luto de três dias apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/lula-lamenta-morte-de-cacique-raoni-e-decreta-luto-de-tres-dias/",
-          "publishedOn": "2026-12-14T23:39:16.000Z",
-          "wordCount": 4677,
-          "title": "Lula lamenta morte de cacique Raoni e decreta luto de três dias",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hzhnb4lx0aeyp99-e1797291492760.jpeg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274392",
-          "author": "Raissa Neves",
-          "description": "“A luta de Raoni pelas terras do Xingu tornou-se um símbolo dos direitos indígenas e da proteção das florestas tropicais em geral”, destacou o New York Times ao repercutir a morte do cacique Raoni Metuktire, aos 94 anos, nesta segunda-feira (14/12). O jornal norte-americano lembrou a trajetória da liderança indígena, que levou a defesa de seu […]\nO post ‘Símbolo dos direitos indígenas e proteção das florestas’: imprensa internacional destaca trajetória de cacique Raoni apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/obituario/simbolo-dos-direitos-indigenas-e-protecao-das-florestas-imprensa-internacional-destaca-trajetoria-de-cacique-raoni/",
-          "publishedOn": "2026-12-14T21:00:05.000Z",
-          "wordCount": 4856,
-          "title": "‘Símbolo dos direitos indígenas e proteção das florestas’: imprensa internacional destaca trajetória de cacique Raoni",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/rbr6456.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274395",
-          "author": "Raissa Neves",
-          "description": "Há 79 anos, em 14 de dezembro de 1947, nascia Dilma Rousseff, a primeira mulher eleita para governar o Brasil. Militante desde a juventude, Dilma participou das organizações revolucionárias que atuaram na luta armada contra a ditadura militar — fato que ensejou sua prisão e tortura nos porões do regime. Em meio ao processo de […]\nO post Da resistência à Presidência: a trajetória de Dilma Rousseff apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/pensar-a-historia/da-resistencia-a-presidencia-a-trajetoria-de-dilma-rousseff/",
-          "publishedOn": "2026-12-14T20:44:23.000Z",
-          "wordCount": 6245,
-          "title": "Da resistência à Presidência: a trajetória de Dilma Rousseff",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/entrevista_para_revista_time_28501041292-scaled.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274383",
+          "id": "https://operamundi.uol.com.br/?p=274509",
           "author": "Victor Farinelli",
-          "description": "O cacique Raoni Metuktire, da etnia Kayapó, faleceu nesta segunda-feira (14/12), aos 94 anos, em em Peixoto de Azevedo (MT). A informação foi confirmada pelo Ministério dos Povos Indígenas (MPI), que manifestou profundo pesar pelo falecimento da liderança. Raoni foi uma das principais lideranças indígenas brasileiras e há décadas atuou na defesa dos povos indígenas, […]\nO post Cacique Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/obituario/cacique-raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas/",
-          "publishedOn": "2026-12-14T19:08:16.000Z",
-          "wordCount": 4197,
-          "title": "Cacique Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/raoni.jpg"
+          "description": "A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16/12) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 […]\nO post Maioria do STF decide manter início da escala 5×2 para esta quarta (16) apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/maioria-do-stf-decide-manter-inicio-da-escala-5x2-para-esta-quarta-16/",
+          "publishedOn": "2026-12-15T21:50:25.000Z",
+          "wordCount": 5262,
+          "title": "Maioria do STF decide manter início da escala 5×2 para esta quarta (16)",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/dino.jpg"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=274373",
-          "author": "Tabitha Ramalho",
-          "description": "O governo de Israel, agora liderado pelo primeiro-ministro Gadi Eisenkot, aprovou por unanimidade, nesta segunda-feira (14/12), a criação de uma comissão independente para investigar as falhas de segurança que antecederam o ataque do Hamas em 7 de outubro de 2023. De acordo com a imprensa local, o ex-primeiro-ministro Benjamin Netanyahu, acusado de ter ignorado alertas […]\nO post Eisenkot aprova comissão para investigar falhas da gestão Netanyahu no 7 de outubro apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-israel-x-palestina/eisenkot-aprova-comissao-para-investigar-falhas-da-gestao-netanyahu-no-7-de-outubro/",
-          "publishedOn": "2026-12-14T18:50:34.000Z",
-          "wordCount": 5164,
-          "title": "Eisenkot aprova comissão para investigar falhas da gestão Netanyahu no 7 de outubro",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2025/05/palestino.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274368",
+          "id": "https://operamundi.uol.com.br/?p=274504",
           "author": "Raissa Neves",
-          "description": "O presidente Luiz Inácio Lula da Silva afirmou, nesta segunda-feira (14/12), que aceitar a discriminação tarifária entre países significa transformar o comércio internacional em um instrumento de pressão. Durante seu pronunciamento na Cúpula de Líderes do G20, nos Estados Unidos, o mandatário brasileiro criticou medidas unilaterais e alertou para os impactos das disputas comerciais sobre […]\nO post No G20, Lula critica EUA e afirma que ‘comércio não pode ser usado como arma’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/no-g20-lula-critica-eua-e-afirma-que-comercio-nao-pode-ser-usado-como-arma/",
-          "publishedOn": "2026-12-14T18:10:47.000Z",
-          "wordCount": 4299,
-          "title": "No G20, Lula critica EUA e afirma que ‘comércio não pode ser usado como arma’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55708394329_d652ace9d4_c.jpg"
+          "description": "No segundo e último dia da Cúpula de Líderes do G20, nesta terça-feira (15/12), o presidente do Brasil, Luiz Inácio Lula da Silva, fez seu pronunciamento defendendo a transição energética, criticando a ausência do debate sobre mudanças climáticas na agenda do encontro e condenando o “uso de recursos energéticos como instrumento de coerção”. O mandatário […]\nO post Cerco a Cuba é exemplo cabal da coerção energética mundial, diz Lula no G20 apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/cerco-a-cuba-e-exemplo-cabal-da-coercao-energetica-mundial-dia-lula-no-g20/",
+          "publishedOn": "2026-12-15T20:58:05.000Z",
+          "wordCount": 4795,
+          "title": "Cerco a Cuba é exemplo cabal da coerção energética mundial, diz Lula no G20",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55710441324_67b57e7d02_c.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274505",
+          "author": "Victor Farinelli",
+          "description": "O presidente de Cuba, Miguel Díaz-Canel, publicou mensagem nesta terça-feira (15/12) na qual repudiou a decisão do seu homólogo colombiano, Abelardo de la Espriella, de cortar totalmente as relações diplomáticas entre os dois países – medida anunciada nesta mesma data, horas antes. Em sua declaração, Díaz-Canel enfatizou que Cuba rechaça “a decisão hostil e injustificada […]\nO post Presidente cubano afirma que Colômbia rompeu relações por ‘subordinação aos EUA’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/presidente-cubano-afirma-que-colombia-rompeu-relacoes-por-subordinacao-aos-eua/",
+          "publishedOn": "2026-12-15T20:10:28.000Z",
+          "wordCount": 4021,
+          "title": "Presidente cubano afirma que Colômbia rompeu relações por ‘subordinação aos EUA’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2024/09/canel.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274501",
+          "author": "Raissa Neves",
+          "description": "O governo de Javier Milei assinou nesta segunda-feira (14/12) um memorando de entendimento sobre ciência e tecnologia com os Estados Unidos. O documento foi firmado pelo ministro das Relações Exteriores argentino, Pablo Quirno, e pelo assessor de Donald Trump, Michael Kratsios. A Casa Branca divulgou o texto sob o nome de “Acordo de Prosperidade Tecnológica”. […]\nO post Milei firma acordo tecnológico com Trump e aprofunda aproximação entre Argentina e EUA apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/milei-firma-acordo-tecnologico-com-trump-e-aprofunda-aproximacao-entre-argentina-e-eua/",
+          "publishedOn": "2026-12-15T19:00:06.000Z",
+          "wordCount": 4626,
+          "title": "Milei firma acordo tecnológico com Trump e aprofunda aproximação entre Argentina e EUA",
+          "imageUrl": null
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274491",
+          "author": "Victor Farinelli",
+          "description": "As declarações ofensivas do presidente argentino Javier Milei contra o homólogo brasileiro Luiz Inácio Lula da Silva estariam afetando fortemente os grandes produtores agropecuários da Argentina, especialmente o setor do trigo. Segundo o empresário Eduardo Buzzi, ex-presidente da Federação Agrária Argentina, o agro argentino poderia sofrer um prejuízo de até US$ 4 bilhões apenas com […]\nO post Agro argentino reclama que ‘desrespeito’ de Milei a Lula gerará prejuízo de US$ 4 bilhões ao setor apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/agro-argentino-reclama-que-desrespeito-de-milei-a-lula-gerara-prejuizo-de-us-4-bilhoes-ao-setor/",
+          "publishedOn": "2026-12-15T18:20:06.000Z",
+          "wordCount": 3992,
+          "title": "Agro argentino reclama que ‘desrespeito’ de Milei a Lula gerará prejuízo de US$ 4 bilhões ao setor",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/09/lula-milei.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274483",
+          "author": "Tatiana Carlotti",
+          "description": "Nesta terça-feira (15/12), Rússia e Ucrânia iniciaram a primeira etapa de uma troca em larga escala de prisioneiros de guerra. Yana Lantratova, a Provedora de Justiça russa, participou da troca e recebeu os militares russos. Segundo o Ministério da Defesa, o país repatriou 500 soldados que estavam mantidos prisioneiros na Ucrânia. Em troca, 500 prisioneiros […]\nO post Rússia e Ucrânia iniciam troca de prisioneiros de guerra em grande escala apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/russia-e-ucrania-iniciam-troca-de-prisioneiros-de-guerra-em-grande-escala/",
+          "publishedOn": "2026-12-15T17:40:54.000Z",
+          "wordCount": 4534,
+          "title": "Rússia e Ucrânia iniciam troca de prisioneiros de guerra em grande escala",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/presos-repatriados.png"
         }
       ]
     },
@@ -573,12 +648,82 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238129",
+          "author": "Redação de AND",
+          "description": "Emenda do “ajuste fiscal” passou com 189 votos do “centrão” e só quatro petistas contra; os registros da Câmara desmentem a promessa de que ministérios garantem pautas populares, e a extrema direita, que cobra mais cortes, posa de “oposição” ao arrocho.",
+          "link": "https://anovademocracia.com.br/governabilidade-arrocho-oportunismo-centrao/",
+          "publishedOn": "2026-12-16T00:27:23.000Z",
+          "wordCount": 12089,
+          "title": "‘Governabilidade’ do arrocho racha o oportunismo e abre a Esplanada ao ‘centrão’, ontem bolsonarista",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-luiz-inacio-hugo-motta-lideres-23-04-2025-1024x506.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238110",
+          "author": "Redação de AND",
+          "description": "No mesmo dia do discurso em Miami, o governo propôs tirar R$ 17,9 bilhões do Orçamento de 2027 para cumprir o “ajuste fiscal”, e o dinheiro cortado da Saúde ainda pode parar nas emendas parlamentares. É a velha receita do Consenso de Washington, aplicada pelo PT desde 2003, que agora dá à extrema direita, dona do mesmo arrocho, a chance de posar de oposição.",
+          "link": "https://anovademocracia.com.br/pe-meia-farmacia-luiz-inacio-neoliberal-g20/",
+          "publishedOn": "2026-12-15T21:31:37.000Z",
+          "wordCount": 8878,
+          "title": "Governo corta Pé-de-Meia e Farmácia Popular enquanto Luiz Inácio pragueja contra a ‘globalização neoliberal’ no G20",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/55708204741_94c4dfa092_k-1024x631.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238102",
+          "author": "Giovanna Maria",
+          "description": "Família e moradores do Mocotó voltam às ruas por justiça por Hudson, morto pela PM aos 17 anos em Florianópolis, e denunciam vigilância policial.",
+          "link": "https://anovademocracia.com.br/mocoto-justica-por-hudson-florianopolis/",
+          "publishedOn": "2026-12-15T18:12:06.000Z",
+          "wordCount": 7487,
+          "title": "Família e moradores do Mocotó exigem justiça por Hudson, morto pela PM em Florianópolis",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mocoto-justica-por-hudson-florianopolis-01.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238096",
+          "author": "Redação de AND",
+          "description": "Ativistas de Volta Redonda exigem investigação transparente sobre a ligação de policiais militares com grupos paramilitares após a invasão da Vila Brasília.",
+          "link": "https://anovademocracia.com.br/volta-redonda-pms-grupos-paramilitares/",
+          "publishedOn": "2026-12-15T15:08:46.000Z",
+          "wordCount": 7399,
+          "title": "Ativistas de Volta Redonda exigem investigação sobre ligação de PMs com grupos paramilitares",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/volta-redonda-pms-grupos-paramilitares-01.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238092",
+          "author": "Giovanna Maria",
+          "description": "Moradores de Jacareí protestam em defesa do museu e cobram estudos sobre o impacto da reabertura da Rua Leitão no casarão histórico.",
+          "link": "https://anovademocracia.com.br/jacarei-protesto-museu-antropologia-rua-leitao/",
+          "publishedOn": "2026-12-15T14:27:30.000Z",
+          "wordCount": 7420,
+          "title": "Moradores de Jacareí protestam em defesa do Museu de Antropologia do Vale do Paraíba",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/jacarei-protesto-museu-antropologia-rua-leitao-01.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238080",
+          "author": "Redação de AND",
+          "description": "Projeto apresentado pela deputada Rosângela Reis (PL-MG) dispensa a autorização da Polícia Federal para o porte de armas por guardas e policiais municipais, inclusive fora de serviço. ABRAPO e CEBRASPO denunciam a institucionalização de um Estado policial, enquanto levantamentos nacionais revelam graves deficiências na fiscalização das corporações, que acumulam denúncias de violência contra o povo.",
+          "link": "https://anovademocracia.com.br/pec-seguranca-guardas-policias-municipais/",
+          "publishedOn": "2026-12-15T13:14:03.000Z",
+          "wordCount": 8827,
+          "title": "Em dobradinha com ‘PEC da Segurança’, PL propõe transformar guardas em polícias municipais e ampliar armamento",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-guarda-municipal-renato-1920x1080-1.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238029",
+          "author": "Redação de AND",
+          "description": "No Partisan da Lapa, a leitura das obras finalistas e a premiação se somaram a uma exposição de artes visuais, à feirinha de publicações e à exibição de três documentários sobre a resistência palestina. Os debates trataram do papel da arte na luta dos povos e denunciaram o perigo de intervenção no Brasil diante da ofensiva do imperialismo ianque, que, acossado por quatro derrotas estratégicas, busca ampliar sua dominação sobre a América Latina.",
+          "link": "https://anovademocracia.com.br/anti-imperialista-iv-concurso-literario-and/",
+          "publishedOn": "2026-12-15T11:34:59.000Z",
+          "wordCount": 11569,
+          "title": "‘Posso contar contigo nessa luta?’: IV Concurso Literário de AND reúne 115 pessoas em jornada anti-imperialista na Lapa",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/IMG_6987-1024x683.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238018",
           "author": "Redação de AND",
           "description": "Em Gravataí, servidores protestam contra o parcelamento do 13º, cobram pagamento integral e convocam paralisação em 16 de dezembro.",
           "link": "https://anovademocracia.com.br/gravatai-servidores-protestam-parcelamento-decimo-terceiro/",
           "publishedOn": "2026-12-14T20:53:18.000Z",
-          "wordCount": 7770,
+          "wordCount": 7771,
           "title": "Servidores de Gravataí protestam contra o parcelamento do 13º e exigem pagamento integral",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/gravatai-servidores-protestam-parcelamento-decimo-terceiro-01.jpg"
         },
@@ -588,7 +733,7 @@
           "description": "Nota encomendada pelo Planalto desejou “êxito” ao novo primeiro-ministro sionista no dia em que ele avisou que não haverá “clemência”; velho Estado jamais rompeu com a entidade genocida, e Exército fechou em novembro compra de R$ 207 milhões em sistemas de armas de subsidiária da Elbit.",
           "link": "https://anovademocracia.com.br/luiz-inacio-itamaraty-sauda-eisenkot-israel/",
           "publishedOn": "2026-12-14T20:51:28.000Z",
-          "wordCount": 8070,
+          "wordCount": 8071,
           "title": "A pedido de Luiz Inácio, Itamaraty saúda o genocida Eisenkot e pede ‘fortalecimento da cooperação’ com ‘Israel’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/luiz-inacio-israel-1024x683.jpg"
         },
@@ -598,84 +743,9 @@
           "description": "Laklãnõ-Xokleng protestam contra o marco temporal em José Boiteux. Em Três Barras, ação popular tenta barrar o despejo da retomada Jug Óg Pãn Txi.",
           "link": "https://anovademocracia.com.br/marco-temporal-ato-laklano-xokleng-jose-boiteux/",
           "publishedOn": "2026-12-14T14:27:13.000Z",
-          "wordCount": 7523,
+          "wordCount": 7524,
           "title": "Laklãnõ-Xokleng protestam contra o marco temporal e exigem julgamento presencial no STF",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/marco-temporal-ato-laklano-xokleng-jose-boiteux-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238000",
-          "author": "Giovanna Maria",
-          "description": "Em Maringá, a Liga Anti-imperialista reuniu organizações em solidariedade à Palestina e a Cuba e ouviu denúncias sobre ataques aos Avá-Guarani.",
-          "link": "https://anovademocracia.com.br/liga-anti-imperialista-maringa-palestina-cuba/",
-          "publishedOn": "2026-12-14T13:29:25.000Z",
-          "wordCount": 7837,
-          "title": "Liga Anti-imperialista reúne em Maringá organizações em solidariedade à Palestina e a Cuba",
-          "enclosure": {
-            "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/VID-20261202-WA0008.mp4",
-            "length": "47965334",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/liga-anti-imperialista-maringa-palestina-cuba-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237992",
-          "author": "Giovanna Maria",
-          "description": "Em entrevista a AND, indígena do Baixo Tapajós denuncia aldeias queimadas, omissão do velho Estado e falta de equipamentos para os brigadistas indígenas.",
-          "link": "https://anovademocracia.com.br/queimadas-na-amazonia-ato-florianopolis/",
-          "publishedOn": "2026-12-14T13:02:12.000Z",
-          "wordCount": 7382,
-          "title": "Ativistas de Florianópolis se somam aos atos nacionais contra as queimadas na Amazônia",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/queimadas-na-amazonia-ato-florianopolis-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237983",
-          "author": "Giovanna Maria",
-          "description": "Marcha indígena em Brasília denuncia as queimadas e os crimes do latifúndio, cobra demarcações e leva à Esplanada a defesa da Revolução Agrária.",
-          "link": "https://anovademocracia.com.br/marcha-indigena-revolucao-agraria-brasilia/",
-          "publishedOn": "2026-12-14T12:23:56.000Z",
-          "wordCount": 7495,
-          "title": "Indígenas e apoiadores marcham em Brasília contra os crimes do latifúndio e pela Revolução Agrária",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/marcha-indigena-revolucao-agraria-brasilia-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237972",
-          "author": "Redação de AND",
-          "description": "Ex-diretora do Santander, Vescovi tem apoio de setores do “mercado” para integrar a equipe do banqueiro Luiz Carlos Trabuco. Cita o “ajuste” de Milei como exemplo e mira os mesmos alvos da extrema direita, dos aumentos reais do salário mínimo aos pisos da saúde e da educação.",
-          "link": "https://anovademocracia.com.br/temer-bolsonaro-ana-paula-vescovi-fazenda/",
-          "publishedOn": "2026-12-12T14:18:36.000Z",
-          "wordCount": 8682,
-          "title": "Recomendada por Temer e cotada para o governo Bolsonaro, Ana Paula Vescovi pode ser a número 2 da Fazenda",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ana-paula-vescovi-henrique-meirelles-1024x684.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237963",
-          "author": "Redação de AND",
-          "description": "Protestos começaram em 1º de dezembro, quando o governo levou a um tribunal de exceção o caso dos explosivos que a Resistência Libanesa destinava à luta contra a ocupação sionista; Naim Qassem denuncia pressão ianque para desarmá-la.",
-          "link": "https://anovademocracia.com.br/hezbollah-povo-libanes-ruas-desafia-governo/",
-          "publishedOn": "2026-12-12T01:39:13.000Z",
-          "wordCount": 7731,
-          "title": "Há 11 dias nas ruas, povo libanês desafia ofensiva do governo lacaio contra o Hezbollah",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/2026-12-09_hezbollah-general-strike.avif"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237954",
-          "author": "Redação de AND",
-          "description": "Aprovada em quatro dias, a PEC aperta os gastos com o povo, estreita o caminho do BPC na Justiça e barra aumento real para os servidores. O latifúndio e os juros dos banqueiros seguem intocados, e a máquina eleitoral do “centrão” e da extrema direita sai mais gorda, com as emendas poupadas e as doações de empresas liberadas.",
-          "link": "https://anovademocracia.com.br/ajuste-fiscal-juros-latifundio-politicos/",
-          "publishedOn": "2026-12-11T20:15:30.000Z",
-          "wordCount": 8373,
-          "title": "‘Ajuste fiscal’ aprovado tira do povo e poupa os juros, o latifúndio e a farra dos políticos",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-11-at-09.01.11.avif"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=237830",
-          "author": "Giovanna Maria",
-          "description": "Audiência sobre transporte público em Juiz de Fora reúne rodoviários, estudantes e moradores que denunciam precarização e cobram direitos trabalhistas.",
-          "link": "https://anovademocracia.com.br/juiz-de-fora-audiencia-transporte-publico/",
-          "publishedOn": "2026-12-11T19:32:38.000Z",
-          "wordCount": 7821,
-          "title": "MG: Audiência pública na Câmara de Juiz de Fora reúne denúncias de trabalhadores e estudantes contra o desmonte no transporte público",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/juiz-de-fora-01.jpg"
         }
       ]
     },
@@ -691,12 +761,82 @@
       "siteUrl": "https://outraspalavras.net/",
       "articles": [
         {
+          "id": "https://outraspalavras.net/?p=3214659",
+          "author": "Luiz Eduardo Soares",
+          "description": "À vitória de Lula e do povo, os rentistas responderam com um golpe mais brutal que o 8 de janeiro. Ou o presidente se curva, ou buscará na mobilização social o apoio para governar de outro modo. Quem o conhece aposta numa terceira hipótese...\nThe post Brasil, entre a rendição e a metamorfose appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/alemdamercadoria/brasil-entre-rendicao-e-a-metamorfose/",
+          "publishedOn": "2026-12-15T20:28:24.000Z",
+          "wordCount": 4176,
+          "title": "Brasil, entre a rendição e a metamorfose",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-15-at-18-14-29-Screenshot-2026-12-15-at-17-42-34-assaltos-a-banco.webp-imagem-WEBP-1200-%C3%97-800-pixels-Redimensionada-81.png-imagem-PNG-976-%C3%97-651-pixels.png"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214710",
+          "author": "Paulo Kliass",
+          "description": "Medidas corroerão gastos sociais ao longo dos anos. Presidente acredita ter consigo trégua com o financismo. Mas sede por “austeridade” não tem limites. Somente a mobilização popular, que garantiu a virada, pode ajudar o governo a superar obstáculos\nThe post O ajuste fiscal e o cálculo equivocado de Lula appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/mercadovsdemocracia/o-ajuste-fiscal-e-o-calculo-equivocado-de-lula/",
+          "publishedOn": "2026-12-15T20:02:20.000Z",
+          "wordCount": 4157,
+          "title": "O ajuste fiscal e o cálculo equivocado de Lula",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4974569970389945781_x.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214652",
+          "author": "Roberto Amaral",
+          "description": "A equação parlamentar desconsiderada costuma impor derrotas políticas. Mas ela não é um ser mineral, como vimos na Campanha da Legalidade, em 1961, e no levante popular que marcou o segundo turno das eleições em 2026. Em Lula 4, dois passos para a esquerda\nThe post A correlação de forças não é irrelevante, nem imutável appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/crise-brasileira/a-correlacao-de-forcas-nao-e-irrelevante-nem-imutavel/",
+          "publishedOn": "2026-12-15T19:47:29.000Z",
+          "wordCount": 4362,
+          "title": "A correlação de forças não é irrelevante, nem imutável",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4976927808651201786_y11.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214662",
+          "author": "Denise Narli da Silveira",
+          "description": "Em Barra do Ribeiro, megaprojeto de celulose ameaça comunidades tradicionais, avança sobre campos nativos e põe em risco o lago Guaíba. Povos sequer foram consultados. Por trás do “progresso”, a velha lógica: a natureza como recurso a ser explorado\nThe post Pampa gaúcho, um patrimônio ecológico ameaçado appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/terraeantropoceno/pampa-gaucho-um-patrimonio-ecologico-ameacado/",
+          "publishedOn": "2026-12-15T19:42:41.000Z",
+          "wordCount": 5078,
+          "title": "Pampa gaúcho, um patrimônio ecológico ameaçado",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4976526851979283900_x.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214680",
+          "author": "Marian Bellamy",
+          "description": "André Lara Resende e Monica de Bolle questionam, em textos recentes, a indexação da dívida pública. Além das distorções apontadas por eles, há outra: as LFTs emitidas pelo Estado criam, entre os banqueiros e demais rentistas, consenso permanente em favor de juros elevados\nThe post Um elo perdido no debate sobre os juros appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/mercadovsdemocracia/elo-perdido-no-debate-sobre-os-juros/",
+          "publishedOn": "2026-12-15T18:12:24.000Z",
+          "wordCount": 4156,
+          "title": "Um elo perdido no debate sobre os juros",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-15-at-15-21-18-OP-PautasIdeias.png"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214656",
+          "author": "Flávia Lefèvre",
+          "description": "Tribunal está chamado a proibir uma das práticas que mais produzem acesso desigual à rede – deixar em “apagão” os usuários de planos baratos, autorizando-os a visitar apenas plataformas das big techs. Advogada que participou da ação explica por que ela é transformadora\nThe post STF pode acabar com a “internet dos pobres” appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/tecnologiaemdisputa/stf-pode-acabar-com-internet-dos-pobres/",
+          "publishedOn": "2026-12-15T17:50:38.000Z",
+          "wordCount": 5051,
+          "title": "STF pode acabar com a “internet dos pobres”",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4976927808651201777_x2.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3214639",
+          "author": "Henrique Morrone",
+          "description": "A inflação, quaisquer que sejam seus determinantes imediatos, possui uma dimensão distributiva incontornável. Seus efeitos não se limitam às alterações […]\nThe post Inflação, juros e redistribuição às avessas appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/leia-tambem/inflacao-juros-e-redistribuicao-as-avessas/",
+          "publishedOn": "2026-12-15T17:02:05.000Z",
+          "wordCount": 7659,
+          "title": "Inflação, juros e redistribuição às avessas",
+          "imageUrl": "https://outraspalavras.net/wp-content/uploads/2026/12/photo_4974345764507159870_x.jpg"
+        },
+        {
           "id": "https://outraspalavras.net/?p=3214463",
           "author": "Isabel Estévez",
           "description": "Para encerrar décadas de regressão produtiva, Lula 4 precisa de vontade política e prioridades. Nossa proposta: avançar nos setores que enfrentam o custo de vida, geram empregos de qualidade e encaram a crise ecológica. É hora de identificá-los\nThe post Por uma estratégia industrial para o Brasil appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/por-uma-estrategiaindustrial-para-o-brasil/",
           "publishedOn": "2026-12-14T20:29:50.000Z",
-          "wordCount": 9602,
+          "wordCount": 9611,
           "title": "Por uma estratégia industrial para o Brasil",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Sem-titulo-2.jpg"
         },
@@ -706,7 +846,7 @@
           "description": "Exame do pacote de cortes sociais aprovado pelo Congresso. A conta não fecha, e a promessa de juros menores, que justificava o corte, não durou uma semana. Mantém-se um ciclo desastroso: arrocho derruba o PIB, país perde receita, a meta fica mais longe, e a lei manda cortar de novo\nThe post O “ajuste fiscal” passou. E agora? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/o-ajuste-fiscal-passou-e-agora/",
           "publishedOn": "2026-12-14T20:04:06.000Z",
-          "wordCount": 8233,
+          "wordCount": 8248,
           "title": "O “ajuste fiscal” passou. E agora?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4972093964693474665_y.jpg"
         },
@@ -719,76 +859,6 @@
           "wordCount": 3942,
           "title": "Como o inferno de Milei faz os suicídios explodirem",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4974676008837516593_x.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214450",
-          "author": "Caio Ricardo Faiad",
-          "description": "Novo ajuste fiscal preserva pisos constitucionais, mas compromete ampliação  de investimentos e  pode travar o avanço do Plano Nacional de Educação. Cria também outras armadilhas para direitos sociais: o contingenciamento e travas em repasses a estados e municípios  \nThe post Educação: Quem pagará a conta do futuro do Brasil? appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/mercadovsdemocracia/educacao-quem-pagara-a-conta-do-futuro-do-brasil/",
-          "publishedOn": "2026-12-14T19:51:30.000Z",
-          "wordCount": 3567,
-          "title": "Educação: Quem pagará a conta do futuro do Brasil?",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4974676008837516588_x.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214289",
-          "author": "Michel Goulart da Silva",
-          "description": "A última grande operação de extermínio da ditadura pós-64. Executada pelo aparato repressivo do governo Geisel, ação integrou uma série de ataques sistemáticos a dirigentes comunistas – possível devido às estruturas repressivas construídas e consolidadas ao longo do regime\nThe post 50 anos do Massacre da Lapa appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/historia-e-memoria/50-anos-do-massacre-da-lapa/",
-          "publishedOn": "2026-12-14T19:47:41.000Z",
-          "wordCount": 3864,
-          "title": "50 anos do Massacre da Lapa",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/APESP_15.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214458",
-          "author": "Rafael Guerra de Oliveira",
-          "description": "Sucesso do físico Gregory Ferreira tem inegável relevância simbólica, mas expõe nova espetacularização da narrativa meritocrática. E suscita questão: o que a celebração de trajetórias excepcionais revela sobre sobre um país sem projeto e condições de partida?\nThe post Doutor Cria e os limites da representatividade appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/desigualdades-mundo/doutor-cria-e-os-limites-da-representatividade/",
-          "publishedOn": "2026-12-14T18:56:42.000Z",
-          "wordCount": 7478,
-          "title": "Doutor Cria e os limites da representatividade",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4974676008837516594_y.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214444",
-          "author": "Cepia",
-          "description": "Em meio a um cenário nacional alarmante de escalada da violência contra mulheres e meninas, Belém receberá a partir do […]\nThe post Belém recebe campanha em defesa dos direitos reprodutivos appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/leia-tambem/belem-recebe-campanha-em-defesa-dos-direitos-reprodutivos/",
-          "publishedOn": "2026-12-14T16:51:05.000Z",
-          "wordCount": 3227,
-          "title": "Belém recebe campanha em defesa dos direitos reprodutivos",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214405",
-          "author": "Mairav Zonszein",
-          "description": "Nunca um premiê de Israel foi tão próximo a um presidente dos EUA. Mas nunca o sionismo foi tão exposto e desprestigiado em todo o mundo. Como desabou a ilusão de poder de Tel Aviv. Quem é Eisenkot, quais seus compromissos e o (pouco) que se espera dele\nThe post Assim caiu Netanyahu appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/geopoliticaeguerra/assim-caiu-netanyahu/",
-          "publishedOn": "2026-12-11T22:28:42.000Z",
-          "wordCount": 5600,
-          "title": "Assim caiu Netanyahu",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-11-at-19-28-14-4322.webp-imagem-WEBP-1200-%C3%97-720-pixels-Redimensionada-88.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214301",
-          "author": "Heribaldo Maia",
-          "description": "Todo ano, o povo se organiza em torno da folia no país inteiro. Há improvisação e rigor; autonomia e inventividade. É uma inteligência popular que escapa às esquerdas tradicionais. A revolução precisa também descer para a avenida\nThe post Brasil: invenção e disciplina de uma revolução appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/movimentoserebeldias/invencao-e-disciplina-de-uma-revolucao-brasileira/",
-          "publishedOn": "2026-12-11T21:23:44.000Z",
-          "wordCount": 7722,
-          "title": "Brasil: invenção e disciplina de uma revolução",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/9556d20a-2c87-498f-b8a2-2af5a8c308c0-1.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3214280",
-          "author": "Alfons C. Salellas Bosch",
-          "description": "Poucas obras expressam tão bem como A Fogueira das Vaidades e Money as sociedades incapazes de ir além do imediato e do fútil. Seus personagens, criados antes dos smartphones, compraziam-se com a autorreferência e a ausência de vínculos que nos atormentam agora\nThe post Em dois romances, a miséria de nossa época appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/poeticas/em-dois-romances-a-miseria-de-nossa-epoca/",
-          "publishedOn": "2026-12-11T21:19:27.000Z",
-          "wordCount": 3909,
-          "title": "Em dois romances, a miséria de nossa época",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-11-at-18-18-12-images-imagem-JPEG-640-%C3%97-480-pixels.png"
         }
       ]
     },
@@ -825,14 +895,24 @@
       "siteUrl": "https://blogdaboitempo.com.br",
       "articles": [
         {
+          "id": "https://blogdaboitempo.com.br/?p=69295",
+          "author": "Boitempo",
+          "description": "Relembre os melhores posts do Blog da Boitempo em 2025 e confira os vídeos mais assistidos da TV Boitempo, para maratonar durante o recesso.",
+          "link": "https://blogdaboitempo.com.br/2026/12/15/retrospectiva-2026-o-ano-no-blog-e-na-tv-boitempo/",
+          "publishedOn": "2026-12-15T15:35:27.000Z",
+          "wordCount": 4170,
+          "title": "Retrospectiva 2026: o ano no Blog e na TV Boitempo",
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/banner-blog-retrospectiva-blog-boitempo_01-1.jpg?fit=1200%2C800&ssl=1"
+        },
+        {
           "id": "https://blogdaboitempo.com.br/?p=69273",
           "author": "Boitempo",
           "description": "Leia a resenha de \"O olho do mestre\", de Matteo Pasquinelli, por Cian Barbosa:  \"Expondo um ponto cego nas perspectivas contemporâneas sobre tecnologia, essa “velha história” demonstrada por Pasquinelli não reduz as dimensões inéditas dos impasses contemporâneos impostos pela infraestrutura digital e sua automação por sistemas de IA, pelo contrário. Em uma espécie de oftalmologia crítica ao “olho do mestre”, seu livro detém um potencial inescapável que, articulando elementos de uma heterodoxia teórica, não perde de vista a dimensão fundamental do trabalho e da economia-política, demonstrando sua atualidade e efetividade para hackearmos os impasses do presente\".",
           "link": "https://blogdaboitempo.com.br/2026/12/14/o-olho-do-mestre-por-uma-oftalmologia-critica-das-inteligencias-artificiais/",
           "publishedOn": "2026-12-14T18:03:19.000Z",
-          "wordCount": 6140,
+          "wordCount": 6121,
           "title": "“O olho do mestre”: por uma “oftalmologia” crítica das Inteligências Artificiais",
-          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/nooscope-snapshot.png?fit=621%2C621&ssl=1"
+          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/nooscope-snapshot-1.png?fit=1000%2C1000&ssl=1"
         },
         {
           "id": "https://blogdaboitempo.com.br/?p=69029",
@@ -840,7 +920,7 @@
           "description": "Para Marcio Ferreira, o avanço da extrema direita na Alemanha não revela a morte da democracia como princípio, mas a decomposição do compromisso de classe que, desde 1945, fazia dela uma promessa capaz de entregar segurança material.",
           "link": "https://blogdaboitempo.com.br/2026/12/14/nao-e-a-democracia-que-morre-e-o-pacto-de-1945/",
           "publishedOn": "2026-12-14T12:30:49.000Z",
-          "wordCount": 7025,
+          "wordCount": 7006,
           "title": "Não é a democracia que morre, é o pacto de 1945",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Scheisz_Faschos_AfD_billboard_Frankfurt_am_Main.jpg?fit=1200%2C801&ssl=1"
         },
@@ -850,7 +930,7 @@
           "description": "Ao assassinar Khamenei esperando desmoralizar o Irã, Washington não cortou a cabeça do adversário: acionou o martírio, o fulcro que multiplica a resistência; e perdeu o Congresso em casa.",
           "link": "https://blogdaboitempo.com.br/2026/12/11/o-erro-gramatical-dos-estados-unidos-no-ira/",
           "publishedOn": "2026-12-11T18:00:00.000Z",
-          "wordCount": 5345,
+          "wordCount": 5321,
           "title": "O erro gramatical dos Estados Unidos no Irã",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Ali_Khamenei_met_with_Hajj_authorities_2018_09.jpg?fit=1200%2C800&ssl=1"
         },
@@ -860,19 +940,9 @@
           "description": "Por que até a esquerda passou a defender o ajuste fiscal: lendo Schmitt, Wittgenstein e Marx juntos, o texto sustenta que a vitória do neoliberalismo não foi argumentativa, mas gramatical. Para Heribaldo Maia, o neoliberalismo não ganhou o debate, ele definiu as regras do que pode ser dito nele.",
           "link": "https://blogdaboitempo.com.br/2026/12/11/nao-ha-alternativas-como-o-neoliberalismo-sequestrou-a-politica-de-esquerda/",
           "publishedOn": "2026-12-11T16:00:00.000Z",
-          "wordCount": 11457,
+          "wordCount": 11433,
           "title": "Não há alternativas! Como o neoliberalismo sequestrou a política de esquerda?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/int6197.webp?fit=1024%2C768&ssl=1"
-        },
-        {
-          "id": "https://blogdaboitempo.com.br/?p=69134",
-          "author": "Boitempo",
-          "description": "Mouzar Benedito, com seu costumeiro bom humor, discute a ideia de civilização.",
-          "link": "https://blogdaboitempo.com.br/2026/12/11/cultura-inutil-civilizacao-viva-a-barbarie/",
-          "publishedOn": "2026-12-11T11:00:00.000Z",
-          "wordCount": 5814,
-          "title": "Cultura inútil | Civilização? Viva a barbárie!",
-          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/le_jeune_pyrrhus_sauve_-_1634_-_nicolas_poussin_-_louvre_-_inv_7292__mr_2334.jpg?fit=1024%2C734&ssl=1"
         }
       ]
     }
