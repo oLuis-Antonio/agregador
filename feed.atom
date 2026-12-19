@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-19T04:50:10.482Z</id>
+    <id>urn:2026-12-19T13:59:01.839Z</id>
     <title>Radar Proletário</title>
-    <updated>2026-12-19T04:50:10.482Z</updated>
+    <updated>2026-12-19T13:59:01.839Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento]]></title>
+        <id>https://www.intercept.com.br/?p=446167</id>
+        <link href="https://www.intercept.com.br/2026/12/19/lula-recusa-armadilha-trump-g20-grande-imprensa-chama-isolamento/"/>
+        <updated>2026-12-19T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ao se recusar a assinar o documento unilateral dos EUA e faltar ao jantar no resort de Trump, presidente defende o multilateralismo e articula apoio na OMC com Canadá e México.
+O post Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento apareceu primeiro em Intercept Brasil.]]></summary>
+        <author>
+            <name>Isabella Mota</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[‘Cuba se prepara para a guerra há muito tempo’, afirma brigadista brasileira em Havana]]></title>
         <id>https://anovademocracia.com.br/?p=238360</id>
@@ -1108,26 +1119,6 @@ O conteúdo PMs agridem mulher em batalha de rima e tentam prender MC ao relatar
         <summary type="html"><![CDATA[6º Congresso da UJR se reuniu na Universidade Federal Rural do Rio de Janeiro reunindo delegações de vários estados do pais e do exterior.  Kethlyn Kethriny e Yasmin Campos | Seropédica (RJ) JUVEMTUDE – Ser jovem é ter vontade de mudar o mundo, é se rebelar diante de cada injustiça, é ser desapegado com as […]]]></summary>
         <author>
             <name>Felipe Annunziata</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A guerra sem fim: o dilema estratégico de Washington no Irã]]></title>
-        <id>https://revistaopera.operamundi.uol.com.br/?p=75105</id>
-        <link href="https://revistaopera.operamundi.uol.com.br/2026/12/14/a-guerra-sem-fim-o-dilema-estrategico-de-washington-no-ira/"/>
-        <updated>2026-12-14T22:53:25.000Z</updated>
-        <summary type="html"><![CDATA[guerra dos EUA e de Israel contra o Irã entrou em uma fase de “guerra de faz-de-conta”. A expressão “guerra de faz-de-conta” remonta à Frente Ocidental em 1939-40, quando a Grã-Bretanha e a França declararam guerra à Alemanha, mas a frente permaneceu tranquila até a ofensiva alemã de maio de 1940. Os Estados Unidos e […]]]></summary>
-        <author>
-            <name>Globetrotter</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“O olho do mestre”: por uma “oftalmologia” crítica das Inteligências Artificiais]]></title>
-        <id>https://blogdaboitempo.com.br/?p=69273</id>
-        <link href="https://blogdaboitempo.com.br/2026/12/14/o-olho-do-mestre-por-uma-oftalmologia-critica-das-inteligencias-artificiais/"/>
-        <updated>2026-12-14T18:03:19.000Z</updated>
-        <summary type="html"><![CDATA[Leia a resenha de "O olho do mestre", de Matteo Pasquinelli, por Cian Barbosa:  "Expondo um ponto cego nas perspectivas contemporâneas sobre tecnologia, essa “velha história” demonstrada por Pasquinelli não reduz as dimensões inéditas dos impasses contemporâneos impostos pela infraestrutura digital e sua automação por sistemas de IA, pelo contrário. Em uma espécie de oftalmologia crítica ao “olho do mestre”, seu livro detém um potencial inescapável que, articulando elementos de uma heterodoxia teórica, não perde de vista a dimensão fundamental do trabalho e da economia-política, demonstrando sua atualidade e efetividade para hackearmos os impasses do presente".]]></summary>
-        <author>
-            <name>Boitempo</name>
         </author>
     </entry>
 </feed>

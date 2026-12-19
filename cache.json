@@ -514,6 +514,21 @@
       "siteUrl": "https://www.intercept.com.br/",
       "articles": [
         {
+          "id": "https://www.intercept.com.br/?p=446167",
+          "author": "Isabella Mota",
+          "description": "Ao se recusar a assinar o documento unilateral dos EUA e faltar ao jantar no resort de Trump, presidente defende o multilateralismo e articula apoio na OMC com Canadá e México.\nO post Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento apareceu primeiro em Intercept Brasil.",
+          "link": "https://www.intercept.com.br/2026/12/19/lula-recusa-armadilha-trump-g20-grande-imprensa-chama-isolamento/",
+          "publishedOn": "2026-12-19T10:00:00.000Z",
+          "wordCount": null,
+          "title": "Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento",
+          "enclosure": {
+            "url": "https://uploads.intercept.com.br/2026/12/wide-4.jpg",
+            "length": "1",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://uploads.intercept.com.br/2026/12/wide-4.jpg"
+        },
+        {
           "id": "https://www.intercept.com.br/?p=446141",
           "author": "Isabella Mota",
           "description": "Para Alessandra Orofino, a mídia independente precisa deixar de lado a obsessão em furar bolhas e a empolgação com o uso de IA para investir na construção e no engajamento das próprias comunidades.\nO post ENTREVISTA: Criar territórios digitais livres de algoritmo é um projeto político para os próximos 4 anos, diz diretora do Revelando apareceu primeiro em Intercept Brasil.",
@@ -651,16 +666,6 @@
           "wordCount": 4229,
           "title": "A ameaça como método: Cuba e a lei do mais forte",
           "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/cuba.webp"
-        },
-        {
-          "id": "https://revistaopera.operamundi.uol.com.br/?p=75105",
-          "author": "Globetrotter",
-          "description": "guerra dos EUA e de Israel contra o Irã entrou em uma fase de “guerra de faz-de-conta”. A expressão “guerra de faz-de-conta” remonta à Frente Ocidental em 1939-40, quando a Grã-Bretanha e a França declararam guerra à Alemanha, mas a frente permaneceu tranquila até a ofensiva alemã de maio de 1940. Os Estados Unidos e […]",
-          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/14/a-guerra-sem-fim-o-dilema-estrategico-de-washington-no-ira/",
-          "publishedOn": "2026-12-14T22:53:25.000Z",
-          "wordCount": 3943,
-          "title": "A guerra sem fim: o dilema estratégico de Washington no Irã",
-          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/ira-eua-washington.webp"
         }
       ]
     },
@@ -788,14 +793,14 @@
           "description": "Direto de Havana, a colaboradora de AND Aline Recalcatti relata a preparação do povo cubano contra uma invasão ianque, denuncia a fome imposta pelo cerco e chama brigadistas internacionais a se somarem à defesa da ilha.",
           "link": "https://anovademocracia.com.br/cuba-guerra-brigadista-brasileira-havana/",
           "publishedOn": "2026-12-18T23:55:21.000Z",
-          "wordCount": null,
+          "wordCount": 7958,
           "title": "‘Cuba se prepara para a guerra há muito tempo’, afirma brigadista brasileira em Havana",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/V01_bastiao_estudantil_universitario.mp4",
             "length": "25177608",
             "type": "video/mp4"
           },
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Confiram-a-divulgacao-oficial-do-governo-cubano-sobre-os-recentes-exercicios-militares-e-as-ativ-1.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238351",
@@ -803,9 +808,9 @@
           "description": "Em uma semana, o monopólio de imprensa difundiu três histórias sobre dirigentes de Cuba dispostos a deixar a ilha, sem identificar nenhum deles. Itamaraty e Havana desmentiram, e o embaixador cubano no Brasil denuncia a tentativa de “normalizar a agressividade”.",
           "link": "https://anovademocracia.com.br/guerra-psicologica-fuga-dirigentes-cubanos/",
           "publishedOn": "2026-12-18T22:17:02.000Z",
-          "wordCount": null,
+          "wordCount": 7380,
           "title": "Versões plantadas sobre suposta fuga de dirigentes cubanos alimentam a guerra psicológica ianque",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/victor-cairo-cuba-1024x683.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238343",
@@ -813,9 +818,9 @@
           "description": "Panfleto da Área Revolucionária Zé Ricardo denuncia que os herdeiros do “Coronel” Cordeirinho nunca provaram ser donos da terra e afirma: “Riachão de Dentro pertence ao povo!”",
           "link": "https://anovademocracia.com.br/lcp-usucapiao-camponeses-area-ze-ricardo/",
           "publishedOn": "2026-12-18T21:49:32.000Z",
-          "wordCount": null,
+          "wordCount": 7450,
           "title": "‘Riachão de Dentro pertence ao povo!’: LCP exige usucapião para camponeses da Área Zé Ricardo e chama posseiros à luta pela titulação",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1-riachao.png"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238334",
@@ -823,9 +828,9 @@
           "description": "Drones e aviões ianques vigiam as defesas cubanas desde fevereiro, revelou o chefe do Estado-Maior das Forças Armadas Revolucionárias. Enquanto Washington planeja uma ação nos moldes do sequestro de Maduro, Cuba já realizou 1.762 exercícios de defesa territorial com a participação do povo.",
           "link": "https://anovademocracia.com.br/voos-espioes-pentagono-operacao-contra-cuba/",
           "publishedOn": "2026-12-18T20:59:01.000Z",
-          "wordCount": null,
+          "wordCount": 7348,
           "title": "Cuba denuncia voos espiões, e Pentágono discute operação militar contra a ilha",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ANPP-15.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238324",
@@ -833,9 +838,9 @@
           "description": "Comunidade de Belo Horizonte luta contra o fechamento da Escola Juca Pinto e a entrega de seu prédio à PM para instalar um Colégio Tiradentes.",
           "link": "https://anovademocracia.com.br/mg-comunidade-resiste-escola-juca-pinto/",
           "publishedOn": "2026-12-18T20:07:32.000Z",
-          "wordCount": null,
+          "wordCount": 8556,
           "title": "MG: Comunidade resiste à tomada pela PM da Escola Juca Pinto, construída pelas mãos do povo",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mg-comunidade-resiste-escola-juca-pinto-02.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238309",
@@ -843,9 +848,9 @@
           "description": "Professores protestam na Alesc. Deputados adiam a isenção previdenciária até o teto do INSS e aprovam aumento no plano de saúde dos servidores.",
           "link": "https://anovademocracia.com.br/sc-professores-alesc-previdencia-plano-de-saude/",
           "publishedOn": "2026-12-18T19:24:18.000Z",
-          "wordCount": null,
+          "wordCount": 7643,
           "title": "SC: Professores protestam na Alesc enquanto deputados barram isenção previdenciária e encarecem plano de saúde",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/sc-professores-alesc-previdencia-plano-de-saude-01.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238288",
@@ -853,9 +858,9 @@
           "description": "Preso sem julgamento havia 17 meses, o documentarista de 35 anos morreu em 7 de dezembro, com os rins falhando, depois de ter a fiança e o tratamento médico negados pelo velho Estado indiano. O Dia Mundial de Ação será no sábado, 19 de dezembro, depois de atos em Nova Délhi, Lucknow, Varanasi, Londres e Manchester.",
           "link": "https://anovademocracia.com.br/india-dia-de-acao-assassinato-vishal-singh/",
           "publishedOn": "2026-12-18T19:00:32.000Z",
-          "wordCount": null,
+          "wordCount": 7906,
           "title": "HOJE: Organizações indianas convocam Dia Mundial de Ação contra o assassinato do cineasta Vishal Singh sob custódia",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/vishal_singh.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238284",
@@ -863,9 +868,9 @@
           "description": "Trabalhadores de telemarketing de Juazeiro do Norte lutam pela jornada de 30 horas semanais e denunciam a atuação da direção sindical.",
           "link": "https://anovademocracia.com.br/ce-telemarketing-luta-jornada-30-horas/",
           "publishedOn": "2026-12-18T16:27:14.000Z",
-          "wordCount": null,
+          "wordCount": 7797,
           "title": "CE: Trabalhadores de telemarketing lutam pela jornada de 30 horas e denunciam sindicato pelego em Juazeiro do Norte",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ck1d1cwiqfIdk4OoUmuz5Yd9YfGbqsIbnj2d7HdHz08gKmg7KGUh3ghCbSHUPc3Q8S4oanEY4hDxhEcHK0EwVXRLI9_i-PwkcH0zi_pJKFknWuxxRa6_htRnMx6CEBdyTFngVJVPZyEDmILpbPNQNZgrlYuqQjjYqUC_rU3Wagw2EFLff-XETJaJv5dAKnKP.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238279",
@@ -873,9 +878,9 @@
           "description": "Moradores de Caraguatatuba protestam contra a volta da taxa do lixo e denunciam falhas na coleta e obstáculos para acompanhar sessão na Câmara.",
           "link": "https://anovademocracia.com.br/caraguatatuba-protesto-taxa-do-lixo-2/",
           "publishedOn": "2026-12-18T15:45:20.000Z",
-          "wordCount": null,
+          "wordCount": 7341,
           "title": "SP: Moradores de Caraguatatuba protestam contra a volta da taxa do lixo e denunciam barreiras na Câmara",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/caraguatatuba-protesto-taxa-do-lixo-01-1.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=234438",
@@ -883,9 +888,9 @@
           "description": "Pesquisa de Daniel Pires de Souza Filho relaciona concentração de terras, financiamento de campanhas e coerção sobre trabalhadores à perpetuação da oligarquia agrária no estado.",
           "link": "https://anovademocracia.com.br/farsa-eleitoral-poder-do-latifundio-goias/",
           "publishedOn": "2026-12-18T14:46:14.000Z",
-          "wordCount": null,
+          "wordCount": 8647,
           "title": "Farsa eleitoral é um mecanismo de poder do latifúndio em Goiás, demonstra pesquisador",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/10/20026-08-10-goiania-1024x682.jpeg"
         }
       ]
     },
@@ -906,7 +911,7 @@
           "description": "Relato do pioneirismo brasileiro, por um de seus idealizadores. Nos anos 2000, Estado levou tecnologias e software livre a comunidades de todo o país, que passaram a dominá-las e transformá-las. E se Lula resgatasse experiência como parte de um projeto de soberania digital?\nThe post Cultura Digital: Quando o Brasil ousou appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/cultura-digital-quando-o-brasil-ousou/",
           "publishedOn": "2026-12-18T21:07:36.000Z",
-          "wordCount": 5577,
+          "wordCount": 5574,
           "title": "Cultura Digital: Quando o Brasil ousou",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/c9c59d2f-a526-4868-96b5-81d6c5d7549f.png"
         },
@@ -916,7 +921,7 @@
           "description": "Em ensaio provocador, exame de nova dimensão do rentismo. Além de capturarem a riqueza social sem nada produzir, megacorporações e fundos controlam agora o espaço público e a política. Há saídas, nas próprias tecnologias que hoje oprimem\nThe post Dowbor expõe a nova teia do capitalismo global appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/dowbor-expoe-nova-teia-do-capitalismo-global/",
           "publishedOn": "2026-12-18T20:58:54.000Z",
-          "wordCount": 11996,
+          "wordCount": 11999,
           "title": "Dowbor expõe a nova teia do capitalismo global",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/49834710581826716061.jpg"
         },
@@ -926,7 +931,7 @@
           "description": "Brigadista narra o cotidiano na ilha sob o bloqueio feroz  – dos alimentos caríssimos aos apagões diários. Uma má notícia para Trump: a sociedade cubana não colapsou como esperado e a solidariedade internacional cresce, embora mídia esconda\nThe post Como Cuba resiste ao cerco e às ameaças appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/como-cuba-resiste-ao-cerco-e-as-ameacas/",
           "publishedOn": "2026-12-18T19:42:20.000Z",
-          "wordCount": 6936,
+          "wordCount": 6939,
           "title": "Como Cuba resiste ao cerco e às ameaças",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671616.jpg"
         },
@@ -936,7 +941,7 @@
           "description": "A questão vai muito além do aumento da conta de água em 2027. Após a privatização da companhia, o Estado permanece como fiador de recursos públicos para sustentar política tarifária. Os bilhões sairão de fundo que pode comprometer universalização do saneamento\nThe post Sabesp: quem arcará com o reajuste da tarifa? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/outras-cidades/sabesp-quem-arcara-com-o-reajuste-da-tarifa/",
           "publishedOn": "2026-12-18T19:11:43.000Z",
-          "wordCount": 3850,
+          "wordCount": 3853,
           "title": "Sabesp: quem arcará com o reajuste da tarifa?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671605.jpg"
         },
@@ -956,7 +961,7 @@
           "description": "Pressionado pelo avanço chinês e seu próprio declínio produtivo, continente aposta na indústria bélica para reerguer-se. Sob justificativa de “ameaça russa”, vive um paradoxo histórico: sem recursos energéticos, corre o risco de tornar-se ainda mais dependente dos EUA\nThe post A Europa ensaia sua economia de guerra appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/geopoliticaeguerra/a-europa-ensaia-sua-economia-de-guerra/",
           "publishedOn": "2026-12-18T17:55:55.000Z",
-          "wordCount": 3820,
+          "wordCount": 3823,
           "title": "A Europa ensaia sua economia de guerra",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671576.jpg"
         },
@@ -976,7 +981,7 @@
           "description": "Retrato da captura de uma paixão nacional. Indústria global de dados acossa clubes com IA e trabalho precário, prometendo eficácia. Como isso impacta a autonomia do esporte? Por que a Copa feminina de 2027 é oportunidade para debater riscos?\nThe post A dependência digital do futebol brasileiro appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/dependencia-digital-do-futebol-brasileiro/",
           "publishedOn": "2026-12-17T19:34:05.000Z",
-          "wordCount": 6938,
+          "wordCount": 6935,
           "title": "A dependência digital do futebol brasileiro",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4981219258368986422_w.jpg"
         },
@@ -1040,7 +1045,7 @@
           "description": "Para Rafael Domingos: \"A redução da violência da ocupação não equivale ao fim da ocupação; o reconhecimento da necessidade de melhorar as condições de vida dos palestinos não equivale ao reconhecimento de seu direito à autodeterminação.\"",
           "link": "https://blogdaboitempo.com.br/2026/12/18/a-esquerda-de-israel-onde-esta-a-palestina/",
           "publishedOn": "2026-12-18T14:00:00.000Z",
-          "wordCount": 10417,
+          "wordCount": 10422,
           "title": "À esquerda de Israel, onde está a Palestina?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/hosnysalah-palestine-10374036_1920.jpg?fit=1200%2C800&ssl=1"
         },
@@ -1050,7 +1055,7 @@
           "description": "Da solidariedade afetiva à ameaça de invasão: por que a defesa de Cuba é, hoje, a defesa da possibilidade de os cubanos narrarem sua própria história.",
           "link": "https://blogdaboitempo.com.br/2026/12/18/cuba-e-o-direito-de-nao-desaparecer/",
           "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 6346,
+          "wordCount": 6351,
           "title": "Cuba e o direito de não desaparecer",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Nighttime_View_of_Power_Blackouts_in_Cuba_CIRA_2026-03-17_-_202603170706_n21-snpp-n20_viirs_dnb_cubablackout_nolabels0.png?fit=1200%2C675&ssl=1"
         },
@@ -1060,7 +1065,7 @@
           "description": "2026 foi um ano de trabalho coletivo e de aposta no pensamento crítico e na força da organização social. Leia nosso balanço sobre o que colocamos no mundo e os principais destaques.",
           "link": "https://blogdaboitempo.com.br/2026/12/17/retrospectiva-2026-o-ano-na-boitempo-e-boitata/",
           "publishedOn": "2026-12-17T18:56:43.000Z",
-          "wordCount": 5555,
+          "wordCount": 5560,
           "title": "Retrospectiva 2026: o ano na Boitempo e Boitatá",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/banner-blog-livros-boitempo-boitata-2026_01.jpg"
         },
@@ -1070,7 +1075,7 @@
           "description": "Alysson Oliveira sobre \"Duna - Parte 3\": “Quem controla a especiaria, controla o universo!” é ideia central no romance Duna, de Frank Herbert, em sua figuração de processos coloniais e como impérios exploram recursos naturais (entre outras coisas). Não é muito difícil, por exemplo, relacionar essa dinâmica à exploração do petróleo no Oriente Médio. Em suas adaptações para o cinema, o canadense Denis Villeneuve mantém seu interesse nisso, embora diminua a voltagem emocional, resultando em filmes visualmente impressionantes mas relativamente frios\".",
           "link": "https://blogdaboitempo.com.br/2026/12/17/duna-parte-3-encerramento-grandioso-e-emocionalmente-frio/",
           "publishedOn": "2026-12-17T14:08:12.000Z",
-          "wordCount": 3871,
+          "wordCount": 3876,
           "title": "“Duna Parte 3”: encerramento grandioso (e emocionalmente frio)",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/image.png?fit=872%2C603&ssl=1"
         },
@@ -1080,7 +1085,7 @@
           "description": "Tiago Ferro sobre \"Tudo pode ser visto\": \"Tudo pode ser visto: a fraude, os indícios, as contradições, as encenações e até a perplexidade de quem tenta reuni-los numa narrativa. O que não se pode garantir é que aquilo que vemos componha uma história capaz de interromper o funcionamento do mundo que produziu essas imagens. O problema não é a invisibilidade da mentira, mas a necessidade social de continuar acreditando nela. Enquanto for assim, pouco importa se podemos mesmo ver tudo.\"",
           "link": "https://blogdaboitempo.com.br/2026/12/17/um-diretor-a-procura-de-um-filme/",
           "publishedOn": "2026-12-17T13:07:29.000Z",
-          "wordCount": 4257,
+          "wordCount": 4262,
           "title": "Um diretor à procura de um filme",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/7476.jpeg?fit=1200%2C675&ssl=1"
         },
@@ -1090,7 +1095,7 @@
           "description": "Enquanto o Congresso aperta o teto de gastos, aprova também a redução da maioridade penal. Austeridade e encarceramento fazem parte de uma mesma política?",
           "link": "https://blogdaboitempo.com.br/2026/12/16/reducao-da-maioridade-penal-em-tempos-de-austeridade/",
           "publishedOn": "2026-12-16T20:53:13.000Z",
-          "wordCount": 6302,
+          "wordCount": 6307,
           "title": "Redução da maioridade penal em tempos de austeridade",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Lecumberri_Prison_Cell.jpg?fit=1200%2C749&ssl=1"
         },
@@ -1100,19 +1105,9 @@
           "description": "Relembre os melhores posts do Blog da Boitempo em 2025 e confira os vídeos mais assistidos da TV Boitempo, para maratonar durante o recesso.",
           "link": "https://blogdaboitempo.com.br/2026/12/15/retrospectiva-2026-o-ano-no-blog-e-na-tv-boitempo/",
           "publishedOn": "2026-12-15T15:35:27.000Z",
-          "wordCount": 4165,
+          "wordCount": 4181,
           "title": "Retrospectiva 2026: o ano no Blog e na TV Boitempo",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/banner-blog-retrospectiva-blog-boitempo_01-1.jpg?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://blogdaboitempo.com.br/?p=69273",
-          "author": "Boitempo",
-          "description": "Leia a resenha de \"O olho do mestre\", de Matteo Pasquinelli, por Cian Barbosa:  \"Expondo um ponto cego nas perspectivas contemporâneas sobre tecnologia, essa “velha história” demonstrada por Pasquinelli não reduz as dimensões inéditas dos impasses contemporâneos impostos pela infraestrutura digital e sua automação por sistemas de IA, pelo contrário. Em uma espécie de oftalmologia crítica ao “olho do mestre”, seu livro detém um potencial inescapável que, articulando elementos de uma heterodoxia teórica, não perde de vista a dimensão fundamental do trabalho e da economia-política, demonstrando sua atualidade e efetividade para hackearmos os impasses do presente\".",
-          "link": "https://blogdaboitempo.com.br/2026/12/14/o-olho-do-mestre-por-uma-oftalmologia-critica-das-inteligencias-artificiais/",
-          "publishedOn": "2026-12-14T18:03:19.000Z",
-          "wordCount": 6132,
-          "title": "“O olho do mestre”: por uma “oftalmologia” crítica das Inteligências Artificiais",
-          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/nooscope-snapshot-1.png?fit=1000%2C1000&ssl=1"
         }
       ]
     }
