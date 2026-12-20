@@ -110,12 +110,32 @@
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
         {
+          "id": "6b28233de4d0e8d931607ab8",
+          "author": "Redação",
+          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
+          "link": "https://opiniaosocialista.com.br/react-breno-altman-no-mar-das-contradicoes-sobre-o-governo-lula-ep-32/",
+          "publishedOn": "2026-12-20T18:49:55.000Z",
+          "wordCount": 432,
+          "title": "REACT | BRENO ALTMAN no mar das CONTRADIÇÕES sobre o GOVERNO LULA - EP #32",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
+        },
+        {
+          "id": "6b281084e4d0e8d931607a94",
+          "author": "Vera, de São Paulo (SP)",
+          "description": "O caos em São Paulo na última semana antecede o Natal e o aumento das tarifas",
+          "link": "https://opiniaosocialista.com.br/sao-paulo-o-caos-e-para-o-povo-o-lucro-e-para-os-empresarios/",
+          "publishedOn": "2026-12-20T17:42:55.000Z",
+          "wordCount": 1764,
+          "title": "São Paulo: O caos é para o povo, o lucro é para os empresários",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/alagamento-sao-paulo.webp"
+        },
+        {
           "id": "6b259b64e4d0e8d931607a58",
           "author": "Roberto Aguiar",
           "description": "Artistas e trabalhadores denunciam os retrocessos na regulamentação aprovada pelo Congresso",
           "link": "https://opiniaosocialista.com.br/streaming-lula-precisa-vetar-o-projeto-que-entrega-o-audiovisual-aos-interesses-das-plataformas-2/",
           "publishedOn": "2026-12-18T20:46:42.000Z",
-          "wordCount": 1977,
+          "wordCount": 1973,
           "title": "Streaming: Lula precisa vetar o projeto que entrega o audiovisual aos interesses das plataformas",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Colagem-de-logos-de-streaming-em-grade.webp"
         },
@@ -135,7 +155,7 @@
           "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
           "link": "https://opiniaosocialista.com.br/invasao-da-ucrania-e-os-erros-da-esquerda/",
           "publishedOn": "2026-12-18T19:09:01.000Z",
-          "wordCount": 425,
+          "wordCount": 427,
           "title": "Invasão da Ucrânia e os erros da esquerda",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
         },
@@ -155,7 +175,7 @@
           "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
           "link": "https://opiniaosocialista.com.br/o-projeto-do-pt-e-os-desafios-da-esquerda-revolucionaria-no-brasil/",
           "publishedOn": "2026-12-17T18:40:49.000Z",
-          "wordCount": 429,
+          "wordCount": 431,
           "title": "O projeto do PT e os desafios da esquerda revolucionária no Brasil",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
         },
@@ -528,6 +548,16 @@
       "siteUrl": "https://revistaopera.operamundi.uol.com.br",
       "articles": [
         {
+          "id": "https://revistaopera.operamundi.uol.com.br/?p=75120",
+          "author": "Middle East Monitor",
+          "description": "inco anos após o retorno do Talibã ao poder em Cabul, o Afeganistão enfrenta um paradoxo. O movimento consolidou sua autoridade, eliminou a concorrência política organizada da estrutura governamental formal e construiu um sistema de governo altamente centralizado. No entanto, por trás dessa aparente consolidação, são visíveis pressões crescentes nas áreas de segurança, governança e […]",
+          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/20/o-afeganistao-do-taliba-da-consolidacao-no-poder-a-um-desafio-de-seguranca-regional/",
+          "publishedOn": "2026-12-20T15:47:34.000Z",
+          "wordCount": 4926,
+          "title": "O Afeganistão do Talibã: da consolidação no poder a um desafio de segurança regional",
+          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/taliba.webp"
+        },
+        {
           "id": "https://revistaopera.operamundi.uol.com.br/?p=75115",
           "author": "Globetrotter",
           "description": "uando criança, eu era fascinado por mapas. Enquanto outras crianças pediam videogames no Natal, eu queria um globo que me mostrasse onde ficava cada país, qual era sua capital e a que distância ficava da minha casa. Mais tarde, aprendi que os mapas também estabelecem relações de poder. Em 4 de setembro de 2026, a […]",
@@ -545,6 +575,96 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
+          "id": "https://operamundi.uol.com.br/?p=274939",
+          "author": "Victor Farinelli",
+          "description": "Ao menos quatro palestinos morreram neste domingo (20/12) em ataques israelenses na Faixa de Gaza, segundo informações de autoridades de saúde locais e equipes de socorro. A ofensiva ocorreu após tanques israelenses avançarem sobre áreas do sudeste de Deir el-Balah, no centro do território, onde milhares de pessoas deslocadas vivem em barracas e abrigos improvisados. […]\nO post Eisenkot mantém política de Netanyahu e lança ataque que mata quatro palestinos em Gaza apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/israel-x-palestina/eisenkot-mantem-politica-de-netanyahu-e-lanca-ataque-que-mata-quatro-palestinos-em-gaza/",
+          "publishedOn": "2026-12-20T19:52:17.000Z",
+          "wordCount": 4545,
+          "title": "Eisenkot mantém política de Netanyahu e lança ataque que mata quatro palestinos em Gaza",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/gaza.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274937",
+          "author": "Victor Farinelli",
+          "description": "O Senado dos Estados Unidos bloqueou neste domingo (20/12) o avanço do projeto anual de política de defesa, interrompendo uma sequência de 65 anos consecutivos de aprovação da legislação pelo Congresso. A proposta, estimada em US$ 1,15 trilhão, recebeu 56 votos favoráveis e 42 contrários, quatro a menos que os 60 necessários para superar a […]\nO post Senado dos EUA barra orçamento de Defesa pela primeira vez em 65 anos apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/estados-unidos/senado-dos-eua-barra-orcamento-de-defesa-pela-primeira-vez-em-65-anos/",
+          "publishedOn": "2026-12-20T19:13:19.000Z",
+          "wordCount": 4376,
+          "title": "Senado dos EUA barra orçamento de Defesa pela primeira vez em 65 anos",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/09/united_states_capitol_west_front_edit2.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274855",
+          "author": "Victor Farinelli",
+          "description": "Durante anos, presumiu-se que a solidão fosse um fantasma exclusivo da velhice, uma consequência inevitável da passagem do tempo e do afastamento da vida pública. No entanto, dados globais dos últimos anos derrubaram completamente essa crença: hoje, o grupo populacional que relata os maiores níveis de isolamento e desconexão emocional é o dos adolescentes e […]\nO post A epidemia de solidão apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/a-epidemia-de-solidao/",
+          "publishedOn": "2026-12-20T18:30:17.000Z",
+          "wordCount": 5260,
+          "title": "A epidemia de solidão",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/solo.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274932",
+          "author": "Victor Farinelli",
+          "description": "Um abaixo-assinado subscrito por mais de 1,2 mil integrantes da comunidade acadêmico-científica brasileira manifesta solidariedade ao povo cubano e pede o fim do bloqueio econômico, comercial e financeiro imposto pelos Estados Unidos. O documento também condena as ameaças de intervenção militar e as pressões externas contra o país, em defesa do direito à autodeterminação e […]\nO post Mais de mil cientistas brasileiros assinam manifesto em solidariedade a Cuba apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/mais-de-mil-cientistas-brasileiros-assinam-manifesto-em-solidariedade-a-cuba/",
+          "publishedOn": "2026-12-20T17:50:28.000Z",
+          "wordCount": 4483,
+          "title": "Mais de mil cientistas brasileiros assinam manifesto em solidariedade a Cuba",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/cuba.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274928",
+          "author": "Victor Farinelli",
+          "description": "O presidente Luiz Inácio Lula da Silva confirmou neste domingo (20/12) a escolha do diplomata Audo Faleiro para comandar o Ministério das Relações Exteriores no próximo mandato. Ele substituirá Mauro Vieira, que está à frente do Itamaraty desde o início do atual governo. A confirmação foi feita durante uma transmissão ao vivo com o deputado federal […]\nO post Lula confirma Audo Faleiro como chanceler do quarto mandato apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/lula-confirma-audo-faleiro-como-chanceler-do-quarto-mandato/",
+          "publishedOn": "2026-12-20T16:57:35.000Z",
+          "wordCount": 4334,
+          "title": "Lula confirma Audo Faleiro como chanceler do quarto mandato",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/audo-1.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274925",
+          "author": "Victor Farinelli",
+          "description": "A Ucrânia voltou a atacar a ponte sobre o estreito de Kerch, que liga a Rússia à península da Crimeia, neste domingo (20/12). Segundo Sergei Aksyonov, autoridade instalada por Moscou na região, mais de 200 drones e mísseis foram utilizados na operação, que provocou a interrupção do tráfego ferroviário. O Exército ucraniano confirmou o ataque […]\nO post Ucrânia ataca ponte da Crimeia com mais de 200 drones e mísseis apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/ucrania-ataca-ponte-da-crimeia-com-mais-de-200-drones-e-misseis/",
+          "publishedOn": "2026-12-20T15:39:48.000Z",
+          "wordCount": 4657,
+          "title": "Ucrânia ataca ponte da Crimeia com mais de 200 drones e mísseis",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/ponte.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274921",
+          "author": "Pedro Marin",
+          "description": "É comum encontrarmos considerações tecnofóbicas quando o assunto são Inteligências Artificiais,  especialmente quando distâncias geracionais ou mistificações fantasiosas sobre o assunto estão em jogo. No caso das IAs atualmente, é fundamental sabermos separar o joio do trigo.  Primeiramente, quando falamos de IAs precisamos saber discernir a que estamos nos referindo: técnicas algorítmicas para aprendizado de […]\nO post O arquivo da Anna: livros, IAs e o fim do pensamento apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/o-arquivo-da-anna-livros-ias-e-o-fim-do-pensamento/",
+          "publishedOn": "2026-12-20T14:34:59.000Z",
+          "wordCount": 5618,
+          "title": "O arquivo da Anna: livros, IAs e o fim do pensamento",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/anna-1.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274842",
+          "author": "Fernanda Oliveira",
+          "description": "A Espanha era um dos últimos grandes redutos da esquerda no poder na Europa. Com a derrota do então primeiro-ministro Pedro Sánchez nas eleições de novembro deste ano, o continente segue vivendo uma mudança de ciclo político. Dos 27 Estados-membros da União Europeia, os social-democratas detêm, atualmente, o poder em apenas três: Dinamarca, Lituânia e […]\nO post Após derrota de Sánchez, como esquerda europeia tenta conter extrema direita apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/apos-derrota-de-sanchez-como-esquerda-europeia-tenta-conter-avanco-da-extrema-direita/",
+          "publishedOn": "2026-12-20T14:30:54.000Z",
+          "wordCount": 4270,
+          "title": "Após derrota de Sánchez, como esquerda europeia tenta conter extrema direita",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hykvfwdxwaaw6me.jpeg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=274917",
+          "author": "Victor Farinelli",
+          "description": "O presidente da Colômbia, Abelardo de la Espriella, foi recebido com vaias, insultos e manifestações de rejeição durante sua participação na inauguração do estádio Metropolitano Roberto Meléndez, em Barranquilla, na noite de sábado (19/12). Enquanto o chefe de Estado discursava diante de milhares de torcedores, parte do público entoou o coro “Olé, olé, olé, Petro, […]\nO post Presidente da Colômbia é vaiado em estádio e torcida grita nome de Gustavo Petro apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/presidente-da-colombia-e-vaiado-em-estadio-e-torcida-grita-nome-de-gustavo-petro/",
+          "publishedOn": "2026-12-20T14:14:40.000Z",
+          "wordCount": 4567,
+          "title": "Presidente da Colômbia é vaiado em estádio e torcida grita nome de Gustavo Petro",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/abelardo.jpg"
+        },
+        {
           "id": "https://operamundi.uol.com.br/?p=274914",
           "author": "Victor Farinelli",
           "description": "O novo primeiro-ministro israelense, Gadi Eisenkot, fez um apelo neste domingo (20/12) para que a oposição, liderada por Benjamin Netanyahu, demonstre responsabilidade. As declarações são feitas após uma noite de protestos violentos convocados pelo ex-premiê, que terminaram em confrontos com a polícia. “Não vamos ceder à violência”, afirmou Eisenkot durante uma reunião do Conselho de […]\nO post Premiê de Israel critica violência de atos pró-Netanyahu e pede responsabilidade à oposição apareceu primeiro em Opera Mundi.",
@@ -553,96 +673,6 @@
           "wordCount": 4441,
           "title": "Premiê de Israel critica violência de atos pró-Netanyahu e pede responsabilidade à oposição",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/gadi.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274911",
-          "author": "Pedro Marin",
-          "description": "Em 13 de dezembro de 2026, o chanceler iraniano Abbas Araghchi chegou em Trípoli, Líbia, após um longo tempo sem uma visita oficial da República Islâmica ao país dilacerado após a derrubada de Muammar Gaddafi. Uma grande delegação empresarial acompanhou o ministro das Relações Exteriores, Abbas Araghchi, ao Níger e à Líbia, com serviços técnicos, […]\nO post Relações econômicas do Irã com países africanos avançam apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/opiniao/relacoes-economicasdo-ira-com-paises-africanos-avancam/",
-          "publishedOn": "2026-12-20T12:46:14.000Z",
-          "wordCount": 5011,
-          "title": "Relações econômicas do Irã com países africanos avançam",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/ira-africa.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274903",
-          "author": "Victor Farinelli",
-          "description": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19/12). O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ […]\nO post Turistas estrangeiros gastaram recorde de R$ 55,5 bilhões no Brasil em 2026 apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/turistas-estrangeiros-gastaram-recorde-de-r-555-bilhoes-no-brasil-em-2026/",
-          "publishedOn": "2026-12-19T21:09:51.000Z",
-          "wordCount": 4139,
-          "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bilhões no Brasil em 2026",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1recife.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274896",
-          "author": "Victor Farinelli",
-          "description": "O Ministério da Defesa russo afirmou neste sábado (19/12) que suas forças atingiram duas pontes na capital ucraniana, Kiev, durante uma série de ataques contra instalações que, segundo Moscou, integram a infraestrutura de apoio às Forças Armadas da Ucrânia. A ofensiva também teria alcançado unidades ligadas à produção de mísseis de cruzeiro e drones. A […]\nO post Rússia afirma ter atingido duas pontes usadas por logística militar ucraniana apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-na-ucrania/russia-afirma-ter-atingido-duas-pontes-usadas-por-logistica-militar-ucraniana/",
-          "publishedOn": "2026-12-19T20:45:38.000Z",
-          "wordCount": 4512,
-          "title": "Rússia afirma ter atingido duas pontes usadas por logística militar ucraniana",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1tass.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274892",
-          "author": "Victor Farinelli",
-          "description": "Um novo derramamento de substâncias provenientes da mina Los Bronces, operada pela Anglo American na região metropolitana de Santiago, no Chile, levou as autoridades ambientais a solicitar a paralisação da atividade neste sábado (19/12). O 2º Tribunal Ambiental autorizou a suspensão das operações por dez dias, após a Superintendência do Meio Ambiente (SMA) constatar outra […]\nO post Vazamento de rejeitos em rio de Santiago causa grave desastre ambiental no Chile apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/vazamento-de-rejeitos-em-rio-de-santiago-causa-grave-desastre-ambiental-no-chile/",
-          "publishedOn": "2026-12-19T19:31:19.000Z",
-          "wordCount": 6634,
-          "title": "Vazamento de rejeitos em rio de Santiago causa grave desastre ambiental no Chile",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1-chile.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274884",
-          "author": "Victor Farinelli",
-          "description": "Um novo áudio atribuído ao presidente da Bolívia, Rodrigo Paz, e ao consultor político argentino Fernando Cerimedo, seu ex-assessor, expõe uma conversa sobre a possibilidade de provocar mortes de policiais ou militares para justificar a militarização do município de San Julián, no departamento de Santa Cruz, e a adoção de medidas de exceção no país. […]\nO post Áudios revelam plano de Paz e Cerimedo para militarização da Bolívia apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/audios-revelam-plano-de-cerimedo-e-rodrigo-paz-para-militarizacao-da-bolivia/",
-          "publishedOn": "2026-12-19T18:27:32.000Z",
-          "wordCount": 4897,
-          "title": "Áudios revelam plano de Paz e Cerimedo para militarização da Bolívia",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1-paz-cerimedo.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274352",
-          "author": "Tatiana Carlotti",
-          "description": "Extrair a ficção do tempo presente e fazer disso literatura. Essa é a proposta de Gaiolas de concreto armado (Dublinense, 2026), o primeiro romance de Paula Novais, que revisita um dos mais dramáticos períodos da história recente: a pandemia da Covid-19 durante o governo Bolsonaro. Situado em Copacabana, o romance reescreve o trauma coletivo, entrelaçando dramas […]\nO post ‘Gaiolas de concreto armado’ revisita trauma da pandemia sob governo Bolsonaro apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/opera-entrevista/gaiolas-de-concreto-armado-revisita-trauma-da-pandemia-sob-governo-bolsonaro/",
-          "publishedOn": "2026-12-19T17:00:51.000Z",
-          "wordCount": 8470,
-          "title": "‘Gaiolas de concreto armado’ revisita trauma da pandemia sob governo Bolsonaro",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/gaiolas-paula-novais-reproducao.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274875",
-          "author": "Victor Farinelli",
-          "description": "O governo do presidente dos Estados Unidos, Donald Trump, autorizou a venda de aproximadamente US$ 6 bilhões em armamentos a Israel, apesar das objeções de integrantes do Partido Democrata no Congresso. A notificação formal das operações foi encaminhada aos parlamentares pelo Departamento de Estado na sexta-feira (18/12), em meio à preparação para o recesso legislativo […]\nO post Trump autoriza venda de US$ 6 bilhões em armas a Israel apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/israel-x-palestina/trump-autoriza-venda-de-us-6-bilhoes-em-armas-a-israel/",
-          "publishedOn": "2026-12-19T16:24:23.000Z",
-          "wordCount": 5310,
-          "title": "Trump autoriza venda de US$ 6 bilhões em armas a Israel",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/10/trump.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274873",
-          "author": "Victor Farinelli",
-          "description": "A França mobilizou 70 mil policiais e gendarmes neste sábado (19/12) para acompanhar manifestações convocadas em diversas regiões do país contra o aumento do custo de vida, reivindicações trabalhistas e problemas na educação pública. O governo do presidente Emmanuel Macron impôs restrições a manifestações em áreas centrais de várias cidades, alegando riscos de confrontos, depredações […]\nO post França mobiliza 70 mil policiais em protestos contra custo de vida apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/europa/franca-mobiliza-70-mil-policiais-em-todo-o-pais-durante-protestos-contra-o-custo-de-vida/",
-          "publishedOn": "2026-12-19T16:07:56.000Z",
-          "wordCount": 4523,
-          "title": "França mobiliza 70 mil policiais em protestos contra custo de vida",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/11/franca-1.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=274863",
-          "author": "Fernanda Oliveira",
-          "description": "“Meu irmão Obay foi denunciado por informantes no nosso prédio, por ser opositor do Estado Islâmico (ISIS), e assassinado. E meu outro irmão Owais foi capturado e sequestrado por eles quando tentava viajar para Idlib para se juntar aos rebeldes”. Essa é a história da família do professor de inglês Ali Alabdulghani, que conversou com […]\nO post Famílias de desaparecidos pelo Estado Islâmico cobram respostas do governo sírio apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/oriente-medio/familias-de-desaparecidos-pelo-estado-islamico-cobram-respostas-do-novo-governo-sirio/",
-          "publishedOn": "2026-12-19T15:00:58.000Z",
-          "wordCount": 4910,
-          "title": "Famílias de desaparecidos pelo Estado Islâmico cobram respostas do governo sírio",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/dsc03043.jpg"
         }
       ]
     },
@@ -658,12 +688,22 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238398",
+          "author": "Redação de AND",
+          "description": "Demônios sionistas dão quatro meses para desarmar a Resistência, sob ameaça de reocupar a Cidade de Gaza; Hamas e FPLP denunciam que nada mudou na essência, enquanto o governo brasileiro acha “muito interessantes” os sinais do novo governo sionista.",
+          "link": "https://anovademocracia.com.br/eisenkot-tropas-sionistas-gaza-assassinatos/",
+          "publishedOn": "2026-12-20T16:30:16.000Z",
+          "wordCount": 7805,
+          "title": "Genocida Eisenkot anuncia que tropas sionistas seguirão em Gaza e que ‘os assassinatos e os ataques vão continuar’",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/resistencia-palestina-eisenkot.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238401",
           "author": "Giovanna Maria",
           "description": "O STF bloqueou bens do ex-governador Ibaneis Rocha. A PF investiga os negócios do Banco Master com o BRB e suspeitas de repasses em dinheiro vivo.",
           "link": "https://anovademocracia.com.br/banco-master-stf-bloqueia-bens-ibaneis-brb/",
           "publishedOn": "2026-12-20T10:42:00.000Z",
-          "wordCount": 7555,
+          "wordCount": 7557,
           "title": "STF bloqueia bens de Ibaneis em investigação sobre negócios do BRB com o Banco Master",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/banco-master-stf-bloqueia-bens-ibaneis-brb-01.jpg"
         },
@@ -673,7 +713,7 @@
           "description": "Em declaração exclusiva enviada ao AND em 18 de dezembro, dia em que Washington impôs novas sanções à ilha, o embaixador Victor Cairo afirma que Cuba vive “em condições de guerra”, acusa o monopólio de imprensa de servir de “caixa de ressonância” do plano de guerra ianque e assegura que o povo cubano saberá resistir e vencer.",
           "link": "https://anovademocracia.com.br/embaixador-cuba-and-agressao-eua-genocidio/",
           "publishedOn": "2026-12-20T00:08:08.000Z",
-          "wordCount": 8025,
+          "wordCount": 8027,
           "title": "‘O cerco petrolífero e a ameaça de invasão contra Cuba são genocídio’: declaração exclusiva do embaixador cubano ao AND sobre a operação de guerra de agressão em curso pelo EUA",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/pzzb9054_0-1024x683.jpg"
         },
@@ -683,7 +723,7 @@
           "description": "Ativistas convocaram a construção da Liga Anti-imperialista em João Pessoa e distribuíram mais de 400 panfletos no Terminal da Lagoa.",
           "link": "https://anovademocracia.com.br/liga-anti-imperialista-ato-joao-pessoa/",
           "publishedOn": "2026-12-19T23:30:55.000Z",
-          "wordCount": 7310,
+          "wordCount": 7312,
           "title": "PB: Ativistas protestam no centro de João Pessoa e convocam a construção da Liga Anti-imperialista",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/liga-anti-imperialista-ato-joao-pessoa-01.jpg"
         },
@@ -693,7 +733,7 @@
           "description": "Com dinheiro da venda da folha de pagamento dos servidores a bancos, o Senado de Davi Alcolumbre tira R$ 27,8 milhões do “arcabouço fiscal” e poderá usá-los até na cota parlamentar dos senadores, enquanto o “ajuste” de governo e Congresso aperta o povo e as universidades.",
           "link": "https://anovademocracia.com.br/fora-do-teto-senado-instituicao-cientifica/",
           "publishedOn": "2026-12-19T23:19:48.000Z",
-          "wordCount": 7737,
+          "wordCount": 7739,
           "title": "Fora do teto, Senado se declara ‘instituição científica’ e quer gastar mais que Fiocruz e IBGE juntos",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/imagem_materia-alcolumbre.jpg"
         },
@@ -703,7 +743,7 @@
           "description": "Segundo Aline Recalcatti, colaboradora de AND em Havana, cada vez mais espaços são acionados nos exercícios do Dia Nacional da Defesa. Em Guantánamo, alunos de uma escola primária treinaram como se proteger de um ataque aéreo.",
           "link": "https://anovademocracia.com.br/cuba-intensifica-defesa-protecao-guantanamo/",
           "publishedOn": "2026-12-19T17:34:06.000Z",
-          "wordCount": 7306,
+          "wordCount": 7308,
           "title": "Cuba intensifica a preparação para a defesa, e crianças treinam proteção contra bombardeios em Guantánamo",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/D01_guantanamo_escola_exercicio_18dez.jpg"
         },
@@ -713,7 +753,7 @@
           "description": "Direto de Havana, a colaboradora de AND Aline Recalcatti relata a preparação do povo cubano contra uma invasão ianque, denuncia a fome imposta pelo cerco e chama brigadistas internacionais a se somarem à defesa da ilha.",
           "link": "https://anovademocracia.com.br/cuba-guerra-brigadista-brasileira-havana/",
           "publishedOn": "2026-12-18T23:55:21.000Z",
-          "wordCount": 7970,
+          "wordCount": 7972,
           "title": "‘Cuba se prepara para a guerra há muito tempo’, afirma brigadista brasileira em Havana",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/V01_bastiao_estudantil_universitario.mp4",
@@ -728,7 +768,7 @@
           "description": "Em uma semana, o monopólio de imprensa difundiu três histórias sobre dirigentes de Cuba dispostos a deixar a ilha, sem identificar nenhum deles. Itamaraty e Havana desmentiram, e o embaixador cubano no Brasil denuncia a tentativa de “normalizar a agressividade”.",
           "link": "https://anovademocracia.com.br/guerra-psicologica-fuga-dirigentes-cubanos/",
           "publishedOn": "2026-12-18T22:17:02.000Z",
-          "wordCount": 7392,
+          "wordCount": 7394,
           "title": "Versões plantadas sobre suposta fuga de dirigentes cubanos alimentam a guerra psicológica ianque",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/victor-cairo-cuba-1024x683.jpg"
         },
@@ -738,7 +778,7 @@
           "description": "Panfleto da Área Revolucionária Zé Ricardo denuncia que os herdeiros do “Coronel” Cordeirinho nunca provaram ser donos da terra e afirma: “Riachão de Dentro pertence ao povo!”",
           "link": "https://anovademocracia.com.br/lcp-usucapiao-camponeses-area-ze-ricardo/",
           "publishedOn": "2026-12-18T21:49:32.000Z",
-          "wordCount": 7462,
+          "wordCount": 7464,
           "title": "‘Riachão de Dentro pertence ao povo!’: LCP exige usucapião para camponeses da Área Zé Ricardo e chama posseiros à luta pela titulação",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1-riachao.png"
         },
@@ -748,19 +788,9 @@
           "description": "Drones e aviões ianques vigiam as defesas cubanas desde fevereiro, revelou o chefe do Estado-Maior das Forças Armadas Revolucionárias. Enquanto Washington planeja uma ação nos moldes do sequestro de Maduro, Cuba já realizou 1.762 exercícios de defesa territorial com a participação do povo.",
           "link": "https://anovademocracia.com.br/voos-espioes-pentagono-operacao-contra-cuba/",
           "publishedOn": "2026-12-18T20:59:01.000Z",
-          "wordCount": 7360,
+          "wordCount": 7362,
           "title": "Cuba denuncia voos espiões, e Pentágono discute operação militar contra a ilha",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ANPP-15.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238324",
-          "author": "Giovanna Maria",
-          "description": "Comunidade de Belo Horizonte luta contra o fechamento da Escola Juca Pinto e a entrega de seu prédio à PM para instalar um Colégio Tiradentes.",
-          "link": "https://anovademocracia.com.br/mg-comunidade-resiste-escola-juca-pinto/",
-          "publishedOn": "2026-12-18T20:07:32.000Z",
-          "wordCount": 8568,
-          "title": "MG: Comunidade resiste à tomada pela PM da Escola Juca Pinto, construída pelas mãos do povo",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mg-comunidade-resiste-escola-juca-pinto-02.jpg"
         }
       ]
     },
@@ -781,7 +811,7 @@
           "description": "Relato do pioneirismo brasileiro, por um de seus idealizadores. Nos anos 2000, Estado levou tecnologias e software livre a comunidades de todo o país, que passaram a dominá-las e transformá-las. E se Lula resgatasse experiência como parte de um projeto de soberania digital?\nThe post Cultura Digital: Quando o Brasil ousou appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/cultura-digital-quando-o-brasil-ousou/",
           "publishedOn": "2026-12-18T21:07:36.000Z",
-          "wordCount": 5574,
+          "wordCount": 5577,
           "title": "Cultura Digital: Quando o Brasil ousou",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/c9c59d2f-a526-4868-96b5-81d6c5d7549f.png"
         },
@@ -791,7 +821,7 @@
           "description": "Em ensaio provocador, exame de nova dimensão do rentismo. Além de capturarem a riqueza social sem nada produzir, megacorporações e fundos controlam agora o espaço público e a política. Há saídas, nas próprias tecnologias que hoje oprimem\nThe post Dowbor expõe a nova teia do capitalismo global appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/dowbor-expoe-nova-teia-do-capitalismo-global/",
           "publishedOn": "2026-12-18T20:58:54.000Z",
-          "wordCount": 12063,
+          "wordCount": 12060,
           "title": "Dowbor expõe a nova teia do capitalismo global",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/49834710581826716061.jpg"
         },
@@ -801,7 +831,7 @@
           "description": "Brigadista narra o cotidiano na ilha sob o bloqueio feroz  – dos alimentos caríssimos aos apagões diários. Uma má notícia para Trump: a sociedade cubana não colapsou como esperado e a solidariedade internacional cresce, embora mídia esconda\nThe post Como Cuba resiste ao cerco e às ameaças appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/como-cuba-resiste-ao-cerco-e-as-ameacas/",
           "publishedOn": "2026-12-18T19:42:20.000Z",
-          "wordCount": 6939,
+          "wordCount": 6936,
           "title": "Como Cuba resiste ao cerco e às ameaças",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671616.jpg"
         },
@@ -861,7 +891,7 @@
           "description": "Qual o modelo de acumulação de capital em projetos urbanos no país? Como uma incorporadora privada se expande, apesar do solo ser controlado pelo Estado? Por que o urbanismo chinês vai muito além da “expansão de cidades” que marca o Ocidente?\nThe post <i>Global Chaina?</i> Marx e o mercado imobiliário da China appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/outras-cidades/global-chaina-marx-e-o-mercado-imobiliario-da-china/",
           "publishedOn": "2026-12-17T18:47:07.000Z",
-          "wordCount": 5335,
+          "wordCount": 5338,
           "title": "Global Chaina? Marx e o mercado imobiliário da China",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4981219258368986408_y.jpg"
         },
@@ -945,7 +975,7 @@
           "description": "2026 foi um ano de trabalho coletivo e de aposta no pensamento crítico e na força da organização social. Leia nosso balanço sobre o que colocamos no mundo e os principais destaques.",
           "link": "https://blogdaboitempo.com.br/2026/12/17/retrospectiva-2026-o-ano-na-boitempo-e-boitata/",
           "publishedOn": "2026-12-17T18:56:43.000Z",
-          "wordCount": 5555,
+          "wordCount": 5560,
           "title": "Retrospectiva 2026: o ano na Boitempo e Boitatá",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/banner-blog-livros-boitempo-boitata-2026_01.jpg"
         },
@@ -955,7 +985,7 @@
           "description": "Alysson Oliveira sobre \"Duna - Parte 3\": “Quem controla a especiaria, controla o universo!” é ideia central no romance Duna, de Frank Herbert, em sua figuração de processos coloniais e como impérios exploram recursos naturais (entre outras coisas). Não é muito difícil, por exemplo, relacionar essa dinâmica à exploração do petróleo no Oriente Médio. Em suas adaptações para o cinema, o canadense Denis Villeneuve mantém seu interesse nisso, embora diminua a voltagem emocional, resultando em filmes visualmente impressionantes mas relativamente frios\".",
           "link": "https://blogdaboitempo.com.br/2026/12/17/duna-parte-3-encerramento-grandioso-e-emocionalmente-frio/",
           "publishedOn": "2026-12-17T14:08:12.000Z",
-          "wordCount": 3871,
+          "wordCount": 3876,
           "title": "“Duna Parte 3”: encerramento grandioso (e emocionalmente frio)",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/image.png?fit=872%2C603&ssl=1"
         },
@@ -965,7 +995,7 @@
           "description": "Tiago Ferro sobre \"Tudo pode ser visto\": \"Tudo pode ser visto: a fraude, os indícios, as contradições, as encenações e até a perplexidade de quem tenta reuni-los numa narrativa. O que não se pode garantir é que aquilo que vemos componha uma história capaz de interromper o funcionamento do mundo que produziu essas imagens. O problema não é a invisibilidade da mentira, mas a necessidade social de continuar acreditando nela. Enquanto for assim, pouco importa se podemos mesmo ver tudo.\"",
           "link": "https://blogdaboitempo.com.br/2026/12/17/um-diretor-a-procura-de-um-filme/",
           "publishedOn": "2026-12-17T13:07:29.000Z",
-          "wordCount": 4257,
+          "wordCount": 4262,
           "title": "Um diretor à procura de um filme",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/7476.jpeg?fit=1200%2C675&ssl=1"
         },
@@ -975,7 +1005,7 @@
           "description": "Enquanto o Congresso aperta o teto de gastos, aprova também a redução da maioridade penal. Austeridade e encarceramento fazem parte de uma mesma política?",
           "link": "https://blogdaboitempo.com.br/2026/12/16/reducao-da-maioridade-penal-em-tempos-de-austeridade/",
           "publishedOn": "2026-12-16T20:53:13.000Z",
-          "wordCount": 6307,
+          "wordCount": 6302,
           "title": "Redução da maioridade penal em tempos de austeridade",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Lecumberri_Prison_Cell.jpg?fit=1200%2C749&ssl=1"
         }
