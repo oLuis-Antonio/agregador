@@ -110,6 +110,16 @@
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
         {
+          "id": "6b288923e4d0e8d931607ac5",
+          "author": "Bruno Teixeira",
+          "description": "Itaú, BV, Inter, Santander e companhia cortam milhares de empregos enquanto lucram bilhões. A IA, que poderia aliviar a carga de trabalho do trabalhador, virou mais uma ferramenta para aumentar a exploração",
+          "link": "https://opiniaosocialista.com.br/natal-dos-banqueiros-tem-lucro-recorde-e-demissoes-em-massa/",
+          "publishedOn": "2026-12-21T02:22:39.000Z",
+          "wordCount": 2705,
+          "title": "Natal dos banqueiros tem lucro recorde e demissões em massa",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/demissoes-bancos.webp"
+        },
+        {
           "id": "6b28233de4d0e8d931607ab8",
           "author": "Redação",
           "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
@@ -205,7 +215,7 @@
           "description": "Na manhã de terça-feira (15), ocorreu a paralisação dos trabalhadores do transporte coletivo da Grande Florianópolis, a qual durou até meio-dia. Foi anunciado, no mesmo dia, outra paralisação para quarta-feira (16). O motivo? O aumento",
           "link": "https://opiniaosocialista.com.br/sc-todo-apoio-a-luta-dos-trabalhadores-do-transporte-coletivo-em-florianopolis/",
           "publishedOn": "2026-12-16T19:56:02.000Z",
-          "wordCount": 1193,
+          "wordCount": 1191,
           "title": "SC: Todo apoio à luta dos trabalhadores do transporte coletivo em Florianópolis",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/WhatsApp-Image-2026-12-16-at-15.03.33.webp"
         }
@@ -365,56 +375,6 @@
           "wordCount": null,
           "title": "Prefeitura de Damião mobiliza Guarda Municipal para reprimir paralisação de motoristas na Estação São Gabriel",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Transporte-publico-em-crise-Por-um-plano-emergencial-sob-controle-dos-trabalhadores-e-passageiros",
-          "author": "Nossa Classe Metroviários",
-          "description": "Diante do caos do transporte, o governo Tarcísio anuncia uma intervenção que mantém os interesses e lucros das concessionárias. Nós, do Movimento Nossa Classe, Metroviários, defendemos que a saída passa pela reestatização imposta pela luta, e por um plano emergencial que coloque o transporte público sob controle de quem trabalha e de quem utiliza o sistema. \n A crise no transporte público brasileiro está cada vez mais evidente. Em São Paulo, depois de anos defendendo as privatizações e (…)\n16-12-2026\n\n/ Classe trabalhadora, Metrô, Privatização, Tarcísio de Freitas, CPTM, acidente, trens, Falhas",
-          "link": "https://www.esquerdadiario.com.br/Transporte-publico-em-crise-Por-um-plano-emergencial-sob-controle-dos-trabalhadores-e-passageiros",
-          "publishedOn": "2026-12-16T16:24:08.000Z",
-          "wordCount": null,
-          "title": "Transporte público em crise: Por um plano emergencial sob controle dos trabalhadores e passageiros para derrotar o governo Tarcísio",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Resgatar-Gramsci-contra-o-Janonismo-Cultural",
-          "author": "Felipe Guarnieri",
-          "description": "Como um lavajatista, ex-candidato a prefeito no ano do golpe pelo então PSC de Bolsonaro em 2016, tornou-se a principal referência digital de Lula e contagiou a esquerda governista? Sem surpresa, André Janones, lidera um exército entrincheirado no ajuste fiscal da Frente Ampla e alinhado aos interesses da Faria Lima. Demonstrando, dessa forma, que todo o debate sobre comunicação digital serve na realidade para ocultar a dimensão política hegemônica, conforme analisado por Gramsci, da dominação capitalista contra os trabalhadores e seus aliados.\n16-12-2026\n\n/ Política",
-          "link": "https://www.esquerdadiario.com.br/Resgatar-Gramsci-contra-o-Janonismo-Cultural",
-          "publishedOn": "2026-12-16T15:49:22.000Z",
-          "wordCount": null,
-          "title": "Resgatar Gramsci contra o “Janonismo Cultural”",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Passageiros-protestam-na-Av-Anhaia-Melo-apos-falha-na-linha-15-Prata",
-          "author": "Redação",
-          "description": "Após mais uma falha nos trilhos, passageiros protestaram hoje na Linha 15-Prata — em meio a uma semana de problemas diários nos trens e metrôs de São Paulo, em especial nas linhas privatizadas.\n16-12-2026\n\n/ Metrô, Privatização, Tarcísio de Freitas, Privatização do metrô, Metrô de São Paulo",
-          "link": "https://www.esquerdadiario.com.br/Passageiros-protestam-na-Av-Anhaia-Melo-apos-falha-na-linha-15-Prata",
-          "publishedOn": "2026-12-16T15:19:35.000Z",
-          "wordCount": null,
-          "title": "Passageiros protestam na Av. Anhaia Melo após falha na linha 15 - Prata",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Estudantes-e-artistas-apoiam-a-greve-dos-motoristas-com-musica-e-danca-na-estacao-Pampulha",
-          "author": "Redação",
-          "description": "Na manhã desta quarta, 16, estudantes fazem uma manifestação na Estação Pampulha em Belo Horizonte - MG em apoio à greve dos motoristas de ônibus. Com megafone e DJs, a Estação se enche de manifestações de apoio, música e dança, discutindo com a população sobre a importância de apoiar esta forte greve que defende redução da jornada, reajuste acima da inflação, adicional por desvio de função e outros.\n16-12-2026\n\n/ Belo Horizonte, Minas Gerais, Greve dos Transportes, motoristas, Rodoviários de BH",
-          "link": "https://www.esquerdadiario.com.br/Estudantes-e-artistas-apoiam-a-greve-dos-motoristas-com-musica-e-danca-na-estacao-Pampulha",
-          "publishedOn": "2026-12-16T14:53:29.000Z",
-          "wordCount": null,
-          "title": "Estudantes e artistas apoiam a greve dos motoristas com música e dança na estação Pampulha",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Contra-o-calote-do-13o-e-o-arrocho-de-Zaffalon-servidores-de-Gravatai-param-nesta-quarta-16",
-          "author": "Diego Nunes",
-          "description": "Trabalhadores da prefeitura de Gravataí voltam às ruas após rejeitarem proposta rebaixada do governo municipal e denunciam tentativa de empurrar empréstimo bancário no lugar de direito garantido. \n Nesta quarta-feira, 16 de dezembro, os servidores municipais de Gravataí realizam mais um dia de paralisação geral com ato em frente à Prefeitura. A mobilização é a resposta direta da base ao pacote de ataques do prefeito Luiz Zaffalon (PSDB), que tenta impor o parcelamento do 13º salário, mantém (…)\n16-12-2026\n\n/ Classe trabalhadora, Educação, Servidores Públicos, Gravataí, Atraso de salários, Corte de direitos",
-          "link": "https://www.esquerdadiario.com.br/Contra-o-calote-do-13o-e-o-arrocho-de-Zaffalon-servidores-de-Gravatai-param-nesta-quarta-16",
-          "publishedOn": "2026-12-16T13:36:30.000Z",
-          "wordCount": null,
-          "title": "Contra o calote do 13º e o arrocho de Zaffalon: servidores de Gravataí param nesta quarta (16) novamente",
-          "imageUrl": null
         }
       ]
     },
@@ -519,26 +479,6 @@
           "wordCount": 6220,
           "title": "Barreiras nas praias do Rio podem funcionar como ‘dispositivo de segregação’, alertam especialistas",
           "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/Rio-de-Janeiro-RJ-13122026-Operacao-Tolerancia-Zero-da-prefeitura-do-Rio-de-Janeiro-instala-grades-e-promove-revistas-nas-calcadas-de-acesso-a-praia-de-Copacabana.-Foto-Rovena-RosaAgencia-Brasil-3-scaled.webp"
-        },
-        {
-          "id": "https://ponte.org/?p=165311",
-          "author": "Catarina Duarte",
-          "description": "Em presídio feminino do Butantã, mulheres relatam espera de meses por exames e dificuldades para conseguir medicamentos. Estado tem 45 médicos para 182 unidades prisionais, segundo relatório\nO conteúdo Na saída temporária, mulheres buscam atendimento médico que não conseguem na prisão Pode ser acessado em Ponte Jornalismo.",
-          "link": "https://ponte.org/saude-mulheres-presas-saida-temporaria-sp/",
-          "publishedOn": "2026-12-16T14:21:00.000Z",
-          "wordCount": 5808,
-          "title": "Na saída temporária, mulheres buscam atendimento médico que não conseguem na prisão",
-          "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/saida-temporaria-cpp-feminino-butanta-saude-prisoes-sp.jpg.webp"
-        },
-        {
-          "id": "https://ponte.org/?p=165181",
-          "author": "Mariana Rosetti",
-          "description": "Cidade de São Paulo concentrou 38 das 90 mortes registradas no estado em outubro, o equivalente a 42% do total. Especialista aponta que casos sobrecarregam a perícia e dificultam investigação de outros homicídios\nO conteúdo Polícia de SP mata 90 pessoas em um mês, maior número de 2026 Pode ser acessado em Ponte Jornalismo.",
-          "link": "https://ponte.org/letalidade-policial-sp-outubro-2026/",
-          "publishedOn": "2026-12-16T14:04:28.000Z",
-          "wordCount": 5326,
-          "title": "Polícia de SP mata 90 pessoas em um mês, maior número de 2026",
-          "imageUrl": "https://ponte.org/wp-content/uploads/2026/12/policia-militar-sp-letalidade-policial.webp"
         }
       ]
     },
@@ -687,9 +627,9 @@
           "description": "Demônios sionistas dão quatro meses para desarmar a Resistência, sob ameaça de reocupar a Cidade de Gaza; Hamas e FPLP denunciam que nada mudou na essência, enquanto o governo brasileiro acha “muito interessantes” os sinais do novo governo sionista.",
           "link": "https://anovademocracia.com.br/eisenkot-tropas-sionistas-gaza-assassinatos/",
           "publishedOn": "2026-12-20T16:30:16.000Z",
-          "wordCount": null,
+          "wordCount": 7805,
           "title": "Genocida Eisenkot anuncia que tropas sionistas seguirão em Gaza e que ‘os assassinatos e os ataques vão continuar’",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/resistencia-palestina-eisenkot.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238401",
@@ -697,9 +637,9 @@
           "description": "O STF bloqueou bens do ex-governador Ibaneis Rocha. A PF investiga os negócios do Banco Master com o BRB e suspeitas de repasses em dinheiro vivo.",
           "link": "https://anovademocracia.com.br/banco-master-stf-bloqueia-bens-ibaneis-brb/",
           "publishedOn": "2026-12-20T10:42:00.000Z",
-          "wordCount": null,
+          "wordCount": 7557,
           "title": "STF bloqueia bens de Ibaneis em investigação sobre negócios do BRB com o Banco Master",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/banco-master-stf-bloqueia-bens-ibaneis-brb-01.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238388",
@@ -707,9 +647,9 @@
           "description": "Em declaração exclusiva enviada ao AND em 18 de dezembro, dia em que Washington impôs novas sanções à ilha, o embaixador Victor Cairo afirma que Cuba vive “em condições de guerra”, acusa o monopólio de imprensa de servir de “caixa de ressonância” do plano de guerra ianque e assegura que o povo cubano saberá resistir e vencer.",
           "link": "https://anovademocracia.com.br/embaixador-cuba-and-agressao-eua-genocidio/",
           "publishedOn": "2026-12-20T00:08:08.000Z",
-          "wordCount": null,
+          "wordCount": 8027,
           "title": "‘O cerco petrolífero e a ameaça de invasão contra Cuba são genocídio’: declaração exclusiva do embaixador cubano ao AND sobre a operação de guerra de agressão em curso pelo EUA",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/pzzb9054_0-1024x683.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238382",
@@ -717,9 +657,9 @@
           "description": "Ativistas convocaram a construção da Liga Anti-imperialista em João Pessoa e distribuíram mais de 400 panfletos no Terminal da Lagoa.",
           "link": "https://anovademocracia.com.br/liga-anti-imperialista-ato-joao-pessoa/",
           "publishedOn": "2026-12-19T23:30:55.000Z",
-          "wordCount": null,
+          "wordCount": 7312,
           "title": "PB: Ativistas protestam no centro de João Pessoa e convocam a construção da Liga Anti-imperialista",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/liga-anti-imperialista-ato-joao-pessoa-01.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238378",
@@ -727,9 +667,9 @@
           "description": "Com dinheiro da venda da folha de pagamento dos servidores a bancos, o Senado de Davi Alcolumbre tira R$ 27,8 milhões do “arcabouço fiscal” e poderá usá-los até na cota parlamentar dos senadores, enquanto o “ajuste” de governo e Congresso aperta o povo e as universidades.",
           "link": "https://anovademocracia.com.br/fora-do-teto-senado-instituicao-cientifica/",
           "publishedOn": "2026-12-19T23:19:48.000Z",
-          "wordCount": null,
+          "wordCount": 7739,
           "title": "Fora do teto, Senado se declara ‘instituição científica’ e quer gastar mais que Fiocruz e IBGE juntos",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/imagem_materia-alcolumbre.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238371",
@@ -737,9 +677,9 @@
           "description": "Segundo Aline Recalcatti, colaboradora de AND em Havana, cada vez mais espaços são acionados nos exercícios do Dia Nacional da Defesa. Em Guantánamo, alunos de uma escola primária treinaram como se proteger de um ataque aéreo.",
           "link": "https://anovademocracia.com.br/cuba-intensifica-defesa-protecao-guantanamo/",
           "publishedOn": "2026-12-19T17:34:06.000Z",
-          "wordCount": null,
+          "wordCount": 7308,
           "title": "Cuba intensifica a preparação para a defesa, e crianças treinam proteção contra bombardeios em Guantánamo",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/D01_guantanamo_escola_exercicio_18dez.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238360",
@@ -747,14 +687,14 @@
           "description": "Direto de Havana, a colaboradora de AND Aline Recalcatti relata a preparação do povo cubano contra uma invasão ianque, denuncia a fome imposta pelo cerco e chama brigadistas internacionais a se somarem à defesa da ilha.",
           "link": "https://anovademocracia.com.br/cuba-guerra-brigadista-brasileira-havana/",
           "publishedOn": "2026-12-18T23:55:21.000Z",
-          "wordCount": null,
+          "wordCount": 7972,
           "title": "‘Cuba se prepara para a guerra há muito tempo’, afirma brigadista brasileira em Havana",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/V01_bastiao_estudantil_universitario.mp4",
             "length": "25177608",
             "type": "video/mp4"
           },
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Confiram-a-divulgacao-oficial-do-governo-cubano-sobre-os-recentes-exercicios-militares-e-as-ativ-1.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238351",
@@ -762,9 +702,9 @@
           "description": "Em uma semana, o monopólio de imprensa difundiu três histórias sobre dirigentes de Cuba dispostos a deixar a ilha, sem identificar nenhum deles. Itamaraty e Havana desmentiram, e o embaixador cubano no Brasil denuncia a tentativa de “normalizar a agressividade”.",
           "link": "https://anovademocracia.com.br/guerra-psicologica-fuga-dirigentes-cubanos/",
           "publishedOn": "2026-12-18T22:17:02.000Z",
-          "wordCount": null,
+          "wordCount": 7394,
           "title": "Versões plantadas sobre suposta fuga de dirigentes cubanos alimentam a guerra psicológica ianque",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/victor-cairo-cuba-1024x683.jpg"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238343",
@@ -772,9 +712,9 @@
           "description": "Panfleto da Área Revolucionária Zé Ricardo denuncia que os herdeiros do “Coronel” Cordeirinho nunca provaram ser donos da terra e afirma: “Riachão de Dentro pertence ao povo!”",
           "link": "https://anovademocracia.com.br/lcp-usucapiao-camponeses-area-ze-ricardo/",
           "publishedOn": "2026-12-18T21:49:32.000Z",
-          "wordCount": null,
+          "wordCount": 7464,
           "title": "‘Riachão de Dentro pertence ao povo!’: LCP exige usucapião para camponeses da Área Zé Ricardo e chama posseiros à luta pela titulação",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1-riachao.png"
         },
         {
           "id": "https://anovademocracia.com.br/?p=238334",
@@ -782,9 +722,9 @@
           "description": "Drones e aviões ianques vigiam as defesas cubanas desde fevereiro, revelou o chefe do Estado-Maior das Forças Armadas Revolucionárias. Enquanto Washington planeja uma ação nos moldes do sequestro de Maduro, Cuba já realizou 1.762 exercícios de defesa territorial com a participação do povo.",
           "link": "https://anovademocracia.com.br/voos-espioes-pentagono-operacao-contra-cuba/",
           "publishedOn": "2026-12-18T20:59:01.000Z",
-          "wordCount": null,
+          "wordCount": 7362,
           "title": "Cuba denuncia voos espiões, e Pentágono discute operação militar contra a ilha",
-          "imageUrl": null
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/ANPP-15.jpg"
         }
       ]
     },
@@ -825,7 +765,7 @@
           "description": "Brigadista narra o cotidiano na ilha sob o bloqueio feroz  – dos alimentos caríssimos aos apagões diários. Uma má notícia para Trump: a sociedade cubana não colapsou como esperado e a solidariedade internacional cresce, embora mídia esconda\nThe post Como Cuba resiste ao cerco e às ameaças appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/como-cuba-resiste-ao-cerco-e-as-ameacas/",
           "publishedOn": "2026-12-18T19:42:20.000Z",
-          "wordCount": 6936,
+          "wordCount": 6939,
           "title": "Como Cuba resiste ao cerco e às ameaças",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671616.jpg"
         },
@@ -835,7 +775,7 @@
           "description": "A questão vai muito além do aumento da conta de água em 2027. Após a privatização da companhia, o Estado permanece como fiador de recursos públicos para sustentar política tarifária. Os bilhões sairão de fundo que pode comprometer universalização do saneamento\nThe post Sabesp: quem arcará com o reajuste da tarifa? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/outras-cidades/sabesp-quem-arcara-com-o-reajuste-da-tarifa/",
           "publishedOn": "2026-12-18T19:11:43.000Z",
-          "wordCount": 3853,
+          "wordCount": 3850,
           "title": "Sabesp: quem arcará com o reajuste da tarifa?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671605.jpg"
         },
@@ -855,7 +795,7 @@
           "description": "Pressionado pelo avanço chinês e seu próprio declínio produtivo, continente aposta na indústria bélica para reerguer-se. Sob justificativa de “ameaça russa”, vive um paradoxo histórico: sem recursos energéticos, corre o risco de tornar-se ainda mais dependente dos EUA\nThe post A Europa ensaia sua economia de guerra appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/geopoliticaeguerra/a-europa-ensaia-sua-economia-de-guerra/",
           "publishedOn": "2026-12-18T17:55:55.000Z",
-          "wordCount": 3823,
+          "wordCount": 3820,
           "title": "A Europa ensaia sua economia de guerra",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4983471058182671576.jpg"
         },
@@ -875,7 +815,7 @@
           "description": "Retrato da captura de uma paixão nacional. Indústria global de dados acossa clubes com IA e trabalho precário, prometendo eficácia. Como isso impacta a autonomia do esporte? Por que a Copa feminina de 2027 é oportunidade para debater riscos?\nThe post A dependência digital do futebol brasileiro appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/dependencia-digital-do-futebol-brasileiro/",
           "publishedOn": "2026-12-17T19:34:05.000Z",
-          "wordCount": 6938,
+          "wordCount": 6935,
           "title": "A dependência digital do futebol brasileiro",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4981219258368986422_w.jpg"
         },
@@ -885,7 +825,7 @@
           "description": "Qual o modelo de acumulação de capital em projetos urbanos no país? Como uma incorporadora privada se expande, apesar do solo ser controlado pelo Estado? Por que o urbanismo chinês vai muito além da “expansão de cidades” que marca o Ocidente?\nThe post <i>Global Chaina?</i> Marx e o mercado imobiliário da China appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/outras-cidades/global-chaina-marx-e-o-mercado-imobiliario-da-china/",
           "publishedOn": "2026-12-17T18:47:07.000Z",
-          "wordCount": 5338,
+          "wordCount": 5335,
           "title": "Global Chaina? Marx e o mercado imobiliário da China",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4981219258368986408_y.jpg"
         },
