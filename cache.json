@@ -54,10 +54,127 @@
       ]
     },
     {
+      "title": "Opinião Socialista",
+      "feedUrl": "https://www.opiniaosocialista.com.br/feed",
+      "siteUrl": "https://opiniaosocialista.com.br/",
+      "articles": [
+        {
+          "id": "6b2aa2c0e4d0e8d931607b3b",
+          "author": "Diego Cruz",
+          "description": "É preciso exigir que Lula rechace qualquer ameaça militar à Ilha e forneça petróleo para conter a crise humanitária do povo cubano",
+          "link": "https://opiniaosocialista.com.br/trump-tire-suas-maos-de-cuba-e-da-america-latina/",
+          "publishedOn": "2026-12-22T16:26:08.000Z",
+          "wordCount": 1261,
+          "title": "Trump, tire suas mãos de Cuba e da América Latina",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/EUA-e-Cuba.webp"
+        },
+        {
+          "id": "6b2963bae4d0e8d931607b12",
+          "author": "Rebeldia - Juventude da Revolução Socialista",
+          "description": "Rebeldia - Juventude da Revolução Socialista, Letras USP\nO Movimento LÁ venceu as eleições do CAELL ( Centro Acadêmico de Estudos Linguísticos e Literários Suely Yumiko Kanayama) com 384 votos, numa chapa de unidade e num ano em que",
+          "link": "https://opiniaosocialista.com.br/o-que-esta-em-jogo-no-movimento-estudantil-da-letras-balanco-das-eleicoes-do-caell/",
+          "publishedOn": "2026-12-21T17:49:09.000Z",
+          "wordCount": 3279,
+          "title": "O que está em jogo no movimento estudantil da Letras: balanço das eleições do CAELL",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/chapa-LA-Letras-USP.webp"
+        },
+        {
+          "id": "6b288923e4d0e8d931607ac5",
+          "author": "Bruno Teixeira",
+          "description": "Itaú, BV, Inter, Santander e companhia cortam milhares de empregos enquanto lucram bilhões. A IA, que poderia aliviar a carga de trabalho do trabalhador, virou mais uma ferramenta para aumentar a exploração",
+          "link": "https://opiniaosocialista.com.br/natal-dos-banqueiros-tem-lucro-recorde-e-demissoes-em-massa/",
+          "publishedOn": "2026-12-21T02:22:39.000Z",
+          "wordCount": 2705,
+          "title": "Natal dos banqueiros tem lucro recorde e demissões em massa",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/demissoes-bancos.webp"
+        },
+        {
+          "id": "6b28233de4d0e8d931607ab8",
+          "author": "Redação",
+          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
+          "link": "https://opiniaosocialista.com.br/react-breno-altman-no-mar-das-contradicoes-sobre-o-governo-lula-ep-32/",
+          "publishedOn": "2026-12-20T18:49:55.000Z",
+          "wordCount": 432,
+          "title": "REACT | BRENO ALTMAN no mar das CONTRADIÇÕES sobre o GOVERNO LULA - EP #32",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
+        },
+        {
+          "id": "6b281084e4d0e8d931607a94",
+          "author": "Vera, de São Paulo (SP)",
+          "description": "O caos em São Paulo na última semana antecede o Natal e o aumento das tarifas",
+          "link": "https://opiniaosocialista.com.br/sao-paulo-o-caos-e-para-o-povo-o-lucro-e-para-os-empresarios/",
+          "publishedOn": "2026-12-20T17:42:55.000Z",
+          "wordCount": 1764,
+          "title": "São Paulo: O caos é para o povo, o lucro é para os empresários",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/alagamento-sao-paulo.webp"
+        },
+        {
+          "id": "6b259b64e4d0e8d931607a58",
+          "author": "Roberto Aguiar",
+          "description": "Artistas e trabalhadores denunciam os retrocessos na regulamentação aprovada pelo Congresso",
+          "link": "https://opiniaosocialista.com.br/streaming-lula-precisa-vetar-o-projeto-que-entrega-o-audiovisual-aos-interesses-das-plataformas-2/",
+          "publishedOn": "2026-12-18T20:46:42.000Z",
+          "wordCount": 1973,
+          "title": "Streaming: Lula precisa vetar o projeto que entrega o audiovisual aos interesses das plataformas",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Colagem-de-logos-de-streaming-em-grade.webp"
+        },
+        {
+          "id": "6b258640e4d0e8d931607a23",
+          "author": "PSTU Rio de Janeiro",
+          "description": "Operação da prefeitura do Rio decide quem pode chegar ao mar pela cor da pele e pelo endereço",
+          "link": "https://opiniaosocialista.com.br/a-praia-e-de-todos-mas-a-grade-e-so-para-alguns/",
+          "publishedOn": "2026-12-18T19:25:27.000Z",
+          "wordCount": 2170,
+          "title": "A praia é de todos, mas a grade é só para alguns",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/0g0a3210.jpg"
+        },
+        {
+          "id": "6b258482e4d0e8d931607a18",
+          "author": "Diego Cruz",
+          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
+          "link": "https://opiniaosocialista.com.br/invasao-da-ucrania-e-os-erros-da-esquerda/",
+          "publishedOn": "2026-12-18T19:09:01.000Z",
+          "wordCount": 427,
+          "title": "Invasão da Ucrânia e os erros da esquerda",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
+        },
+        {
+          "id": "6b257a2ee4d0e8d9316079fc",
+          "author": "CSP Conlutas",
+          "description": "Criticar o genocídio não é crime. É um dever democrático e humanitário. Esse foi o recado direto da audiência pública realizada nesta quinta-feira (17) pela Comissão de Defesa dos Direitos Humanos, Minorias e Igualdade Racial",
+          "link": "https://opiniaosocialista.com.br/em-audiencia-na-camara-organizacoes-reagem-a-perseguicao-contra-quem-defende-a-palestina/",
+          "publishedOn": "2026-12-18T18:37:39.000Z",
+          "wordCount": 1800,
+          "title": "Em audiência na Câmara, organizações reagem à perseguição contra quem defende a Palestina",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/audiencia-palestina_comissao_direitos_humanos.webp"
+        }
+      ]
+    },
+    {
       "title": "Esquerda Diário",
       "feedUrl": "https://www.esquerdadiario.com.br/spip.php?page=backend",
       "siteUrl": "https://www.esquerdadiario.com.br/",
       "articles": [
+        {
+          "id": "https://www.esquerdadiario.com.br/Nao-tem-parte-boa-A-manobra-politica-do-ajuste-fiscal-que-fez-o-Bradesco-sair-no-lucro",
+          "author": "Ítalo Gimenes",
+          "description": "Pouco se tem falado de uma parte do segundo pacote de ajuste fiscal do governo Lula que irá tornar praticamente nulo o aumento do imposto sobre o lucro líquido dos bancos, dita como a “parte boa” do ajuste. Uma manobra política, incluída no pacote, irá permitir os bancos a compensarem o aumento de impostos sobre os lucros através de outras isenções, que para alguns bancos pode sair até mais lucrativo. Não tem parte boa do ajuste feito sob medida e alinhada aos interesses da Febraban.\n15-12-2026\n\n/ Política, Economia, Não ao pagamento da dívida pública!, Bradesco, ajuste fiscal, Luiz Trabuco",
+          "link": "https://www.esquerdadiario.com.br/Nao-tem-parte-boa-A-manobra-politica-do-ajuste-fiscal-que-fez-o-Bradesco-sair-no-lucro",
+          "publishedOn": "2026-12-22T23:59:01.000Z",
+          "wordCount": null,
+          "title": "Não tem parte boa: A manobra política do ajuste fiscal que fez o Bradesco sair no lucro",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.esquerdadiario.com.br/Fora-imperialismo-de-Cuba-Contra-as-ameacas-de-intervencao-militar-de-Trump-defendamos-a-soberania",
+          "author": "Corrente Revolução Permanente - Quarta Internacional (CRP - QI)",
+          "description": "Publicamos a declaração política da Corrente Revolução Permanente – Quarta Internacional (CRP-QI) diante das ameaças militares do imperialismo ianque contra Cuba. Chamamos a impulsionar uma campanha internacional e uma jornada continental de paralisações e mobilizações coordenadas dos trabalhadores, da juventude e dos povos da América Latina. Diante de qualquer agressão, estamos incondicionalmente do lado de Cuba militarmente e pela derrota da ofensiva militar de Trump. \n Repudiamos as (…)\n22-12-2026\n\n/ Internacional, Cuba, EUA, Donald Trump, Imperialismo, Revolução Cubana",
+          "link": "https://www.esquerdadiario.com.br/Fora-imperialismo-de-Cuba-Contra-as-ameacas-de-intervencao-militar-de-Trump-defendamos-a-soberania",
+          "publishedOn": "2026-12-22T23:55:01.000Z",
+          "wordCount": null,
+          "title": "Fora imperialismo de Cuba! Contra as ameaças de intervenção militar de Trump, defendamos a soberania da ilha",
+          "imageUrl": null
+        },
         {
           "id": "https://www.esquerdadiario.com.br/TERCEIRIZACAO-E-PRECARIZACAO-Em-diversas-regioes-do-pais-trabalhadores-chegam-ao-final-do-ano-sem",
           "author": "Redação",
@@ -96,26 +213,6 @@
           "publishedOn": "2026-12-18T14:54:02.000Z",
           "wordCount": null,
           "title": "Motorista de BH é perseguido e demitido após participar de manifestação grevista",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Motoristas-de-BH-em-greve-denunciam-hipervigilancia-e-precarizacao-no-trabalho",
-          "author": "Abayomi Abebe",
-          "description": "A mobilização dos motoristas de ônibus de Belo Horizonte e Região Metropolitana nos últimos dias veio lembrando a todos quem realmente faz a cidade funcionar, e é a classe trabalhadora. A partir dessa mobilização, vemos uma categoria disposta a parar tudo em busca de seus direitos, desafiando a máfia do transporte público, a prefeitura de Damião, o judiciário e o próprio sindicato. Enquanto nós da Faísca Revolucionária e do Esquerda Diário estávamos acompanhando as suas mobilizações em total apoio e conversávamos com a categoria, nos foi relatado um cenário absurdo de hipervigilância, controle, precarização das condições de trabalho e perseguição patronal na rotina de trabalho.\n18-12-2026\n\n/ Classe trabalhadora, Greve, Belo Horizonte , Rodoviários de BH",
-          "link": "https://www.esquerdadiario.com.br/Motoristas-de-BH-em-greve-denunciam-hipervigilancia-e-precarizacao-no-trabalho",
-          "publishedOn": "2026-12-18T12:14:36.000Z",
-          "wordCount": null,
-          "title": "Motoristas de BH em greve denunciam hipervigilância e precarização no trabalho",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/Fim-do-ano-escancara-impactos-da-privatizacao-em-SP-nenhum-minuto-de-paz-para-Tarcisio-em-2027",
-          "author": "Lara Zaramella, Marcella Campos",
-          "description": "O ano de 2026 em São Paulo esteve marcado por ataques e avanços da política privatista e elitista do governo de Tarcísio de Freitas, culminando em sua reeleição. Este final de ano, com o caos nos transportes e enchentes históricas na cidade de São Paulo e outros municípios, coroam um ano onde ficou evidente para onde leva a política de privatização e precarização dos serviços públicos. Mas também foi um ano marcado por inúmeros exemplos e episódios que demonstraram a indignação e força da (…)\n18-12-2026\n\n/ São Paulo, Privatização, Classe Trabalhadora, Grande São Paulo, Luta, Tarcísio de Freitas, São Paulo",
-          "link": "https://www.esquerdadiario.com.br/Fim-do-ano-escancara-impactos-da-privatizacao-em-SP-nenhum-minuto-de-paz-para-Tarcisio-em-2027",
-          "publishedOn": "2026-12-18T09:20:50.000Z",
-          "wordCount": null,
-          "title": "Fim do ano escancara impactos da privatização em SP: nenhum minuto de paz para Tarcísio em 2027!",
           "imageUrl": null
         }
       ]
@@ -169,21 +266,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://uploads.intercept.com.br/2026/12/wide-4.jpg"
-        },
-        {
-          "id": "https://www.intercept.com.br/?p=446141",
-          "author": "Isabella Mota",
-          "description": "Para Alessandra Orofino, a mídia independente precisa deixar de lado a obsessão em furar bolhas e a empolgação com o uso de IA para investir na construção e no engajamento das próprias comunidades.\nO post ENTREVISTA: Criar territórios digitais livres de algoritmo é um projeto político para os próximos 4 anos, diz diretora do Revelando apareceu primeiro em Intercept Brasil.",
-          "link": "https://www.intercept.com.br/2026/12/18/territorios-livres-algoritmo-projeto-politico/",
-          "publishedOn": "2026-12-18T10:00:00.000Z",
-          "wordCount": null,
-          "title": "ENTREVISTA: Criar territórios digitais livres de algoritmo é um projeto político para os próximos 4 anos, diz diretora do Revelando",
-          "enclosure": {
-            "url": "https://uploads.intercept.com.br/2026/12/Headerwide-22.jpg",
-            "length": "1",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerwide-22.jpg"
         }
       ]
     },
@@ -247,6 +329,26 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
+          "id": "https://operamundi.uol.com.br/?p=275089",
+          "author": "Tabitha Ramalho",
+          "description": "Um escândalo de falsas cremações abalou a Cidade do Cabo, na África do Sul, após a descoberta de que famílias receberam urnas com cimento, areia ou pó de madeira em vez das cinzas de seus entes queridos. O esquema teria englobado mais de 100 corpos que deveriam ter sido cremados, mas que acabavam empilhados em […]\nO post Familiares de cremados receberam cimento e areia em vez de cinzas na África do Sul apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/africa/familiares-de-cremados-receberam-cimento-e-areia-em-vez-de-cinzas-na-africa-do-sul/",
+          "publishedOn": "2026-12-22T21:00:55.000Z",
+          "wordCount": 3141,
+          "title": "Familiares de cremados receberam cimento e areia em vez de cinzas na África do Sul",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/cape_town_city_dsc_3705-scaled.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275087",
+          "author": "Tabitha Ramalho",
+          "description": "Os Estados Unidos estão intensificando o planejamento para possíveis ataques militares ou secretos contra Cuba, incluindo potencialmente ataques à frota de drones cubanos, afirmam autoridades norte-americanas ao jornal The New York Times (NYT). Os detalhes das discussões estão sendo mantidos em sigilo e o presidente Donald Trump “não tomou nenhuma decisão final”. O periódico acrescenta […]\nO post NYT: EUA intensificam planejamento de possíveis ataques contra Cuba apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/nyt-eua-intensificam-planejamento-de-possiveis-ataques-contra-cuba/",
+          "publishedOn": "2026-12-22T20:00:05.000Z",
+          "wordCount": 4252,
+          "title": "NYT: EUA intensificam planejamento de possíveis ataques contra Cuba",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/camp_delta_guantanamo_bay_cuba.jpg"
+        },
+        {
           "id": "https://operamundi.uol.com.br/?p=275070",
           "author": "Tabitha Ramalho",
           "description": "O estado de São Paulo distribuiu nesta semana mais 2,8 mil frascos do imunizante contra o vírus Mpox. A maior parte das doses (2 mil) foi encaminhada para a capital paulista, onde há maior número de pessoas com indicação para receber a vacina, como aquelas que vivem com HIV/aids e profissionais de laboratórios que manipulam […]\nO post São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox apareceu primeiro em Opera Mundi.",
@@ -255,6 +357,16 @@
           "wordCount": 3681,
           "title": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/3aa2f8f8-7c59-41ae-9423-35b09af2a03d.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275078",
+          "author": "Tatiana Carlotti",
+          "description": "Seis profissionais de saúde foram condenados nesta terça-feira (22/12) pela morte de Diego Maradona, seis anos após o falecimento do ex-jogador. Penas de dez, nove e oito anos de prisão foram impostas aos três principais acusados, anunciou o tribunal de San Isidro, na Argentina, ao final de um processo que durou seis meses. O neurocirurgião […]\nO post Tribunal argentino condena equipe médica por homicídio pela morte de Maradona apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/tribunal-argentino-condena-equipe-medica-por-homicidio-pela-morte-de-maradona/",
+          "publishedOn": "2026-12-22T18:20:49.000Z",
+          "wordCount": 4590,
+          "title": "Tribunal argentino condena equipe médica por homicídio pela morte de Maradona",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/diego_maradona_2017_headshot.jpg"
         },
         {
           "id": "https://operamundi.uol.com.br/?p=274907",
@@ -315,36 +427,6 @@
           "wordCount": 4426,
           "title": "Governo Trump cancela vistos de políticos e empresários da América Central e Caribe",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/06/marco-rubio-freddie-everett-flickr-casa-branca.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275034",
-          "author": "Tabitha Ramalho",
-          "description": "A polícia chilena (Carabineros) reprimiu na segunda-feira (21/12) uma manifestação em Santiago contra a poluição do rio Mapocho, atribuída à mineradora britânica Anglo American, em uma operação que deixou pelo menos dois feridos e nove detidos. Com slogans como “Fechem tudo, fechem a mineradora criminosa” e batendo panelas, o protesto familiar — com jovens, adultos […]\nO post ‘Fechem a mineradora criminosa’: polícia reprime protesto contra contaminação de rios no Chile apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/fechem-a-mineradora-criminosa-policia-reprime-protesto-contra-contaminacao-de-rios-no-chile/",
-          "publishedOn": "2026-12-22T14:20:07.000Z",
-          "wordCount": 4581,
-          "title": "‘Fechem a mineradora criminosa’: polícia reprime protesto contra contaminação de rios no Chile",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-22-111444.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275033",
-          "author": "Tatiana Carlotti",
-          "description": "O governo da China acusou nesta terça-feira (22/12) os Estados Unidos de abusarem de sua hegemonia para obter vantagens na disputa pelo domínio tecnológico e da inteligência artificial (IA), contrariando as leis do mercado e ameaçando a soberania dos países. Pequim também advertiu que adotará contramedidas caso Washington insista em endurecer as restrições às exportações […]\nO post China acusa ‘monopólio tecnológico’ dos EUA e promete reação contra restrições de chips apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/asia/china-acusa-monopolio-tecnologico-dos-eua-e-promete-reacao-contra-restricoes-de-chips/",
-          "publishedOn": "2026-12-22T13:42:37.000Z",
-          "wordCount": 4337,
-          "title": "China acusa ‘monopólio tecnológico’ dos EUA e promete reação contra restrições de chips",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/2026121635fa12c62c9f432bba4963f72c299797_xxjpbee000132_20261216_cbmfn0a001.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275024",
-          "author": "Tatiana Carlotti",
-          "description": "Menos de dois meses após deixar o Brasil rumo aos Estados Unidos, descumprindo decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), o senador Flávio Bolsonaro (PL-RJ) foi alvo, na manhã desta terça-feira (22/12), de uma operação da Polícia Federal (PF) que investiga um suposto esquema de lavagem de dinheiro envolvendo plataformas de […]\nO post PF faz buscas em escritórios de Flávio Bolsonaro e Willer Tomaz; inquérito apura lavagem de dinheiro apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/brasil/pf-faz-buscas-em-escritorios-de-flavio-bolsonaro-e-willer-tomaz/",
-          "publishedOn": "2026-12-22T12:16:05.000Z",
-          "wordCount": 5212,
-          "title": "PF faz buscas em escritórios de Flávio Bolsonaro e Willer Tomaz; inquérito apura lavagem de dinheiro",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/10/willer.jpg"
         }
       ]
     },
@@ -360,12 +442,52 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238461",
+          "author": "Redação de AND",
+          "description": "Guimarães Rosa deu dimensão épica ao povo do sertão, e Rui Facó revelou as raízes agrárias da revolta dos jagunços. Nas terras de Antônio Dó, a Liga dos Camponeses Pobres organiza a luta pela Revolução Agrária.",
+          "link": "https://anovademocracia.com.br/grande-sertao-veredas-70-anos-latifundio/",
+          "publishedOn": "2026-12-22T21:14:02.000Z",
+          "wordCount": 8183,
+          "title": "Grande Sertão: Veredas, 70 anos: ‘o mundo gerado pelo latifúndio’",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-10.png"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238530",
+          "author": "Redação de AND",
+          "description": "Comando Sul ianque alega combate a “narcoterroristas”, o mesmo pretexto do sequestro de Maduro; na ilha, trabalhadores de cada bairro e empresa já têm posto definido em caso de invasão.",
+          "link": "https://anovademocracia.com.br/eua-guerra-guantanamo-embaixador-cuba-onu/",
+          "publishedOn": "2026-12-22T20:39:43.000Z",
+          "wordCount": 7317,
+          "title": "EUA faz exercícios de guerra perto de Guantánamo, e embaixador cubano na ONU avisa: ‘ninguém em Cuba pensa em se render’",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/embaixador-cuba-onu-1024x645.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238521",
+          "author": "Redação de AND",
+          "description": "Sob o pretexto do “narcoterrorismo”, Washington pressiona por subordinar ainda mais a Defesa e as Forças Armadas reacionárias do País ao Comando Sul ianque e prepara a repressão à resistência popular.",
+          "link": "https://anovademocracia.com.br/eua-amplia-cerco-militar-ao-brasil-acordos/",
+          "publishedOn": "2026-12-22T19:59:31.000Z",
+          "wordCount": 8123,
+          "title": "EUA amplia cerco militar ao Brasil com acordos com seis governos lacaios de países vizinhos",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/tolemaida_formacao_eua_colombia_dvids_10090309-1024x683.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238504",
+          "author": "Redação de AND",
+          "description": "Enquanto pedem à “Justiça” proteção contra cobranças de até R$ 180 milhões, barões da soja correm na Porsche Cup e compram BMW. É o mesmo latifúndio que o governo oportunista e o Congresso premiaram com renegociação abaixo da Selic e livraram do Imposto de Renda no “ajuste fiscal”, base econômica e política da extrema direita no País.",
+          "link": "https://anovademocracia.com.br/calote-latifundiarios-carro-de-luxo-campo/",
+          "publishedOn": "2026-12-22T19:25:06.000Z",
+          "wordCount": 7852,
+          "title": "Calote de Porsche: latifundiários em ‘recuperação judicial’ declaram carro de luxo ‘essencial’ ao campo",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/fotojet-2-.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238500",
           "author": "Giovanna Maria",
           "description": "Rodoviários retomam greve na Grande Florianópolis contra aumento da jornada diária. A Justiça fixou multa de R$ 100 mil por dia ao sindicato.",
           "link": "https://anovademocracia.com.br/grande-florianopolis-greve-rodoviarios-aumento-jornada/",
           "publishedOn": "2026-12-22T18:29:16.000Z",
-          "wordCount": 7415,
+          "wordCount": 7407,
           "title": "SC: Rodoviários retomam greve contra aumento da jornada diária na Grande Florianópolis",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/grande-florianopolis-greve-rodoviarios-aumento-jornada-01.jpg"
         },
@@ -375,7 +497,7 @@
           "description": "Moradores de Soledade de Minas denunciam mato alto e cobram manutenção na Rua Manoel Rocha. Investigação apurou suspeitas de fraude em contratos.",
           "link": "https://anovademocracia.com.br/soledade-de-minas-moradores-manoel-rocha-manutencao/",
           "publishedOn": "2026-12-22T17:35:09.000Z",
-          "wordCount": 7544,
+          "wordCount": 7528,
           "title": "MG: Moradores da Rua Manoel Rocha denunciam mato alto e cobram manutenção em Soledade de Minas",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/soledade-de-minas-moradores-manoel-rocha-manutencao-01.jpg"
         },
@@ -385,7 +507,7 @@
           "description": "O PL do clã Bolsonaro e os cinco partidos com os quais Luiz Inácio reparte ministérios deram 272 dos 317 votos que, na Câmara, ressuscitaram as regras da “Carteira Verde e Amarela”: o jovem fica com um Fundo de Garantia até quatro vezes menor, e as grandes empresas pagam metade da contribuição à Previdência sobre o salário dele.",
           "link": "https://anovademocracia.com.br/extrema-direita-derruba-fgts-emprego-jovens/",
           "publishedOn": "2026-12-22T15:48:07.000Z",
-          "wordCount": 7752,
+          "wordCount": 7736,
           "title": "Extrema direita e ‘centrão’ derrubam veto e cortam em até 75% o FGTS do primeiro emprego dos jovens trabalhadores",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1760102266564-marca-propria-carrefour.jpg"
         },
@@ -395,8 +517,8 @@
           "description": "Sessão em Brasília exibe documentário sobre a cultura e as lutas do povo de Guantánamo. Embaixador de Cuba denuncia a ocupação militar ianque.",
           "link": "https://anovademocracia.com.br/documentario-guantanamo-exibicao-brasilia/",
           "publishedOn": "2026-12-22T15:33:14.000Z",
-          "wordCount": 8839,
-          "title": "‘Todo tipo de atrocidades cometem os EUA’, sessão na Embaixada de Cuba denuncia base ilegal de Guantánamo e a escalada militar contra Cuba",
+          "wordCount": 8819,
+          "title": "EUA comete ‘todo tipo de atrocidades’: sessão na Embaixada de Cuba denuncia base ilegal de Guantánamo e a escalada militar contra Cuba",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/documentario-guantanamo-exibicao-brasilia-01.jpg"
         },
         {
@@ -405,7 +527,7 @@
           "description": "Enchentes em SP expõem o corte de 62% na verba estadual para obras de drenagem. No Capão Redondo, a enxurrada tomou a rua ao lado do piscinão quase vazio.",
           "link": "https://anovademocracia.com.br/enchentes-em-sp-tarcisio-corte-verba-drenagem/",
           "publishedOn": "2026-12-22T14:08:59.000Z",
-          "wordCount": 7672,
+          "wordCount": 7656,
           "title": "‘Como resolver? Não sei’, diz Tarcísio sobre enchentes em SP após cortar em 62% a verba para obras de drenagem",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/enchentes-em-sp-tarcisio-corte-verba-drenagem-01.jpg"
         },
@@ -415,7 +537,7 @@
           "description": "A colaboradora de AND Aline Recalcatti percorreu o museu, que documenta as 3.478 vítimas fatais do terrorismo contra a ilha, os complôs da CIA, as sabotagens, a guerra biológica e as campanhas de mentiras que hoje se repetem.",
           "link": "https://anovademocracia.com.br/memorial-da-denuncia-agressoes-havana-cuba/",
           "publishedOn": "2026-12-21T18:11:11.000Z",
-          "wordCount": 7643,
+          "wordCount": 7627,
           "title": "Memorial da Denúncia, em Havana, guarda as provas de seis décadas de agressões ianques contra Cuba",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/M_V01_memorial_projecao_fidel.mp4",
@@ -423,51 +545,6 @@
             "type": "video/mp4"
           },
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/M01_memorial_3478_vitimas_fatais.jpeg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238454",
-          "author": "Giovanna Maria",
-          "description": "Moradores da Praia do Seixas, em João Pessoa, denunciam a ameaça de remoção sem indenização para a construção da Praça do Sol Nascente.",
-          "link": "https://anovademocracia.com.br/pb-praia-do-seixas-moradores-resistem-remocao-joao-pessoa/",
-          "publishedOn": "2026-12-21T15:53:26.000Z",
-          "wordCount": 7608,
-          "title": "PB: Moradores da Praia do Seixas resistem à ameaça de remoção para construção de praça em João Pessoa",
-          "enclosure": {
-            "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/AND_PB_Seixas_Registro_da_Retirada.mp4",
-            "length": "10687252",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/pb-praia-do-seixas-moradores-resistem-remocao-joao-pessoa-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238450",
-          "author": "Giovanna Maria",
-          "description": "Auxiliares e técnicos de enfermagem cobram plano de carreira em João Pessoa e denunciam plantões de 12 horas a R$ 100 e aposentadorias de um salário mínimo.",
-          "link": "https://anovademocracia.com.br/pb-enfermagem-plano-de-carreira-joao-pessoa/",
-          "publishedOn": "2026-12-21T14:51:55.000Z",
-          "wordCount": 7528,
-          "title": "PB: Auxiliares e técnicos de enfermagem paralisam atividades e cobram plano de carreira em João Pessoa",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/pb-enfermagem-plano-de-carreira-joao-pessoa-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238427",
-          "author": "Redação de AND",
-          "description": "O relator exaltou o “entendimento” com o Ministério do Planejamento, e o corte de 30% nas emendas encolheu para 10% nas negociações com o governo. Nos orçamentos de 2024 a 2026, o governo pagou ao “centrão” e ao PL sete de cada dez reais das emendas individuais de deputados: é a máquina que reelege a direita fisiológica e engorda a extrema direita.",
-          "link": "https://anovademocracia.com.br/emendas-recorde-luiz-inacio-orcamento-pt/",
-          "publishedOn": "2026-12-21T11:49:17.000Z",
-          "wordCount": 7954,
-          "title": "Emendas batem recorde de R$ 68,7 bilhões, e Luiz Inácio chama de ‘assalto’ o Orçamento que o PT deixou passar",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/lula-motta-alcolumbre-1024x683.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238414",
-          "author": "Giovanna Maria",
-          "description": "Grupo da Udesc arrecada recursos para comprar lâmpadas e kits solares e apoiar o povo cubano, atingido pelos apagões em Santa Clara.",
-          "link": "https://anovademocracia.com.br/sc-udesc-solidariedade-povo-cubano-santa-clara/",
-          "publishedOn": "2026-12-21T11:14:00.000Z",
-          "wordCount": 7634,
-          "title": "SC: Grupo da Udesc lança campanha de solidariedade ao povo cubano em meio ao cerco ianque",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/sc-udesc-solidariedade-povo-cubano-santa-clara-01.jpg"
         }
       ]
     },
@@ -482,6 +559,56 @@
       "feedUrl": "http://www.outraspalavras.net/feed/",
       "siteUrl": "https://outraspalavras.net/",
       "articles": [
+        {
+          "id": "https://outraspalavras.net/?p=3216450",
+          "author": "Guilherme Arruda",
+          "description": "Três anos após relançado, Complexo Econômico-Industrial da Saúde comemora conquistas pontuais. Está longe de enfrentar a dependência externa do país em área crucial. Que estratégia parece estar errada? Quais os caminhos para revertê-la?\nThe post A árdua luta pelo medicamento brasileiro appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
+          "publishedOn": "2026-12-22T23:01:06.000Z",
+          "wordCount": 4698,
+          "title": "A árdua luta pelo medicamento brasileiro",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/f745598a-b449-4884-b39b-a1d9d5df756c-1.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3215758",
+          "author": "Ivandilson Miranda Silva",
+          "description": "Enquanto setores da esquerda disputam a interpretação correta da revolução, a potência popular está desarticulada. A revolução é uma obra coletiva, não uma concessão. Ela precisa alcançar o mundo do trabalho, os territórios, as instituições, as relações sociais e a vida cotidiana\nThe post O que significa ser revolucionário no século XXI? appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
+          "publishedOn": "2026-12-22T22:58:21.000Z",
+          "wordCount": 9102,
+          "title": "O que significa ser revolucionário no século XXI?",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/3-4.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3215698",
+          "author": "Reynaldo Aragon",
+          "description": "Quando o controle da tecnologia, informação e cadeias produtivas determina o poder das nações, responder às ameaças é insuficiente. Brasil precisa criar condições materiais para transformar conhecimento em desenvolvimento e autonomia política, a partir de um projeto de Estado\nThe post Soberania: A aposta na Engenharia Estratégica appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
+          "publishedOn": "2026-12-22T22:46:17.000Z",
+          "wordCount": 5108,
+          "title": "Soberania: A aposta na Engenharia Estratégica",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4996880848023915822.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3215744",
+          "author": "Marco Antonio Chagas",
+          "description": "Alertas vermelhos na Amazônia são sintomas do colapso ambiental. Integrar políticas públicas federais e locais é fundamental: urge uma governança territorial que reverta a cultura do improviso, restaure a natureza e enfrente a vulnerabilidade socioambiental\nThe post Por que precisamos de um Novo Regime Climático? appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
+          "publishedOn": "2026-12-22T22:45:10.000Z",
+          "wordCount": 4200,
+          "title": "Por que precisamos de um Novo Regime Climático?",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4996880848023915794_x.jpg"
+        },
+        {
+          "id": "https://outraspalavras.net/?p=3215939",
+          "author": "Prof. José Messias Bastos",
+          "description": "Após privatizações, preços dispararam e o setor privado pouco investiu em infraestrutura. Falta de gasodutos afeta a indústria nacional. Frear desmonte exigem rédeas sobre concessionárias, resgate do papel estratégico da Petrobrás e fim da onda de privatização\nThe post Gás natural: Retrato da captura rentista appeared first on Outras Palavras.",
+          "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
+          "publishedOn": "2026-12-22T22:43:58.000Z",
+          "wordCount": 4240,
+          "title": "Gás natural: Retrato da captura rentista",
+          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/gas-natural-processo-producao.jpg"
+        },
         {
           "id": "https://outraspalavras.net/?p=3215702",
           "author": "Américo Córdula",
@@ -528,59 +655,9 @@
           "description": "A terceirização de infraestrutura crítica para oligopólios de tecnologia estrangeiros colocou o Brasil em um vulnerabilidade sistêmica. Enquanto não encabeçar um projeto de ruptura com o imperialismo, país será um refém com a corda no pescoço\nThe post Cinco frentes para disputar a tecnologia appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/cinco-frentes-para-disputar-a-tecnologia/",
           "publishedOn": "2026-12-21T21:58:58.000Z",
-          "wordCount": 4087,
+          "wordCount": 4088,
           "title": "Cinco frentes para disputar a tecnologia",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/humans-directing-robot-hand-3_0-scaled-e1797890297918.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3215444",
-          "author": "Celso Pinto de Melo",
-          "description": "Nos anos 70 e 80, chineses e sul-coreanos viram o Brasil como signo de indústria avançada. O que aprender com eles hoje. Quais caminhos – árduos, mas possíveis – para superar o atraso. Como economistas como Rangel e Furtado nos inspiram\nThe post Por uma estratégia tecnológica para o Brasil appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/crise-brasileira/por-umaestrategia-tecnologica-para-o-brasil/",
-          "publishedOn": "2026-12-21T21:10:46.000Z",
-          "wordCount": 6086,
-          "title": "Por uma estratégia tecnológica para o Brasil",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/fd5dcb80-c425-4241-88ad-7a34907eea97-1.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3215517",
-          "author": "Suzana Prizendt",
-          "description": "Grande devedor do Estado, setor acumula subsídios e benefícios fiscais generosos, mas pressiona por mais privilégios. Débitos com a sociedade vão além dos bancos públicos: devastação, envenenamento, concentração de terras e modelo agrícola voltado à exportação\nThe post Papai Noel e a verdadeira dívida do Agronegócio  appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/crise-brasileira/papai-noel-e-a-verdadeira-divida-do-agronegocio/",
-          "publishedOn": "2026-12-21T20:44:06.000Z",
-          "wordCount": 6271,
-          "title": "Papai Noel e a verdadeira dívida do Agronegócio",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Screenshot-2026-12-21-at-17-43-14-soja.webp-imagem-WEBP-1170-%C3%97-700-pixels-Redimensionada-90.png"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3215486",
-          "author": "Roberto Rafael Dias da Silva",
-          "description": "Diante de presenças ausentes, mediadas por algoritmos, é na escola que ainda se cultiva existência coletiva entre sujeitos diversos: as interlocuções no pátio, as atividades em grupo… Uma agenda educacional democrática exige reconhecer a conversação como constitutiva da formação humana\nThe post Em resposta às telas, a pedagogia de encontros e conversas appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/tecnologiaemdisputa/em-resposta-as-telas-a-pedagogia-de-encontros-e-conversas/",
-          "publishedOn": "2026-12-21T20:24:23.000Z",
-          "wordCount": 4110,
-          "title": "Em resposta às telas, a pedagogia de encontros e conversas",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4992479374128909771.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3215469",
-          "author": "Gilberto Maringoni",
-          "description": "Um ano após o ataque imperial e o sequestro de Maduro, o país tornou-se protetorado estadunidense. Há governo central, território, fronteiras, forças armadas e moeda nacional. Mas soberania e autonomia administrativa passaram a ser abstrações na paisagem\nThe post Quem manda na Venezuela? appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/geopoliticaeguerra/quem-manda-na-venezuela/",
-          "publishedOn": "2026-12-21T20:12:55.000Z",
-          "wordCount": 5156,
-          "title": "Quem manda na Venezuela?",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4992479374128909770.jpg"
-        },
-        {
-          "id": "https://outraspalavras.net/?p=3215421",
-          "author": "Marcelo Phintener",
-          "description": "Mapeamento dos empregos, terceirização e gestão algorítmica das dez maiores fortunas do planeta revela um poder que vem da precarização do trabalho. Da Amazon à cadeia têxtil, estratégia é cortar direitos, inflar indicadores de produtividade e sabotar lutas sindicais\nThe post Quem sustenta a opulência obscena dos bilionários? appeared first on Outras Palavras.",
-          "link": "https://outraspalavras.net/trabalhoeprecariado/quem-sustenta-a-opulencia-obscena-dos-bilionarios/",
-          "publishedOn": "2026-12-21T19:19:54.000Z",
-          "wordCount": 5454,
-          "title": "Quem sustenta a opulência obscena dos bilionários?",
-          "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4992479374128909719.jpg"
         }
       ]
     },
@@ -590,12 +667,22 @@
       "siteUrl": "https://passapalavra.info",
       "articles": [
         {
+          "id": "https://passapalavra.info/?p=160734",
+          "author": "Enzo Silva",
+          "description": "A manobra arriscada dos gestores petistas deve, agora, cobrar seu preço.  Por Central de Monitoramento das Tretas",
+          "link": "https://passapalavra.info/2026/12/160734/",
+          "publishedOn": "2026-12-22T19:17:01.000Z",
+          "wordCount": 7325,
+          "title": "Alerta meteorológico: luta de classes no Brasil em dezembro de 2026",
+          "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/12/destaque.jpeg"
+        },
+        {
           "id": "https://passapalavra.info/?p=160729",
           "author": "FP",
           "description": "\"mas nenhum buraco negro / é tão absoluto / quanto a sua buceta\" Por Jan Cenek",
           "link": "https://passapalavra.info/2026/12/160729/",
           "publishedOn": "2026-12-21T17:42:31.000Z",
-          "wordCount": 4001,
+          "wordCount": 4017,
           "title": "Poeminhas safados",
           "imageUrl": "https://passapalavra.info/wp-content/uploads/2019/07/coluna_3.jpg"
         }
@@ -612,7 +699,7 @@
           "description": "Resenha de Carolina Freitas sobre  \"Os gols da minha vida\", em que Raí reconstitui sua trajetória — a casa do pai autodidata, Sócrates, o São Paulo de Telê, o PSG, o tetra, a Gol de Letra.",
           "link": "https://blogdaboitempo.com.br/2026/12/21/rai-para-que-serve-um-gol/",
           "publishedOn": "2026-12-21T11:00:00.000Z",
-          "wordCount": 5686,
+          "wordCount": 5710,
           "title": "Raí: para que serve um gol?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/rai_c2a9mateus-rodrigues_editora-boitempo01.jpg?fit=1200%2C800&ssl=1"
         },
@@ -622,19 +709,9 @@
           "description": "Para Rafael Domingos: \"A redução da violência da ocupação não equivale ao fim da ocupação; o reconhecimento da necessidade de melhorar as condições de vida dos palestinos não equivale ao reconhecimento de seu direito à autodeterminação.\"",
           "link": "https://blogdaboitempo.com.br/2026/12/18/a-esquerda-de-israel-onde-esta-a-palestina/",
           "publishedOn": "2026-12-18T14:00:00.000Z",
-          "wordCount": 10422,
+          "wordCount": 10446,
           "title": "À esquerda de Israel, onde está a Palestina?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/hosnysalah-palestine-10374036_1920.jpg?fit=1200%2C800&ssl=1"
-        },
-        {
-          "id": "https://blogdaboitempo.com.br/?p=69441",
-          "author": "Boitempo",
-          "description": "Da solidariedade afetiva à ameaça de invasão: por que a defesa de Cuba é, hoje, a defesa da possibilidade de os cubanos narrarem sua própria história.",
-          "link": "https://blogdaboitempo.com.br/2026/12/18/cuba-e-o-direito-de-nao-desaparecer/",
-          "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 6351,
-          "title": "Cuba e o direito de não desaparecer",
-          "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/Nighttime_View_of_Power_Blackouts_in_Cuba_CIRA_2026-03-17_-_202603170706_n21-snpp-n20_viirs_dnb_cubablackout_nolabels0.png?fit=1200%2C675&ssl=1"
         }
       ]
     }
