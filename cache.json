@@ -59,6 +59,16 @@
       "siteUrl": "https://www.esquerdadiario.com.br/",
       "articles": [
         {
+          "id": "https://www.esquerdadiario.com.br/Saude-dos-trabalhadores-e-seguranca-dos-passageiros-ameacadas-pela-flexibilizacao-das-regras-de",
+          "author": "Redação",
+          "description": "Proposta de revisão das regras da aviação pode permitir jornadas de até 12 horas sem acordo coletivo. Sindicato suspendeu negociações e não descarta greve diante da ameaça contra os direitos dos aeronautas. \n Enquanto milhões de trabalhadores lutam pela redução da jornada e pelo fim da escala 6x1, pilotos e comissários de bordo enfrentam uma ameaça na direção oposta. A Agência Nacional de Aviação Civil (Anac) discute uma mudança nas regras que regulamentam o gerenciamento da fadiga dos (…)\n22-12-2026\n\n/ Classe trabalhadora, Aviação, Sindicatos, aeronautas, Greve Aeronautas, jornada de trabalho",
+          "link": "https://www.esquerdadiario.com.br/Saude-dos-trabalhadores-e-seguranca-dos-passageiros-ameacadas-pela-flexibilizacao-das-regras-de",
+          "publishedOn": "2026-12-23T20:28:29.000Z",
+          "wordCount": null,
+          "title": "Saúde dos trabalhadores e segurança dos passageiros ameaçadas pela flexibilização das regras de jornada",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.esquerdadiario.com.br/Lula-escolhe-senador-do-MDB-que-votou-contra-os-direitos-trabalhistas-da-juventude-para-ser-lider",
           "author": "Redação",
           "description": "A escolha de Marcelo Castro, do MDB, para a liderança do governo no Senado mostra que o compromisso de Lula é com a burguesia e com o ajuste fiscal, ao premiar um senador que ataca os direitos da juventude. \n Nesta segunda-feira, o presidente nacional do MDB, Baleia Rossi, anunciou que Lula havia escolhido o senador Marcelo Castro, do MDB do Piauí, para ser o líder do governo no Congresso, responsável pela coordenação política do governo com as duas Casas. \n22-12-2026\n\n/ Política, MDB, Centrão, Juventude trabalhadora, Chapa Lula-Alckmin, Governo Lula",
@@ -169,21 +179,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://uploads.intercept.com.br/2026/12/Header-escolas-militarizadas-STF.png"
-        },
-        {
-          "id": "https://www.intercept.com.br/?p=446167",
-          "author": "Isabella Mota",
-          "description": "Ao se recusar a assinar o documento unilateral dos EUA e faltar ao jantar no resort de Trump, presidente defende o multilateralismo e articula apoio na OMC com Canadá e México.\nO post Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento apareceu primeiro em Intercept Brasil.",
-          "link": "https://www.intercept.com.br/2026/12/19/lula-recusa-armadilha-trump-g20-grande-imprensa-chama-isolamento/",
-          "publishedOn": "2026-12-19T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Lula recusa armadilha de Trump no G20 e grande imprensa chama de isolamento",
-          "enclosure": {
-            "url": "https://uploads.intercept.com.br/2026/12/wide-4.jpg",
-            "length": "1",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://uploads.intercept.com.br/2026/12/wide-4.jpg"
         }
       ]
     },
@@ -216,12 +211,32 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
+          "id": "https://operamundi.uol.com.br/?p=275169",
+          "author": "Pedro Marin",
+          "description": "No último dia 18 de dezembro, o governo de Donald Trump anunciou sanções contra 11 entidades e cinco pessoas vinculadas à economia cubana. Entre os alvos estão uma empresa privada de serviços financeiros e sua subsidiária no Panamá, um banco sediado em Londres e duas empresas que comercializam painéis solares fabricados na China. Depois de […]\nO post O cerco a Cuba é uma ameaça a toda a América Latina apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/o-cerco-a-cuba-e-uma-ameaca-a-toda-a-america-latina/",
+          "publishedOn": "2026-12-23T21:42:10.000Z",
+          "wordCount": 5695,
+          "title": "O cerco a Cuba é uma ameaça a toda a América Latina",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/cuba.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275155",
+          "author": "Tabitha Ramalho",
+          "description": "Novos nomes para o governo federal do quarto mandato do presidente Luiz Inácio Lula da Silva foram anunciados nesta quarta-feira (23/12): a lista inclui principalmente lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família […]\nO post Lula anuncia Camilo, Gleisi, Boulos e mais sete ministros para quarto mandato apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/lula-anuncia-mais-dez-nomes-de-ministros/",
+          "publishedOn": "2026-12-23T19:41:15.000Z",
+          "wordCount": 4758,
+          "title": "Lula anuncia Camilo, Gleisi, Boulos e mais sete ministros para quarto mandato",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/ec964c4c-aa31-4476-b8ae-bbb7c059dfbd.webp"
+        },
+        {
           "id": "https://operamundi.uol.com.br/?p=275145",
           "author": "Tatiana Carlotti",
-          "description": "Quase dois meses após a histórica vitória nas eleições parlamentares da Sérvia, o movimento estudantil que pôs fim a 14 anos de governo do Partido Progressista Sérvio (SNS), do ex-presidente Aleksandar Vučić, escolheu, na madrugada desta quarta-feira (23/12), o economista Dejan Šoškić para ocupar o cargo de primeiro-ministro do país. Ex-presidente do Banco Central da […]\nO post Sérvia: movimento estudantil indica ex-presidente do Banco Central para primeiro-ministro apareceu primeiro em Opera Mundi.",
+          "description": "O economista Dejan Šoškić foi escolhido na madrugada desta quarta-feira (23/12) pelo movimento estudantil sérvio para comandar o primeiro governo do país após 14 anos de domínio do Partido Progressista Sérvio (SNS), do ex-presidente Aleksandar Vučić. Ex-presidente do Banco Central da Sérvia e professor da Faculdade de Economia da Universidade de Belgrado, Šoškić disputou a […]\nO post Sérvia: movimento estudantil indica ex-presidente do Banco Central para primeiro-ministro apareceu primeiro em Opera Mundi.",
           "link": "https://operamundi.uol.com.br/europa/servia-movimento-estudantil-indica-ex-presidente-do-banco-central-para-primeiro-ministro/",
           "publishedOn": "2026-12-23T18:42:26.000Z",
-          "wordCount": 4360,
+          "wordCount": 4264,
           "title": "Sérvia: movimento estudantil indica ex-presidente do Banco Central para primeiro-ministro",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/servia-primeiro-ministro.png"
         },
@@ -294,26 +309,6 @@
           "wordCount": 4295,
           "title": "ONU inicia consultas para nomear Catherine Pollard como secretária-geral interina",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/catherine_pollard_2025-768x1024.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275102",
-          "author": "Tatiana Carlotti",
-          "description": "O lendário “Dirty Harry” se foi. O ator e diretor norte-americano Clint Eastwood morreu aos 96 anos, na terça-feira (22/12), em sua casa na Califórnia. A informação foi confirmada ao jornal americano The New York Times pela porta-voz da família, Susie Arons, que não revelou a causa da morte. É difícil resumir a trajetória desse […]\nO post Clint Eastwood, ícone do cinema, morre aos 96 anos apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/obituario/clint-eastwood-icone-do-cinema-morre-aos-96-anos/",
-          "publishedOn": "2026-12-23T12:25:21.000Z",
-          "wordCount": 5434,
-          "title": "Clint Eastwood, ícone do cinema, morre aos 96 anos",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/clint-wikipedia.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275098",
-          "author": "Tatiana Carlotti",
-          "description": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta terça-feira (22/12) que não há um “plano imediato” para lidar com o Irã, segundo informações da agência AFP. A declaração foi dada logo após o primeiro encontro presencial entre Trump e o novo primeiro-ministro de Israel, Gadi Eisenkot, realizado no resort de Mar-a-Lago, na Flórida. Ao […]\nO post Trump afirma que não há ‘plano imediato’ para o Irã após reunião com Eisenkot apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/trump-afirma-que-nao-ha-plano-imediato-para-o-ira-apos-reuniao-com-eisenkot/",
-          "publishedOn": "2026-12-23T11:55:58.000Z",
-          "wordCount": 4318,
-          "title": "Trump afirma que não há ‘plano imediato’ para o Irã após reunião com Eisenkot",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/trump-eisenkot-ok-x.jpg.png"
         }
       ]
     },
@@ -329,12 +324,42 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238616",
+          "author": "Redação de AND",
+          "description": "Nomes aprovados por Luiz Inácio já propuseram, por escrito, tirar do salário mínimo, dos aposentados, do SUS e das escolas. O número dois da pasta, George Santoro, chefiava a Fazenda de Alagoas quando o estado passou a cobrar 14% dos servidores aposentados.",
+          "link": "https://anovademocracia.com.br/trabuco-equipe-fazenda-economistas-arrocho/",
+          "publishedOn": "2026-12-23T23:01:06.000Z",
+          "wordCount": 8548,
+          "title": "Trabuco monta equipe da Fazenda com economistas que defendem arrocho sobre salário mínimo e aposentadorias",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/int5897-1024x683.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238602",
+          "author": "Redação de AND",
+          "description": "MDB, PSD, União Brasil, PP e Republicanos deram 183 votos para derrubar o veto do governo e mantiveram todas as pastas prometidas. No Orçamento aprovado no mesmo dia, quatro dos ministérios prometidos a eles saíram com R$ 9,8 bilhões a mais do que o governo propôs; a saúde indígena, com R$ 336 milhões a menos.",
+          "link": "https://anovademocracia.com.br/luiz-inacio-ministerios-bilhoes-ao-centrao/",
+          "publishedOn": "2026-12-23T21:34:03.000Z",
+          "wordCount": 8012,
+          "title": "Luiz Inácio dá 11 ministérios e R$ 84 bilhões ao ‘centrão’ que cortou o FGTS dos jovens",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mdb_renan_filho_jader_filho_isnaldo.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238580",
+          "author": "Redação de AND",
+          "description": "Dos 27,1 mil hectares que Marcelo Castro (MDB-PI) declara, 22,7 mil ficam no Matopiba, onde o latifúndio roubou 7,1 milhões de hectares em apenas cinco casos de grilagem. Em março, ele disse no Senado que ali há “muitas áreas ainda para expandir”. A escolha é um escárnio com os camponeses, quilombolas e indígenas que vivem nelas.",
+          "link": "https://anovademocracia.com.br/luiz-inacio-maior-latifundiario-congresso/",
+          "publishedOn": "2026-12-23T20:43:10.000Z",
+          "wordCount": 8533,
+          "title": "Luiz Inácio escolhe maior latifundiário do Congresso, da Frente do Matopiba, para líder do governo",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa_castro_fazenda_bola.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238566",
           "author": "Redação de AND",
           "description": "Auxiliares de classe de Cabo Frio protestam contra edital que exige 40 horas semanais pelo mesmo salário e cobram reunião com a Prefeitura.",
           "link": "https://anovademocracia.com.br/cabo-frio-auxiliares-classe-protesto-jornada-40-horas/",
           "publishedOn": "2026-12-23T14:46:04.000Z",
-          "wordCount": 7622,
+          "wordCount": 7626,
           "title": "RJ: Auxiliares de classe protestam contra aumento de carga horária sem reajuste em Cabo Frio",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/cabo-frio-auxiliares-classe-protesto-jornada-40-horas-01.jpg"
         },
@@ -344,7 +369,7 @@
           "description": "Operação “Aposta Fugaz” investiga suspeitas de lavagem de dinheiro por meio de empresas, contas de terceiros e plataformas de apostas, e se a loteria do Rio favoreceu o advogado no governo Cláudio Castro. Do EUA, para onde fugiu quando o STF mandou recolher seus passaportes, o senador que prometia “enfrentar esse sistema” posa de perseguido.",
           "link": "https://anovademocracia.com.br/pf-flavio-bolsonaro-willer-tomaz-bets/",
           "publishedOn": "2026-12-23T00:47:57.000Z",
-          "wordCount": 8301,
+          "wordCount": 8305,
           "title": "PF avança sobre escritórios do fujão Flávio Bolsonaro e de Willer Tomaz em investigação sobre bets",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/10/willer-flavio.avif"
         },
@@ -354,7 +379,7 @@
           "description": "Segundo as mensagens extraídas do celular de Vorcaro pela Polícia Federal, o presidente da Câmara dos Deputados negociou o contrato diretamente com o banqueiro. O STF autorizou que ele seja investigado; na Câmara, o pedido de CPI do Banco Master espera há mais de dez meses por uma decisão do próprio Motta.",
           "link": "https://anovademocracia.com.br/vorcaro-milhoes-empresa-cunhada-hugo-motta/",
           "publishedOn": "2026-12-23T00:18:15.000Z",
-          "wordCount": 7794,
+          "wordCount": 7798,
           "title": "‘A casa é sua’: Vorcaro liberou R$ 43,7 milhões à empresa da cunhada de Hugo Motta",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/hugo-motta-vorcaro.jpg"
         },
@@ -364,7 +389,7 @@
           "description": "Guimarães Rosa deu dimensão épica ao povo do sertão, e Rui Facó revelou as raízes agrárias da revolta dos jagunços. Nas terras de Antônio Dó, a Liga dos Camponeses Pobres organiza a luta pela Revolução Agrária.",
           "link": "https://anovademocracia.com.br/grande-sertao-veredas-70-anos-latifundio/",
           "publishedOn": "2026-12-22T21:14:02.000Z",
-          "wordCount": 8178,
+          "wordCount": 8185,
           "title": "Grande Sertão: Veredas, 70 anos: ‘o mundo gerado pelo latifúndio’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-10.png"
         },
@@ -374,7 +399,7 @@
           "description": "Comando Sul ianque alega combate a “narcoterroristas”, o mesmo pretexto do sequestro de Maduro; na ilha, trabalhadores de cada bairro e empresa já têm posto definido em caso de invasão.",
           "link": "https://anovademocracia.com.br/eua-guerra-guantanamo-embaixador-cuba-onu/",
           "publishedOn": "2026-12-22T20:39:43.000Z",
-          "wordCount": 7312,
+          "wordCount": 7316,
           "title": "EUA faz exercícios de guerra perto de Guantánamo, e embaixador cubano na ONU avisa: ‘ninguém em Cuba pensa em se render’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/embaixador-cuba-onu-1024x645.jpg"
         },
@@ -384,7 +409,7 @@
           "description": "Sob o pretexto do “narcoterrorismo”, Washington pressiona por subordinar ainda mais a Defesa e as Forças Armadas reacionárias do País ao Comando Sul ianque e prepara a repressão à resistência popular.",
           "link": "https://anovademocracia.com.br/eua-amplia-cerco-militar-ao-brasil-acordos/",
           "publishedOn": "2026-12-22T19:59:31.000Z",
-          "wordCount": 8118,
+          "wordCount": 8122,
           "title": "EUA amplia cerco militar ao Brasil com acordos com seis governos lacaios de países vizinhos",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/tolemaida_formacao_eua_colombia_dvids_10090309-1024x683.jpg"
         },
@@ -394,39 +419,9 @@
           "description": "Enquanto pedem à “Justiça” proteção contra cobranças de até R$ 180 milhões, barões da soja correm na Porsche Cup e compram BMW. É o mesmo latifúndio que o governo oportunista e o Congresso premiaram com renegociação abaixo da Selic e livraram do Imposto de Renda no “ajuste fiscal”, base econômica e política da extrema direita no País.",
           "link": "https://anovademocracia.com.br/calote-latifundiarios-carro-de-luxo-campo/",
           "publishedOn": "2026-12-22T19:25:06.000Z",
-          "wordCount": 7847,
+          "wordCount": 7784,
           "title": "Calote de Porsche: latifundiários em ‘recuperação judicial’ declaram carro de luxo ‘essencial’ ao campo",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/fotojet-2-.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238500",
-          "author": "Giovanna Maria",
-          "description": "Rodoviários retomam greve na Grande Florianópolis contra aumento da jornada diária. A Justiça fixou multa de R$ 100 mil por dia ao sindicato.",
-          "link": "https://anovademocracia.com.br/grande-florianopolis-greve-rodoviarios-aumento-jornada/",
-          "publishedOn": "2026-12-22T18:29:16.000Z",
-          "wordCount": 7402,
-          "title": "SC: Rodoviários retomam greve contra aumento da jornada diária na Grande Florianópolis",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/grande-florianopolis-greve-rodoviarios-aumento-jornada-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238494",
-          "author": "Giovanna Maria",
-          "description": "Moradores de Soledade de Minas denunciam mato alto e cobram manutenção na Rua Manoel Rocha. Investigação apurou suspeitas de fraude em contratos.",
-          "link": "https://anovademocracia.com.br/soledade-de-minas-moradores-manoel-rocha-manutencao/",
-          "publishedOn": "2026-12-22T17:35:09.000Z",
-          "wordCount": 7523,
-          "title": "MG: Moradores da Rua Manoel Rocha denunciam mato alto e cobram manutenção em Soledade de Minas",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/soledade-de-minas-moradores-manoel-rocha-manutencao-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238470",
-          "author": "Redação de AND",
-          "description": "O PL do clã Bolsonaro e os cinco partidos com os quais Luiz Inácio reparte ministérios deram 272 dos 317 votos que, na Câmara, ressuscitaram as regras da “Carteira Verde e Amarela”: o jovem fica com um Fundo de Garantia até quatro vezes menor, e as grandes empresas pagam metade da contribuição à Previdência sobre o salário dele.",
-          "link": "https://anovademocracia.com.br/extrema-direita-derruba-fgts-emprego-jovens/",
-          "publishedOn": "2026-12-22T15:48:07.000Z",
-          "wordCount": 7731,
-          "title": "Extrema direita e ‘centrão’ derrubam veto e cortam em até 75% o FGTS do primeiro emprego dos jovens trabalhadores",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/1760102266564-marca-propria-carrefour.jpg"
         }
       ]
     },
@@ -457,7 +452,7 @@
           "description": "De acordo com o Estatuto da endidade, as eleições da diretoria deveriam ocorrer em dezembro. Até o fechamento deste texto, nenhum edital de convocação, ata, post ou outro documento havia sido publicado no site nas redes sociais da associação\nThe post Médicos residentes: onde está a ANMR? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
           "publishedOn": "2026-12-23T15:30:16.000Z",
-          "wordCount": 3861,
+          "wordCount": 3864,
           "title": "Médicos residentes: onde está a ANMR?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -487,7 +482,7 @@
           "description": "Quando o controle da tecnologia, informação e cadeias produtivas determina o poder das nações, responder às ameaças é insuficiente. Brasil precisa criar condições materiais para transformar conhecimento em desenvolvimento e autonomia política, a partir de um projeto de Estado\nThe post Soberania: A aposta na Engenharia Estratégica appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
           "publishedOn": "2026-12-22T22:46:17.000Z",
-          "wordCount": 5255,
+          "wordCount": 5252,
           "title": "Soberania: A aposta na Engenharia Estratégica",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4996880848023915822.jpg"
         },
@@ -527,7 +522,7 @@
           "description": "Texto publicado originalmente no O Eco A cerca de 200 quilômetros do litoral capixaba começa uma cordilheira de montanhas submarinas […]\nThe post Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
           "publishedOn": "2026-12-22T17:17:29.000Z",
-          "wordCount": 6316,
+          "wordCount": 6313,
           "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -537,7 +532,7 @@
           "description": "Excelentíssimo Senhor Presidente da República, Dirijo-me respeitosamente a Vossa Excelência para apresentar minhas reflexões acerca da Proposta de Emenda à […]\nThe post PEC da Segurança Pública – Carta ao Presidente da República appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/pec-da-seguranca-publica-carta-ao-presidente-da-republica/",
           "publishedOn": "2026-12-22T17:11:00.000Z",
-          "wordCount": 4147,
+          "wordCount": 4144,
           "title": "PEC da Segurança Pública – Carta ao Presidente da República",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         }
@@ -591,7 +586,7 @@
           "description": "Resenha de Carolina Freitas sobre  \"Os gols da minha vida\", em que Raí reconstitui sua trajetória — a casa do pai autodidata, Sócrates, o São Paulo de Telê, o PSG, o tetra, a Gol de Letra.",
           "link": "https://blogdaboitempo.com.br/2026/12/21/rai-para-que-serve-um-gol/",
           "publishedOn": "2026-12-21T11:00:00.000Z",
-          "wordCount": 5705,
+          "wordCount": 5686,
           "title": "Raí: para que serve um gol?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/rai_c2a9mateus-rodrigues_editora-boitempo01.jpg?fit=1200%2C800&ssl=1"
         }
