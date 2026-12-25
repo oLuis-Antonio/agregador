@@ -107,26 +107,6 @@
           "wordCount": 2604,
           "title": "Natal dos banqueiros tem lucro recorde e demissões em massa",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/demissoes-bancos.webp"
-        },
-        {
-          "id": "6b28233de4d0e8d931607ab8",
-          "author": "Redação",
-          "description": "O jornal oficial do PSTU. Uma visão socialista do mundo a serviço da classe trabalhadora.",
-          "link": "https://opiniaosocialista.com.br/react-breno-altman-no-mar-das-contradicoes-sobre-o-governo-lula-ep-32/",
-          "publishedOn": "2026-12-20T18:49:55.000Z",
-          "wordCount": 432,
-          "title": "REACT | BRENO ALTMAN no mar das CONTRADIÇÕES sobre o GOVERNO LULA - EP #32",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2025/12/op.socialista_fb.png"
-        },
-        {
-          "id": "6b281084e4d0e8d931607a94",
-          "author": "Vera, de São Paulo (SP)",
-          "description": "O caos em São Paulo na última semana antecede o Natal e o aumento das tarifas",
-          "link": "https://opiniaosocialista.com.br/sao-paulo-o-caos-e-para-o-povo-o-lucro-e-para-os-empresarios/",
-          "publishedOn": "2026-12-20T17:42:55.000Z",
-          "wordCount": 1763,
-          "title": "São Paulo: O caos é para o povo, o lucro é para os empresários",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/alagamento-sao-paulo.webp"
         }
       ]
     },
@@ -279,18 +259,7 @@
       "title": "Revista Opera",
       "feedUrl": "https://revistaopera.operamundi.uol.com.br/feed/",
       "siteUrl": "https://revistaopera.operamundi.uol.com.br",
-      "articles": [
-        {
-          "id": "https://revistaopera.operamundi.uol.com.br/?p=75120",
-          "author": "Middle East Monitor",
-          "description": "inco anos após o retorno do Talibã ao poder em Cabul, o Afeganistão enfrenta um paradoxo. O movimento consolidou sua autoridade, eliminou a concorrência política organizada da estrutura governamental formal e construiu um sistema de governo altamente centralizado. No entanto, por trás dessa aparente consolidação, são visíveis pressões crescentes nas áreas de segurança, governança e […]",
-          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/20/o-afeganistao-do-taliba-da-consolidacao-no-poder-a-um-desafio-de-seguranca-regional/",
-          "publishedOn": "2026-12-20T15:47:34.000Z",
-          "wordCount": 4926,
-          "title": "O Afeganistão do Talibã: da consolidação no poder a um desafio de segurança regional",
-          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/12/taliba.webp"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Opera Mundi",
@@ -411,12 +380,32 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238641",
+          "author": "Jaílson de Souza",
+          "description": "Ao se filiar ao PT, o pelego ministro de Luiz Inácio ensinou que ser de esquerda não é “ficar falando de socialismo a cada cinco minutos”. Do MTST ao PSOL, e do PSOL às cúpulas do velho Estado e do partido da ordem (o PT), sua trajetória mostra que a conversão é antiga: faltava só o batismo.",
+          "link": "https://anovademocracia.com.br/guilherme-boulos-coroinha-lula-esquerda/",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 8161,
+          "title": "Guilherme Boulos, o coroinha do Lula, descobre o que é ser ‘de esquerda’",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/55716815601_46eff76fe1_o.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238636",
+          "author": "Redação de AND",
+          "description": "Presa política há mais de um ano em Rondônia, a advogada do povo denuncia a guerra decretada pelos latifundiários, que pagam pistoleiros para matar trabalhadores e usam o Poder Judiciário para encarcerar quem luta: “Não poderão nos manter enclausurados para sempre”.",
+          "link": "https://anovademocracia.com.br/carta-lenir-revolucao-agraria-latifundio/",
+          "publishedOn": "2026-12-25T02:36:34.000Z",
+          "wordCount": 8274,
+          "title": "‘Ocupar terras não é crime, é Direito’: em carta da prisão, Lenir Correia conclama à Revolução Agrária contra o latifúndio",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/06/lenir-correia-coelho.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238630",
           "author": "Giovanna Maria",
           "description": "Moradores da Vila Municipal resistem a tentativa de despejo em Carapicuíba após suspenderem leilão de terreno que pode servir à moradia popular.",
           "link": "https://anovademocracia.com.br/carapicuiba-vila-municipal-resistencia-despejo-leilao/",
           "publishedOn": "2026-12-24T17:50:43.000Z",
-          "wordCount": 7356,
+          "wordCount": 7360,
           "title": "Moradores da Vila Municipal resistem a tentativa de despejo da Prefeitura de Carapicuíba",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/carapicuiba-vila-municipal-resistencia-despejo-leilao-02.jpg"
         },
@@ -426,7 +415,7 @@
           "description": "Ao substituir a organização coletiva por uma saída sobrenatural, o fenômeno editorial suaviza a violência do latifúndio e entrega ao leitor urbano uma consciência apaziguada.",
           "link": "https://anovademocracia.com.br/semifeudal-literatura-campo-torto-arado/",
           "publishedOn": "2026-12-24T13:33:30.000Z",
-          "wordCount": 8236,
+          "wordCount": 8240,
           "title": "Semifeudalidade, literatura e a rasteira nos povos do campo: o que está por trás de Torto Arado?",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Quilombola_do_Remanso-1024x683.jpg"
         },
@@ -436,7 +425,7 @@
           "description": "Nomes aprovados por Luiz Inácio já propuseram, por escrito, tirar do salário mínimo, dos aposentados, do SUS e das escolas. O número dois da pasta, George Santoro, chefiava a Fazenda de Alagoas quando o estado passou a cobrar 14% dos servidores aposentados.",
           "link": "https://anovademocracia.com.br/trabuco-equipe-fazenda-economistas-arrocho/",
           "publishedOn": "2026-12-23T23:01:06.000Z",
-          "wordCount": 8549,
+          "wordCount": 8553,
           "title": "Trabuco monta equipe da Fazenda com economistas que defendem arrocho sobre salário mínimo e aposentadorias",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/int5897-1024x683.jpg"
         },
@@ -446,7 +435,7 @@
           "description": "MDB, PSD, União Brasil, PP e Republicanos deram 183 votos para derrubar o veto do governo e mantiveram todas as pastas prometidas. No Orçamento aprovado no mesmo dia, quatro dos ministérios prometidos a eles saíram com R$ 9,8 bilhões a mais do que o governo propôs; a saúde indígena, com R$ 336 milhões a menos.",
           "link": "https://anovademocracia.com.br/luiz-inacio-ministerios-bilhoes-ao-centrao/",
           "publishedOn": "2026-12-23T21:34:03.000Z",
-          "wordCount": 8012,
+          "wordCount": 8016,
           "title": "Luiz Inácio dá 11 ministérios e R$ 84 bilhões ao ‘centrão’ que cortou o FGTS dos jovens",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mdb_renan_filho_jader_filho_isnaldo.jpg"
         },
@@ -456,7 +445,7 @@
           "description": "Dos 27,1 mil hectares que Marcelo Castro (MDB-PI) declara, 22,7 mil ficam no Matopiba, onde o latifúndio roubou 7,1 milhões de hectares em apenas cinco casos de grilagem. Em março, ele disse no Senado que ali há “muitas áreas ainda para expandir”. A escolha é um escárnio com os camponeses, quilombolas e indígenas que vivem nelas.",
           "link": "https://anovademocracia.com.br/luiz-inacio-maior-latifundiario-congresso/",
           "publishedOn": "2026-12-23T20:43:10.000Z",
-          "wordCount": 8523,
+          "wordCount": 8527,
           "title": "Luiz Inácio escolhe maior latifundiário do Congresso, da Frente do Matopiba, para líder do governo",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa_castro_fazenda_bola.jpg"
         },
@@ -466,7 +455,7 @@
           "description": "Auxiliares de classe de Cabo Frio protestam contra edital que exige 40 horas semanais pelo mesmo salário e cobram reunião com a Prefeitura.",
           "link": "https://anovademocracia.com.br/cabo-frio-auxiliares-classe-protesto-jornada-40-horas/",
           "publishedOn": "2026-12-23T14:46:04.000Z",
-          "wordCount": 7627,
+          "wordCount": 7631,
           "title": "RJ: Auxiliares de classe protestam contra aumento de carga horária sem reajuste em Cabo Frio",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/cabo-frio-auxiliares-classe-protesto-jornada-40-horas-01.jpg"
         },
@@ -476,7 +465,7 @@
           "description": "Operação “Aposta Fugaz” investiga suspeitas de lavagem de dinheiro por meio de empresas, contas de terceiros e plataformas de apostas, e se a loteria do Rio favoreceu o advogado no governo Cláudio Castro. Do EUA, para onde fugiu quando o STF mandou recolher seus passaportes, o senador que prometia “enfrentar esse sistema” posa de perseguido.",
           "link": "https://anovademocracia.com.br/pf-flavio-bolsonaro-willer-tomaz-bets/",
           "publishedOn": "2026-12-23T00:47:57.000Z",
-          "wordCount": 8306,
+          "wordCount": 8310,
           "title": "PF avança sobre escritórios do fujão Flávio Bolsonaro e de Willer Tomaz em investigação sobre bets",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/10/willer-flavio.avif"
         },
@@ -486,29 +475,9 @@
           "description": "Segundo as mensagens extraídas do celular de Vorcaro pela Polícia Federal, o presidente da Câmara dos Deputados negociou o contrato diretamente com o banqueiro. O STF autorizou que ele seja investigado; na Câmara, o pedido de CPI do Banco Master espera há mais de dez meses por uma decisão do próprio Motta.",
           "link": "https://anovademocracia.com.br/vorcaro-milhoes-empresa-cunhada-hugo-motta/",
           "publishedOn": "2026-12-23T00:18:15.000Z",
-          "wordCount": 7799,
+          "wordCount": 7803,
           "title": "‘A casa é sua’: Vorcaro liberou R$ 43,7 milhões à empresa da cunhada de Hugo Motta",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/hugo-motta-vorcaro.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238461",
-          "author": "Redação de AND",
-          "description": "Guimarães Rosa deu dimensão épica ao povo do sertão, e Rui Facó revelou as raízes agrárias da revolta dos jagunços. Nas terras de Antônio Dó, a Liga dos Camponeses Pobres organiza a luta pela Revolução Agrária.",
-          "link": "https://anovademocracia.com.br/grande-sertao-veredas-70-anos-latifundio/",
-          "publishedOn": "2026-12-22T21:14:02.000Z",
-          "wordCount": 8186,
-          "title": "Grande Sertão: Veredas, 70 anos: ‘o mundo gerado pelo latifúndio’",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/image-10.png"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238530",
-          "author": "Redação de AND",
-          "description": "Comando Sul ianque alega combate a “narcoterroristas”, o mesmo pretexto do sequestro de Maduro; na ilha, trabalhadores de cada bairro e empresa já têm posto definido em caso de invasão.",
-          "link": "https://anovademocracia.com.br/eua-guerra-guantanamo-embaixador-cuba-onu/",
-          "publishedOn": "2026-12-22T20:39:43.000Z",
-          "wordCount": 7317,
-          "title": "EUA faz exercícios de guerra perto de Guantánamo, e embaixador cubano na ONU avisa: ‘ninguém em Cuba pensa em se render’",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/embaixador-cuba-onu-1024x645.jpg"
         }
       ]
     },
@@ -529,7 +498,7 @@
           "description": "Nossa retrospectiva 2026 sugere: a crise civilizatória nunca foi tão aguda. Mas ainda há espaço para as surpresas, mostraram as Jornadas de Outubro. Como tramá-las, num mundo em transe e num país que precisa reconstruir-se em novas bases?\nThe post Sobre improváveis vitórias appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
           "publishedOn": "2026-12-23T16:20:04.000Z",
-          "wordCount": 3681,
+          "wordCount": 3683,
           "title": "Sobre improváveis vitórias",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Jornadas2.webp"
         },
@@ -539,7 +508,7 @@
           "description": "De acordo com o Estatuto da endidade, as eleições da diretoria deveriam ocorrer em dezembro. Até o fechamento deste texto, nenhum edital de convocação, ata, post ou outro documento havia sido publicado no site nas redes sociais da associação\nThe post Médicos residentes: onde está a ANMR? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
           "publishedOn": "2026-12-23T15:30:16.000Z",
-          "wordCount": 3862,
+          "wordCount": 3864,
           "title": "Médicos residentes: onde está a ANMR?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -549,7 +518,7 @@
           "description": "Três anos após relançado, Complexo Econômico-Industrial da Saúde comemora conquistas pontuais. Está longe de enfrentar a dependência externa do país em área crucial. Que estratégia parece estar errada? Quais os caminhos para revertê-la?\nThe post A árdua luta pelo medicamento brasileiro appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
           "publishedOn": "2026-12-22T23:01:06.000Z",
-          "wordCount": 4840,
+          "wordCount": 4845,
           "title": "A árdua luta pelo medicamento brasileiro",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/f745598a-b449-4884-b39b-a1d9d5df756c-1.jpg"
         },
@@ -559,7 +528,7 @@
           "description": "Enquanto setores da esquerda disputam a interpretação correta da revolução, a potência popular está desarticulada. A revolução é uma obra coletiva, não uma concessão. Ela precisa alcançar o mundo do trabalho, os territórios, as instituições, as relações sociais e a vida cotidiana\nThe post O que significa ser revolucionário no século XXI? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
           "publishedOn": "2026-12-22T22:58:21.000Z",
-          "wordCount": 9250,
+          "wordCount": 9249,
           "title": "O que significa ser revolucionário no século XXI?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/3-4.jpg"
         },
@@ -569,7 +538,7 @@
           "description": "Quando o controle da tecnologia, informação e cadeias produtivas determina o poder das nações, responder às ameaças é insuficiente. Brasil precisa criar condições materiais para transformar conhecimento em desenvolvimento e autonomia política, a partir de um projeto de Estado\nThe post Soberania: A aposta na Engenharia Estratégica appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
           "publishedOn": "2026-12-22T22:46:17.000Z",
-          "wordCount": 5253,
+          "wordCount": 5255,
           "title": "Soberania: A aposta na Engenharia Estratégica",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4996880848023915822.jpg"
         },
@@ -579,7 +548,7 @@
           "description": "Alertas vermelhos na Amazônia são sintomas do colapso ambiental. Integrar políticas públicas federais e locais é fundamental: urge uma governança territorial que reverta a cultura do improviso, restaure a natureza e enfrente a vulnerabilidade socioambiental\nThe post Por que precisamos de um Novo Regime Climático? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
           "publishedOn": "2026-12-22T22:45:10.000Z",
-          "wordCount": 4348,
+          "wordCount": 4350,
           "title": "Por que precisamos de um Novo Regime Climático?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4996880848023915794_x.jpg"
         },
@@ -589,7 +558,7 @@
           "description": "Após privatizações, preços dispararam e o setor privado pouco investiu em infraestrutura. Falta de gasodutos afeta a indústria nacional. Frear desmonte exigem rédeas sobre concessionárias, resgate do papel estratégico da Petrobrás e fim da onda de privatização\nThe post Gás natural: Retrato da captura rentista appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
           "publishedOn": "2026-12-22T22:43:58.000Z",
-          "wordCount": 4385,
+          "wordCount": 4387,
           "title": "Gás natural: Retrato da captura rentista",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/gas-natural-processo-producao.jpg"
         },
@@ -599,7 +568,7 @@
           "description": "Lula 3 trouxe avanços em políticas para as culturas tradicionais e populares, mas a memória institucional segue frágil, com risco de descontinuidades, e o fomento é limitado. O desafio: construir marco regulatório para que ações virem políticas de Estado\nThe post A cultura não começa a cada governo appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/descolonizacoes/a-cultura-nao-comeca-a-cada-governo/",
           "publishedOn": "2026-12-22T18:45:08.000Z",
-          "wordCount": 6006,
+          "wordCount": 6008,
           "title": "A cultura não começa a cada governo",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4996880848023915788.jpg"
         },
@@ -609,7 +578,7 @@
           "description": "Texto publicado originalmente no O Eco A cerca de 200 quilômetros do litoral capixaba começa uma cordilheira de montanhas submarinas […]\nThe post Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
           "publishedOn": "2026-12-22T17:17:29.000Z",
-          "wordCount": 6311,
+          "wordCount": 6313,
           "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -619,7 +588,7 @@
           "description": "Excelentíssimo Senhor Presidente da República, Dirijo-me respeitosamente a Vossa Excelência para apresentar minhas reflexões acerca da Proposta de Emenda à […]\nThe post PEC da Segurança Pública – Carta ao Presidente da República appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/pec-da-seguranca-publica-carta-ao-presidente-da-republica/",
           "publishedOn": "2026-12-22T17:11:00.000Z",
-          "wordCount": 4145,
+          "wordCount": 4147,
           "title": "PEC da Segurança Pública – Carta ao Presidente da República",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         }
@@ -673,7 +642,7 @@
           "description": "Quem tem direito de ser compreendido em sua complexidade? Racismo, islamofobia e as hierarquias da humanidade na imprensa ocidental.",
           "link": "https://blogdaboitempo.com.br/2026/12/23/a-violencia-branca-e-o-privilegio-da-singularidade/",
           "publishedOn": "2026-12-23T11:00:00.000Z",
-          "wordCount": 5496,
+          "wordCount": 5491,
           "title": "A violência branca e o privilégio da singularidade",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/David-Alston-1797320736.webp?fit=730%2C410&ssl=1"
         },
@@ -683,7 +652,7 @@
           "description": "Resenha de Carolina Freitas sobre  \"Os gols da minha vida\", em que Raí reconstitui sua trajetória — a casa do pai autodidata, Sócrates, o São Paulo de Telê, o PSG, o tetra, a Gol de Letra.",
           "link": "https://blogdaboitempo.com.br/2026/12/21/rai-para-que-serve-um-gol/",
           "publishedOn": "2026-12-21T11:00:00.000Z",
-          "wordCount": 5733,
+          "wordCount": 5705,
           "title": "Raí: para que serve um gol?",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/11/rai_c2a9mateus-rodrigues_editora-boitempo01.jpg?fit=1200%2C800&ssl=1"
         }
