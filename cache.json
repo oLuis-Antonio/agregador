@@ -87,16 +87,6 @@
           "wordCount": 1275,
           "title": "Trump, tire suas mãos de Cuba e da América Latina",
           "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/EUA-e-Cuba.webp"
-        },
-        {
-          "id": "6b2963bae4d0e8d931607b12",
-          "author": "Rebeldia - Juventude da Revolução Socialista",
-          "description": "Rebeldia - Juventude da Revolução Socialista, Letras USP\nO Movimento LÁ venceu as eleições do CAELL ( Centro Acadêmico de Estudos Linguísticos e Literários Suely Yumiko Kanayama) com 384 votos, numa chapa de unidade e num ano em que",
-          "link": "https://opiniaosocialista.com.br/o-que-esta-em-jogo-no-movimento-estudantil-da-letras-balanco-das-eleicoes-do-caell/",
-          "publishedOn": "2026-12-21T17:49:09.000Z",
-          "wordCount": 3279,
-          "title": "O que está em jogo no movimento estudantil da Letras: balanço das eleições do CAELL",
-          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/chapa-LA-Letras-USP.webp"
         }
       ]
     },
@@ -105,6 +95,16 @@
       "feedUrl": "https://www.esquerdadiario.com.br/spip.php?page=backend",
       "siteUrl": "https://www.esquerdadiario.com.br/",
       "articles": [
+        {
+          "id": "https://www.esquerdadiario.com.br/Justica-condena-Estado-da-Bahia-a-pagar-R-3-6-mi-em-indenizacoes-pela-morte-de-Pataxo",
+          "author": "Redação",
+          "description": "A Justiça Federal condenou o Estado da Bahia a pagar R$ 3,6 milhões em indenizações pela morte de um adolescente Pataxó de 14 anos e pela omissão diante da violência contra comunidades indígenas na Terra Indígena Comexatibá, em Prado, no extremo sul baiano. \n O caso evidencia como a violência fundiária histórica e a atuação ilegal de agentes públicos a serviço de interesses privados atingem os povos originários e exigem reparação coletiva e proteção territorial. O ataque em questão ocorreu (…)\n22-12-2026\n\n/ Povos indígenas, Sociedade, Indígenas, resistência indígena, Luta indígena, Invasão de terras indígenas, Crise ecológica",
+          "link": "https://www.esquerdadiario.com.br/Justica-condena-Estado-da-Bahia-a-pagar-R-3-6-mi-em-indenizacoes-pela-morte-de-Pataxo",
+          "publishedOn": "2026-12-26T13:55:15.000Z",
+          "wordCount": null,
+          "title": "Justiça condena Estado da Bahia a pagar R$ 3,6 mi em indenizações pela morte de Pataxó",
+          "imageUrl": null
+        },
         {
           "id": "https://www.esquerdadiario.com.br/Congresso-condena-criancas-estupradas-a-morte-ao-atacar-procedimentos-do-aborto-legal",
           "author": "Redação",
@@ -164,16 +164,6 @@
           "wordCount": null,
           "title": "Fora imperialismo de Cuba! Contra as ameaças de intervenção militar de Trump, defendamos a soberania da ilha",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.esquerdadiario.com.br/TERCEIRIZACAO-E-PRECARIZACAO-Em-diversas-regioes-do-pais-trabalhadores-chegam-ao-final-do-ano-sem",
-          "author": "Redação",
-          "description": "O final de 2026 é marcado por mais uma expressão da precarização das relações de trabalho no Brasil: trabalhadores e trabalhadoras terceirizados chegam às festas de fim de ano sem receber salários, o décimo terceiro salário e outros direitos trabalhistas. De norte a sul do país, multiplicam-se as denúncias de atrasos e descumprimento de obrigações trabalhistas por empresas contratadas para prestar serviços a prefeituras e grandes empresas como a Petrobrás. \n Em Poá (SP), trabalhadores (…)\n18-12-2026\n\n/ Economia, Terceirização, Direitos Trabalhistas, precarização, Medidas de Austeridade, Precarização do trabalho, ajuste fiscal",
-          "link": "https://www.esquerdadiario.com.br/TERCEIRIZACAO-E-PRECARIZACAO-Em-diversas-regioes-do-pais-trabalhadores-chegam-ao-final-do-ano-sem",
-          "publishedOn": "2026-12-21T21:59:35.000Z",
-          "wordCount": null,
-          "title": "TERCEIRIZAÇÃO É PRECARIZAÇÃO: Em diversas regiões do país, trabalhadores chegam ao final do ano sem salários e sem 13º em dia",
-          "imageUrl": null
         }
       ]
     },
@@ -211,21 +201,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerwide-24.jpg"
-        },
-        {
-          "id": "https://www.intercept.com.br/?p=446151",
-          "author": "Deborah Leão",
-          "description": "Modelo das escolas cívico-militares está em julgamento no STF, e há muitos motivos para questionar sua constitucionalidade.\nO post Extrema direita quer levar escolas militares para todo o Brasil; STF pode barrar apareceu primeiro em Intercept Brasil.",
-          "link": "https://www.intercept.com.br/2026/12/21/extrema-direita-escolas-militares-brasil-stf/",
-          "publishedOn": "2026-12-21T17:59:00.000Z",
-          "wordCount": null,
-          "title": "Extrema direita quer levar escolas militares para todo o Brasil; STF pode barrar",
-          "enclosure": {
-            "url": "https://uploads.intercept.com.br/2026/12/Header-escolas-militarizadas-STF.png",
-            "length": "1",
-            "type": "image/png"
-          },
-          "imageUrl": "https://uploads.intercept.com.br/2026/12/Header-escolas-militarizadas-STF.png"
         }
       ]
     },
@@ -292,7 +267,7 @@
           "description": "Os apelos pela paz mundial marcaram as celebrações de Natal no Vaticano nesta sexta-feira (25/12). Diante de milhares de fiéis reunidos na Praça de São Pedro, o papa Leão XIV denunciou o sofrimento das populações atingidas pelas guerras na Ucrânia, na Faixa de Gaza e no Sudão. O pontífice também pediu um “despertar das consciências” […]\nO post Papa Leão 14 pede paz no Natal e denuncia sofrimento de civis em Gaza, Ucrânia e no Sudão apareceu primeiro em Opera Mundi.",
           "link": "https://operamundi.uol.com.br/sociedade/papa-leao-14-pede-paz-no-natal-e-denuncia-sofrimento-de-civis-em-gaza-ucrania-e-no-sudao/",
           "publishedOn": "2026-12-25T14:08:44.000Z",
-          "wordCount": 4923,
+          "wordCount": 4924,
           "title": "Papa Leão 14 pede paz no Natal e denuncia sofrimento de civis em Gaza, Ucrânia e no Sudão",
           "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2025/12/captura-de-tela-2025-12-25-082952.png"
         },
@@ -360,12 +335,32 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238714",
+          "author": "Jaílson de Souza",
+          "description": "“We must never forget class struggle,” Chairman Mao Tsetung warned in 1962. In celebrating the 40th anniversary of “reform and opening up,” Xi Jinping lauded Teng Hsiao-ping precisely for having led the Communist Party of China to abandon class struggle as the “key link.”",
+          "link": "https://anovademocracia.com.br/xi-jinping-one-of-the-capitalist-roaders/",
+          "publishedOn": "2026-12-26T12:05:00.000Z",
+          "wordCount": 9705,
+          "title": "Special Report: Xi Jinping is one of the ‘capitalist roaders’ Mao Tsetung began denouncing in 1960",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/liu-xi-teng-revisionists-en-1024x576.png"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238646",
+          "author": "Jaílson de Souza",
+          "description": "“Nunca devemos esquecer a luta de classes”, advertiu o Presidente Mao Tsetung em 1962. Ao celebrar os 40 anos da “reforma e abertura”, Xi Jinping exaltou Teng Siaoping justamente por ter levado o Partido Comunista da China a abandonar a luta de classes como “elo principal”.",
+          "link": "https://anovademocracia.com.br/xi-jinping-seguidor-do-caminho-capitalista/",
+          "publishedOn": "2026-12-26T12:00:00.000Z",
+          "wordCount": 9559,
+          "title": "Especial: Xi Jinping é um dos ‘seguidores do caminho capitalista’ que Mao Tsetung denunciou desde 1960",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/liu-xi-teng-revisionistas-1024x576.png"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238700",
           "author": "Redação de AND",
           "description": "Paneles solares, linternas y radios llegaron, casa por casa, a la región que sostuvo a la guerrilla bajo el bloqueo de Batista, en 1958. “Más que eso material, es la parte esa moral”, dice una enfermera de la sierra.",
           "link": "https://anovademocracia.com.br/brigadistas-energia-sierra-maestra-cuba-es/",
           "publishedOn": "2026-12-26T00:28:20.000Z",
-          "wordCount": 10968,
+          "wordCount": 10966,
           "title": "En medio del cerco yanqui, brigadistas y campesinos llevan energía eléctrica a la Sierra Maestra, en Cuba",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/video_01_enfermeira_raquel_rodriguez_legendado.mp4",
@@ -380,7 +375,7 @@
           "description": "Painéis solares, lanternas e rádios chegaram, de casa em casa, à região que sustentou a guerrilha sob o bloqueio de Batista, em 1958. “Mais do que o material, é a parte moral”, diz uma enfermeira da serra.",
           "link": "https://anovademocracia.com.br/brigadistas-energia-sierra-maestra-cuba/",
           "publishedOn": "2026-12-25T20:11:48.000Z",
-          "wordCount": 10616,
+          "wordCount": 10614,
           "title": "Em meio ao cerco ianque, brigadistas e camponeses levam energia elétrica para Sierra Maestra, em Cuba",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/video_01_enfermeira_raquel_rodriguez_legendado.mp4",
@@ -395,7 +390,7 @@
           "description": "Ao se filiar ao PT, o pelego ministro de Luiz Inácio ensinou que ser de esquerda não é “ficar falando de socialismo a cada cinco minutos”. Do MTST ao PSOL, e do PSOL às cúpulas do velho Estado e do partido da ordem (o PT), sua trajetória mostra que a conversão é antiga: faltava só o batismo.",
           "link": "https://anovademocracia.com.br/guilherme-boulos-coroinha-lula-esquerda/",
           "publishedOn": "2026-12-25T11:00:00.000Z",
-          "wordCount": 8165,
+          "wordCount": 8163,
           "title": "Guilherme Boulos, o coroinha do Lula, descobre o que é ser ‘de esquerda’",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/55716815601_46eff76fe1_o.jpg"
         },
@@ -405,7 +400,7 @@
           "description": "Presa política há mais de um ano em Rondônia, a advogada do povo denuncia a guerra decretada pelos latifundiários, que pagam pistoleiros para matar trabalhadores e usam o Poder Judiciário para encarcerar quem luta: “Não poderão nos manter enclausurados para sempre”.",
           "link": "https://anovademocracia.com.br/carta-lenir-revolucao-agraria-latifundio/",
           "publishedOn": "2026-12-25T02:36:34.000Z",
-          "wordCount": 8278,
+          "wordCount": 8276,
           "title": "‘Ocupar terras não é crime, é Direito’: em carta da prisão, Lenir Correia conclama à Revolução Agrária contra o latifúndio",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/06/lenir-correia-coelho.jpg"
         },
@@ -415,7 +410,7 @@
           "description": "Moradores da Vila Municipal resistem a tentativa de despejo em Carapicuíba após suspenderem leilão de terreno que pode servir à moradia popular.",
           "link": "https://anovademocracia.com.br/carapicuiba-vila-municipal-resistencia-despejo-leilao/",
           "publishedOn": "2026-12-24T17:50:43.000Z",
-          "wordCount": 7364,
+          "wordCount": 7362,
           "title": "Moradores da Vila Municipal resistem a tentativa de despejo da Prefeitura de Carapicuíba",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/carapicuiba-vila-municipal-resistencia-despejo-leilao-02.jpg"
         },
@@ -425,7 +420,7 @@
           "description": "Ao substituir a organização coletiva por uma saída sobrenatural, o fenômeno editorial suaviza a violência do latifúndio e entrega ao leitor urbano uma consciência apaziguada.",
           "link": "https://anovademocracia.com.br/semifeudal-literatura-campo-torto-arado/",
           "publishedOn": "2026-12-24T13:33:30.000Z",
-          "wordCount": 8244,
+          "wordCount": 8242,
           "title": "Semifeudalidade, literatura e a rasteira nos povos do campo: o que está por trás de Torto Arado?",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Quilombola_do_Remanso-1024x683.jpg"
         },
@@ -435,7 +430,7 @@
           "description": "Nomes aprovados por Luiz Inácio já propuseram, por escrito, tirar do salário mínimo, dos aposentados, do SUS e das escolas. O número dois da pasta, George Santoro, chefiava a Fazenda de Alagoas quando o estado passou a cobrar 14% dos servidores aposentados.",
           "link": "https://anovademocracia.com.br/trabuco-equipe-fazenda-economistas-arrocho/",
           "publishedOn": "2026-12-23T23:01:06.000Z",
-          "wordCount": 8557,
+          "wordCount": 8555,
           "title": "Trabuco monta equipe da Fazenda com economistas que defendem arrocho sobre salário mínimo e aposentadorias",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/int5897-1024x683.jpg"
         },
@@ -445,29 +440,9 @@
           "description": "MDB, PSD, União Brasil, PP e Republicanos deram 183 votos para derrubar o veto do governo e mantiveram todas as pastas prometidas. No Orçamento aprovado no mesmo dia, quatro dos ministérios prometidos a eles saíram com R$ 9,8 bilhões a mais do que o governo propôs; a saúde indígena, com R$ 336 milhões a menos.",
           "link": "https://anovademocracia.com.br/luiz-inacio-ministerios-bilhoes-ao-centrao/",
           "publishedOn": "2026-12-23T21:34:03.000Z",
-          "wordCount": 8020,
+          "wordCount": 8018,
           "title": "Luiz Inácio dá 11 ministérios e R$ 84 bilhões ao ‘centrão’ que cortou o FGTS dos jovens",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mdb_renan_filho_jader_filho_isnaldo.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238580",
-          "author": "Redação de AND",
-          "description": "Dos 27,1 mil hectares que Marcelo Castro (MDB-PI) declara, 22,7 mil ficam no Matopiba, onde o latifúndio roubou 7,1 milhões de hectares em apenas cinco casos de grilagem. Em março, ele disse no Senado que ali há “muitas áreas ainda para expandir”. A escolha é um escárnio com os camponeses, quilombolas e indígenas que vivem nelas.",
-          "link": "https://anovademocracia.com.br/luiz-inacio-maior-latifundiario-congresso/",
-          "publishedOn": "2026-12-23T20:43:10.000Z",
-          "wordCount": 8531,
-          "title": "Luiz Inácio escolhe maior latifundiário do Congresso, da Frente do Matopiba, para líder do governo",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa_castro_fazenda_bola.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238566",
-          "author": "Redação de AND",
-          "description": "Auxiliares de classe de Cabo Frio protestam contra edital que exige 40 horas semanais pelo mesmo salário e cobram reunião com a Prefeitura.",
-          "link": "https://anovademocracia.com.br/cabo-frio-auxiliares-classe-protesto-jornada-40-horas/",
-          "publishedOn": "2026-12-23T14:46:04.000Z",
-          "wordCount": 7635,
-          "title": "RJ: Auxiliares de classe protestam contra aumento de carga horária sem reajuste em Cabo Frio",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/cabo-frio-auxiliares-classe-protesto-jornada-40-horas-01.jpg"
         }
       ]
     },
@@ -488,7 +463,7 @@
           "description": "Nossa retrospectiva 2026 sugere: a crise civilizatória nunca foi tão aguda. Mas ainda há espaço para as surpresas, mostraram as Jornadas de Outubro. Como tramá-las, num mundo em transe e num país que precisa reconstruir-se em novas bases?\nThe post Sobre improváveis vitórias appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-civilizatoria/sobre-improvaveis-vitorias/",
           "publishedOn": "2026-12-23T16:20:04.000Z",
-          "wordCount": 3683,
+          "wordCount": 3686,
           "title": "Sobre improváveis vitórias",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/Jornadas2.webp"
         },
@@ -498,7 +473,7 @@
           "description": "De acordo com o Estatuto da endidade, as eleições da diretoria deveriam ocorrer em dezembro. Até o fechamento deste texto, nenhum edital de convocação, ata, post ou outro documento havia sido publicado no site nas redes sociais da associação\nThe post Médicos residentes: onde está a ANMR? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/medicos-residentes-onde-esta-a-anmr/",
           "publishedOn": "2026-12-23T15:30:16.000Z",
-          "wordCount": 3861,
+          "wordCount": 3864,
           "title": "Médicos residentes: onde está a ANMR?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -508,7 +483,7 @@
           "description": "Três anos após relançado, Complexo Econômico-Industrial da Saúde comemora conquistas pontuais. Está longe de enfrentar a dependência externa do país em área crucial. Que estratégia parece estar errada? Quais os caminhos para revertê-la?\nThe post A árdua luta pelo medicamento brasileiro appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/mercadovsdemocracia/ardua-luta-pelo-medicamento-brasileiro/",
           "publishedOn": "2026-12-22T23:01:06.000Z",
-          "wordCount": 4845,
+          "wordCount": 4842,
           "title": "A árdua luta pelo medicamento brasileiro",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/f745598a-b449-4884-b39b-a1d9d5df756c-1.jpg"
         },
@@ -518,7 +493,7 @@
           "description": "Enquanto setores da esquerda disputam a interpretação correta da revolução, a potência popular está desarticulada. A revolução é uma obra coletiva, não uma concessão. Ela precisa alcançar o mundo do trabalho, os territórios, as instituições, as relações sociais e a vida cotidiana\nThe post O que significa ser revolucionário no século XXI? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
           "publishedOn": "2026-12-22T22:58:21.000Z",
-          "wordCount": 9252,
+          "wordCount": 9249,
           "title": "O que significa ser revolucionário no século XXI?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/3-4.jpg"
         },
@@ -538,7 +513,7 @@
           "description": "Alertas vermelhos na Amazônia são sintomas do colapso ambiental. Integrar políticas públicas federais e locais é fundamental: urge uma governança territorial que reverta a cultura do improviso, restaure a natureza e enfrente a vulnerabilidade socioambiental\nThe post Por que precisamos de um Novo Regime Climático? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
           "publishedOn": "2026-12-22T22:45:10.000Z",
-          "wordCount": 4350,
+          "wordCount": 4347,
           "title": "Por que precisamos de um Novo Regime Climático?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4996880848023915794_x.jpg"
         },
@@ -568,7 +543,7 @@
           "description": "Texto publicado originalmente no O Eco A cerca de 200 quilômetros do litoral capixaba começa uma cordilheira de montanhas submarinas […]\nThe post Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/leia-tambem/mineradoras-miram-montes-submarinos-sem-protecao-na-costa-do-espirito-santo/",
           "publishedOn": "2026-12-22T17:17:29.000Z",
-          "wordCount": 6316,
+          "wordCount": 6313,
           "title": "Mineradoras miram montes submarinos sem proteção na costa do Espírito Santo",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2024/12/opzinho.png"
         },
@@ -590,12 +565,22 @@
       "siteUrl": "https://passapalavra.info",
       "articles": [
         {
+          "id": "https://passapalavra.info/?p=160778",
+          "author": "Passa Palavra",
+          "description": "É hora que as lutas comecem a cobrar tudo que tem sido roubado nesses vinte anos. Por Fogo e Grude",
+          "link": "https://passapalavra.info/2026/12/160778/",
+          "publishedOn": "2026-12-26T14:19:33.000Z",
+          "wordCount": 6659,
+          "title": "A greve dos rodoviários e os dilemas das lutas no transporte em BH",
+          "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/12/BH1.png"
+        },
+        {
           "id": "https://passapalavra.info/?p=160757",
           "author": "Passa Palavra",
           "description": "The risky manoeuvre by PT leaders is now set to take its toll. By Centro de Monitoramento das Tretas",
           "link": "https://passapalavra.info/2026/12/160757/",
           "publishedOn": "2026-12-24T23:15:28.000Z",
-          "wordCount": 7604,
+          "wordCount": 7617,
           "title": "Weather warning: class struggle in Brazil in December 2026",
           "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/12/destaque.jpeg"
         },
@@ -608,16 +593,6 @@
           "wordCount": 7338,
           "title": "Alerta meteorológico: luta de classes no Brasil em dezembro de 2026",
           "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/12/destaque.jpeg"
-        },
-        {
-          "id": "https://passapalavra.info/?p=160729",
-          "author": "FP",
-          "description": "\"mas nenhum buraco negro / é tão absoluto / quanto a sua buceta\" Por Jan Cenek",
-          "link": "https://passapalavra.info/2026/12/160729/",
-          "publishedOn": "2026-12-21T17:42:31.000Z",
-          "wordCount": 4047,
-          "title": "Poeminhas safados",
-          "imageUrl": "https://passapalavra.info/wp-content/uploads/2019/07/coluna_3.jpg"
         }
       ]
     },
@@ -632,7 +607,7 @@
           "description": "Quem tem direito de ser compreendido em sua complexidade? Racismo, islamofobia e as hierarquias da humanidade na imprensa ocidental.",
           "link": "https://blogdaboitempo.com.br/2026/12/23/a-violencia-branca-e-o-privilegio-da-singularidade/",
           "publishedOn": "2026-12-23T11:00:00.000Z",
-          "wordCount": 5491,
+          "wordCount": 5496,
           "title": "A violência branca e o privilégio da singularidade",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/David-Alston-1797320736.webp?fit=730%2C410&ssl=1"
         }
