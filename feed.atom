@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-25T23:50:07.293Z</id>
+    <id>urn:2026-12-26T05:32:01.108Z</id>
     <title>Radar Proletário</title>
-    <updated>2026-12-25T23:50:07.293Z</updated>
+    <updated>2026-12-26T05:32:01.108Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[En medio del cerco yanqui, brigadistas y campesinos llevan energía eléctrica a la Sierra Maestra, en Cuba]]></title>
+        <id>https://anovademocracia.com.br/?p=238700</id>
+        <link href="https://anovademocracia.com.br/brigadistas-energia-sierra-maestra-cuba-es/"/>
+        <updated>2026-12-26T00:28:20.000Z</updated>
+        <summary type="html"><![CDATA[Paneles solares, linternas y radios llegaron, casa por casa, a la región que sostuvo a la guerrilla bajo el bloqueo de Batista, en 1958. “Más que eso material, es la parte esa moral”, dice una enfermera de la sierra.]]></summary>
+        <author>
+            <name>Redação de AND</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Em meio ao cerco ianque, brigadistas e camponeses levam energia elétrica para Sierra Maestra, em Cuba]]></title>
         <id>https://anovademocracia.com.br/?p=238658</id>
@@ -361,16 +371,6 @@ O post Às vésperas do Natal, cristãos pedem uma Síria onde todas as religiõ
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PF avança sobre escritórios do fujão Flávio Bolsonaro e de Willer Tomaz em investigação sobre bets]]></title>
-        <id>https://anovademocracia.com.br/?p=238559</id>
-        <link href="https://anovademocracia.com.br/pf-flavio-bolsonaro-willer-tomaz-bets/"/>
-        <updated>2026-12-23T00:47:57.000Z</updated>
-        <summary type="html"><![CDATA[Operação “Aposta Fugaz” investiga suspeitas de lavagem de dinheiro por meio de empresas, contas de terceiros e plataformas de apostas, e se a loteria do Rio favoreceu o advogado no governo Cláudio Castro. Do EUA, para onde fugiu quando o STF mandou recolher seus passaportes, o senador que prometia “enfrentar esse sistema” posa de perseguido.]]></summary>
-        <author>
-            <name>Redação de AND</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Lula escolhe senador do MDB que votou contra os direitos trabalhistas da juventude para ser líder do governo no Congresso]]></title>
         <id>https://www.esquerdadiario.com.br/Lula-escolhe-senador-do-MDB-que-votou-contra-os-direitos-trabalhistas-da-juventude-para-ser-lider</id>
         <link href="https://www.esquerdadiario.com.br/Lula-escolhe-senador-do-MDB-que-votou-contra-os-direitos-trabalhistas-da-juventude-para-ser-lider"/>
@@ -574,39 +574,6 @@ O Movimento LÁ venceu as eleições do CAELL ( Centro Acadêmico de Estudos Lin
         <summary type="html"><![CDATA["mas nenhum buraco negro / é tão absoluto / quanto a sua buceta" Por Jan Cenek]]></summary>
         <author>
             <name>FP</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Festa de 27 anos do jornal A Verdade reúne militantes e apoiadores em Recife]]></title>
-        <id>https://averdade.org.br/?p=63706</id>
-        <link href="https://averdade.org.br/2026/12/festa-de-27-anos-do-jornal-a-verdade-reune-militantes-e-apoiadores-em-recife/"/>
-        <updated>2026-12-21T17:24:14.000Z</updated>
-        <summary type="html"><![CDATA[Realizada no Centro Cultural Manoel Lisboa, espaço de difusão da cultura popular, a comemoração dos 27 anos do jornal A Verdade em Recife teve como tema a unidade latino-americana entre os povos e denunciou a agressão imperialista contra Cuba. Jesse Lisboa | Recife – PE BRASIL – No último domingo (20/12), diversos militantes e apoiadores se […]]]></summary>
-        <author>
-            <name>Jesse Lisboa</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Após pressão popular, coordenadoras do MLB presas por lutar contra a fome são soltas no Rio de Janeiro]]></title>
-        <id>https://averdade.org.br/?p=63702</id>
-        <link href="https://averdade.org.br/2026/12/apos-pressao-popular-coordenadoras-do-mlb-presas-por-lutar-contra-a-fome-sao-soltas-no-rio-de-janeiro/"/>
-        <updated>2026-12-21T14:45:12.000Z</updated>
-        <summary type="html"><![CDATA[Após pressão popular realizada em todo o país, em especial na vigília organizada na Casa de Custódia de Benfica, as coordenadoras Paula e Joyce, presas enquanto lutavam para garantir cestas básicas paras as famílias pobres do RJ, foram soltas e recebidas por mais de 100 pessoas que denunciavam a perseguição aos que lutam contra a […]]]></summary>
-        <author>
-            <name>Leonardo de Paula</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Barões dos ônibus: dinheiro público, subsídios e imprensa para beneficiar os interesses privados]]></title>
-        <id>https://www.esquerdadiario.com.br/Baroes-dos-onibus-dinheiro-publico-subsidios-imprensa-para-beneficiar-os-interesses-privados</id>
-        <link href="https://www.esquerdadiario.com.br/Baroes-dos-onibus-dinheiro-publico-subsidios-imprensa-para-beneficiar-os-interesses-privados"/>
-        <updated>2026-12-21T14:23:39.000Z</updated>
-        <summary type="html"><![CDATA[A aprovação na Câmara Municipal de Porto Alegre da prorrogação da isenção do ISSQN para as empresas de transporte coletivo até 2031, em 16 de dezembro de 2026, projeto de autoria do governo Melo, com o discurso demagógico de que o benefício fiscal é necessário para garantir a sustentabilidade do sistema nos remete a dois questionamentos: sustentabilidade para quem? Para os empresários que exploram o serviço ou para os trabalhadores e milhares de passageiros que dependem diariamente dos (…)
-18-12-2026
-
-/ Transporte, Sociedade, transporte público poa, Sebastião Melo, Greve dos Transportes, Álvaro Damião]]></summary>
-        <author>
-            <name>Everton Pires, rodoviário do MRT</name>
         </author>
     </entry>
 </feed>
