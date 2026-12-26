@@ -60,6 +60,26 @@
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
         {
+          "id": "6b302ce339c2dd02f2341582",
+          "author": "Adriano Espíndola, de Uberaba (MG)",
+          "description": "Há menos de dois meses, milhões de trabalhadores e jovens foram às ruas numa das maiores mobilizações de massas da nossa história recente para barrar a volta da ultradireita ao governo com Flávio Bolsonaro. Mas a tinta da apura&",
+          "link": "https://opiniaosocialista.com.br/depois-do-voto-o-ataque-lula-prepara-tesouraco-e-vigilancia-fiscal-sobre-a-classe-trabalhadora/",
+          "publishedOn": "2026-12-26T21:14:08.000Z",
+          "wordCount": 1537,
+          "title": "Depois do voto, o ataque: Lula prepara tesouraço e vigilância fiscal sobre a classe trabalhadora",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/Olho-Vigilante-Sobre-a-Rede-Rompida.webp"
+        },
+        {
+          "id": "6b3024da39c2dd02f234155f",
+          "author": "Nalu",
+          "description": "Mês de dezembro é marcado por importantes datas da luta pela acessibilidade e contra o capacitismo",
+          "link": "https://opiniaosocialista.com.br/untitled/",
+          "publishedOn": "2026-12-26T20:37:58.000Z",
+          "wordCount": 1203,
+          "title": "Não queremos só acessibilidade, mas uma sociedade livre de toda forma de capacitismo",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/size/w1200/2026/12/artigo-capacitismo.webp"
+        },
+        {
           "id": "6b2d562d39c2dd02f234152f",
           "author": "Roberto Aguiar",
           "description": "Enquanto isso, o agronegócio bate recordes de exportação e concentra terras e riqueza",
@@ -217,21 +237,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerwide-21.jpg"
-        },
-        {
-          "id": "https://www.intercept.com.br/?p=446158",
-          "author": "Isabella Mota",
-          "description": "Em entrevista ao Intercept Brasil, a jornalista Cristina Fibe reflete sobre as responsabilidades da imprensa a partir do caso João de Deus, discute a instrumentalização dos corpos femininos nas relações de poder e alerta para o avanço da violência entre adolescentes.\nO post Machosfera atrai meninos e ensina ódio contra mulheres apareceu primeiro em Intercept Brasil.",
-          "link": "https://www.intercept.com.br/2026/12/22/machosfera-atrai-meninos-ensina-odio-contra-mulheres/",
-          "publishedOn": "2026-12-22T10:00:00.000Z",
-          "wordCount": null,
-          "title": "Machosfera atrai meninos e ensina ódio contra mulheres",
-          "enclosure": {
-            "url": "https://uploads.intercept.com.br/2026/12/Headerwide-24.jpg",
-            "length": "1",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://uploads.intercept.com.br/2026/12/Headerwide-24.jpg"
         }
       ]
     },
@@ -366,6 +371,36 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238739",
+          "author": "Redação de AND",
+          "description": "Chanceler fala em “tentativa desesperada” de ganhar apoio para um crime contra o povo cubano. Só 17% dos estadunidenses defendem o ataque, e senador do Partido “Democrata” teme que ele vire guerra de guerrilhas.",
+          "link": "https://anovademocracia.com.br/cuba-denuncia-campanha-eua-pela-guerra/",
+          "publishedOn": "2026-12-26T22:05:02.000Z",
+          "wordCount": 7441,
+          "title": "Cuba denuncia campanha do EUA pela guerra, que a maioria dos estadunidenses rejeita",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/G02_capa_estudante_treinamento_Havana_2560x1440-1024x576.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238743",
+          "author": "Editor Executivo",
+          "description": "Milhares ergueram em Shaoshan a bandeira da revolução proletária e exigiram a jornada de oito horas, apesar do regulamento que proíbe, desde 4 de dezembro, faixas e manifestações “sem aprovação”. A data marca também os quatro anos da Liga Comunista Internacional (LCI).",
+          "link": "https://anovademocracia.com.br/juventude-cidade-presidente-mao-133-anos/",
+          "publishedOn": "2026-12-26T22:02:08.000Z",
+          "wordCount": 7854,
+          "title": "‘Rebelar-se é justo!’: juventude lota cidade natal do Presidente Mao em seus 133 anos",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/01_capa_multidao_Shaoshan_25-12-2026-1024x576.jpg"
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238734",
+          "author": "Editor Executivo",
+          "description": "Trabalhadores cubanos avisam que serão “um vespeiro de resistência” se o país for invadido. Em Puerto Padre, município diante do qual o navio passou, a defesa da beira-mar já foi ensaiada e universitários treinaram tiro.",
+          "link": "https://anovademocracia.com.br/navio-militar-eua-costa-cuba-trump-guerra/",
+          "publishedOn": "2026-12-26T21:41:04.000Z",
+          "wordCount": 7624,
+          "title": "Navio militar do EUA passa pela costa de Cuba e Trump põe a ilha no ‘cronograma’ de guerra",
+          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/N01_capa_navio_de_guerra_2560x1440-1024x576.jpg"
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238714",
           "author": "Jaílson de Souza",
           "description": "“We must never forget class struggle,” Chairman Mao Tsetung warned in 1962. In celebrating the 40th anniversary of “reform and opening up,” Xi Jinping lauded Teng Hsiao-ping precisely for having led the Communist Party of China to abandon class struggle as the “key link.”",
@@ -431,7 +466,7 @@
           "description": "Presa política há mais de um ano em Rondônia, a advogada do povo denuncia a guerra decretada pelos latifundiários, que pagam pistoleiros para matar trabalhadores e usam o Poder Judiciário para encarcerar quem luta: “Não poderão nos manter enclausurados para sempre”.",
           "link": "https://anovademocracia.com.br/carta-lenir-revolucao-agraria-latifundio/",
           "publishedOn": "2026-12-25T02:36:34.000Z",
-          "wordCount": 8276,
+          "wordCount": 8271,
           "title": "‘Ocupar terras não é crime, é Direito’: em carta da prisão, Lenir Correia conclama à Revolução Agrária contra o latifúndio",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/06/lenir-correia-coelho.jpg"
         },
@@ -444,36 +479,6 @@
           "wordCount": 7362,
           "title": "Moradores da Vila Municipal resistem a tentativa de despejo da Prefeitura de Carapicuíba",
           "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/carapicuiba-vila-municipal-resistencia-despejo-leilao-02.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238609",
-          "author": "Maria de Melo",
-          "description": "Ao substituir a organização coletiva por uma saída sobrenatural, o fenômeno editorial suaviza a violência do latifúndio e entrega ao leitor urbano uma consciência apaziguada.",
-          "link": "https://anovademocracia.com.br/semifeudal-literatura-campo-torto-arado/",
-          "publishedOn": "2026-12-24T13:33:30.000Z",
-          "wordCount": 8242,
-          "title": "Semifeudalidade, literatura e a rasteira nos povos do campo: o que está por trás de Torto Arado?",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/Quilombola_do_Remanso-1024x683.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238616",
-          "author": "Redação de AND",
-          "description": "Nomes aprovados por Luiz Inácio já propuseram, por escrito, tirar do salário mínimo, dos aposentados, do SUS e das escolas. O número dois da pasta, George Santoro, chefiava a Fazenda de Alagoas quando o estado passou a cobrar 14% dos servidores aposentados.",
-          "link": "https://anovademocracia.com.br/trabuco-equipe-fazenda-economistas-arrocho/",
-          "publishedOn": "2026-12-23T23:01:06.000Z",
-          "wordCount": 8555,
-          "title": "Trabuco monta equipe da Fazenda com economistas que defendem arrocho sobre salário mínimo e aposentadorias",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/int5897-1024x683.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238602",
-          "author": "Redação de AND",
-          "description": "MDB, PSD, União Brasil, PP e Republicanos deram 183 votos para derrubar o veto do governo e mantiveram todas as pastas prometidas. No Orçamento aprovado no mesmo dia, quatro dos ministérios prometidos a eles saíram com R$ 9,8 bilhões a mais do que o governo propôs; a saúde indígena, com R$ 336 milhões a menos.",
-          "link": "https://anovademocracia.com.br/luiz-inacio-ministerios-bilhoes-ao-centrao/",
-          "publishedOn": "2026-12-23T21:34:03.000Z",
-          "wordCount": 8018,
-          "title": "Luiz Inácio dá 11 ministérios e R$ 84 bilhões ao ‘centrão’ que cortou o FGTS dos jovens",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/mdb_renan_filho_jader_filho_isnaldo.jpg"
         }
       ]
     },
@@ -524,7 +529,7 @@
           "description": "Enquanto setores da esquerda disputam a interpretação correta da revolução, a potência popular está desarticulada. A revolução é uma obra coletiva, não uma concessão. Ela precisa alcançar o mundo do trabalho, os territórios, as instituições, as relações sociais e a vida cotidiana\nThe post O que significa ser revolucionário no século XXI? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/movimentoserebeldias/o-que-significa-ser-revolucionario-no-seculo-xxi/",
           "publishedOn": "2026-12-22T22:58:21.000Z",
-          "wordCount": 9252,
+          "wordCount": 9249,
           "title": "O que significa ser revolucionário no século XXI?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/3-4.jpg"
         },
@@ -534,7 +539,7 @@
           "description": "Quando o controle da tecnologia, informação e cadeias produtivas determina o poder das nações, responder às ameaças é insuficiente. Brasil precisa criar condições materiais para transformar conhecimento em desenvolvimento e autonomia política, a partir de um projeto de Estado\nThe post Soberania: A aposta na Engenharia Estratégica appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/tecnologiaemdisputa/soberania-a-aposta-na-engenharia-estrategica/",
           "publishedOn": "2026-12-22T22:46:17.000Z",
-          "wordCount": 5255,
+          "wordCount": 5252,
           "title": "Soberania: A aposta na Engenharia Estratégica",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/4996880848023915822.jpg"
         },
@@ -544,7 +549,7 @@
           "description": "Alertas vermelhos na Amazônia são sintomas do colapso ambiental. Integrar políticas públicas federais e locais é fundamental: urge uma governança territorial que reverta a cultura do improviso, restaure a natureza e enfrente a vulnerabilidade socioambiental\nThe post Por que precisamos de um Novo Regime Climático? appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/terraeantropoceno/por-que-precisamos-de-um-novo-regime-climatico/",
           "publishedOn": "2026-12-22T22:45:10.000Z",
-          "wordCount": 4347,
+          "wordCount": 4350,
           "title": "Por que precisamos de um Novo Regime Climático?",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/photo_4996880848023915794_x.jpg"
         },
@@ -554,7 +559,7 @@
           "description": "Após privatizações, preços dispararam e o setor privado pouco investiu em infraestrutura. Falta de gasodutos afeta a indústria nacional. Frear desmonte exigem rédeas sobre concessionárias, resgate do papel estratégico da Petrobrás e fim da onda de privatização\nThe post Gás natural: Retrato da captura rentista appeared first on Outras Palavras.",
           "link": "https://outraspalavras.net/crise-brasileira/gas-natural-retrato-da-captura-rentista/",
           "publishedOn": "2026-12-22T22:43:58.000Z",
-          "wordCount": 4387,
+          "wordCount": 4384,
           "title": "Gás natural: Retrato da captura rentista",
           "imageUrl": "https://outraspalavras.nyc3.cdn.digitaloceanspaces.com/media/2026/12/gas-natural-processo-producao.jpg"
         },
@@ -601,7 +606,7 @@
           "description": "É hora que as lutas comecem a cobrar tudo que tem sido roubado nesses vinte anos. Por Fogo e Grude",
           "link": "https://passapalavra.info/2026/12/160778/",
           "publishedOn": "2026-12-26T14:19:33.000Z",
-          "wordCount": 6659,
+          "wordCount": 6821,
           "title": "A greve dos rodoviários e os dilemas das lutas no transporte em BH",
           "imageUrl": "https://passapalavra.info/wp-content/uploads/2026/12/BH1.png"
         },
