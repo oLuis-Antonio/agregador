@@ -8,7 +8,7 @@
         {
           "id": "qkEQX3",
           "author": null,
-          "description": "Sessenta e sete anos após a vitória revolucionária de 1959, Cuba permanece como uma das experiências mais importantes da história do socialismo e da luta anti-imperialista na América Latina",
+          "description": "Sessenta e oito anos após a vitória revolucionária de 1959, Cuba permanece como uma das experiências mais importantes da história do socialismo e da luta anti-imperialista na América Latina",
           "link": "https://jornalofuturo.com.br/artigo/qkEQX3-os-68-anos-da-revolucao-cubana-e-os-desafios-da-construcao-socialista",
           "publishedOn": "2026-12-29T03:00:00.000Z",
           "wordCount": 2167,
@@ -42,6 +42,26 @@
       "feedUrl": "https://averdade.org.br/feed/",
       "siteUrl": "https://averdade.org.br/",
       "articles": [
+        {
+          "id": "https://averdade.org.br/?p=63758",
+          "author": "Jesse Lisboa",
+          "description": "Falta de repasses para saúde do Estado suspende coleta de lixo hospitalar em Alagoas e expõe unidades como o Hospital do Idoso a risco sanitário. Redação Alagoas SAÚDE – A crise administrativa e financeira que assola a rede pública de saúde de Alagoas ganhou um contorno alarmante nos bastidores das unidades hospitalares: o acúmulo de […]",
+          "link": "https://averdade.org.br/2026/12/crise-na-saude-de-alagoas-hospitais-enfrentam-acumulo-de-lixo-hospitalar/",
+          "publishedOn": "2026-12-29T15:51:54.000Z",
+          "wordCount": 7451,
+          "title": "Crise na saúde de Alagoas: hospitais enfrentam acúmulo de lixo hospitalar",
+          "imageUrl": "https://averdade.org.br/wp-content/uploads/2021/09/e2e25b52-base-01-thumbnail-para-facebook.png"
+        },
+        {
+          "id": "https://averdade.org.br/?p=63715",
+          "author": "Leonardo de Paula",
+          "description": "As denúncias foram colhidas na porta da fábrica após meses de constância das equipes do Movimento Luta de Classes (MLC) e da Unidade Popular pelo Socialismo (UP) que, desde antes do período eleitoral tem dialogado com a categoria acerca das demissões que ocorreram na fábrica e sobre os abusos que o patrão tem exercido sobre […]",
+          "link": "https://averdade.org.br/2026/12/operarios-da-brasforma-denunciam-demissoes-em-massa/",
+          "publishedOn": "2026-12-29T15:07:40.000Z",
+          "wordCount": 7446,
+          "title": "Operários da Brasforma denúnciam demissões em massa",
+          "imageUrl": "https://averdade.org.br/wp-content/uploads/2021/09/e2e25b52-base-01-thumbnail-para-facebook.png"
+        },
         {
           "id": "https://averdade.org.br/?p=63749",
           "author": "Leonardo de Paula",
@@ -109,6 +129,16 @@
       "feedUrl": "https://www.opiniaosocialista.com.br/feed",
       "siteUrl": "https://opiniaosocialista.com.br/",
       "articles": [
+        {
+          "id": "6b3425c339c2dd02f23415ce",
+          "author": "Redação",
+          "description": "O Brasil, pelo peso que tem na região, tem o dever de organizar uma unidade latino-americana contra o avanço de Trump",
+          "link": "https://opiniaosocialista.com.br/cuba-lula-e-preciso-ir-alem-das-palavras/",
+          "publishedOn": "2026-12-29T21:36:58.000Z",
+          "wordCount": 1594,
+          "title": "Cuba: Lula, é preciso ir além das palavras",
+          "imageUrl": "https://opiniaosocialista.com.br/content/images/2026/12/img_0379.jpg_1.webp"
+        },
         {
           "id": "6b32b79e39c2dd02f23415ac",
           "author": "LIT-QI",
@@ -244,6 +274,36 @@
       "siteUrl": "https://www.intercept.com.br/",
       "articles": [
         {
+          "id": "https://www.intercept.com.br/?p=446174",
+          "author": "Isabella Mota",
+          "description": "Fotos e vídeos que envolvam crianças e adolescentes vítimas de sexualização devem ser denunciados simultaneamente às plataformas e à polícia. \nO post Saiba como denunciar imagens de abuso sexual infantil em ambientes digitais apareceu primeiro em Intercept Brasil.",
+          "link": "https://www.intercept.com.br/2026/12/29/denunciar-imagens-abuso-infantil/",
+          "publishedOn": "2026-12-29T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Saiba como denunciar imagens de abuso sexual infantil em ambientes digitais",
+          "enclosure": {
+            "url": "https://uploads.intercept.com.br/2026/12/headerwidemeta1.png",
+            "length": "1",
+            "type": "image/png"
+          },
+          "imageUrl": "https://uploads.intercept.com.br/2026/12/headerwidemeta1.png"
+        },
+        {
+          "id": "https://www.intercept.com.br/?p=446212",
+          "author": "Maurício Moraes",
+          "description": "Algoritmo de plataforma da Meta recomenda conteúdos controversos de adultização sem que as pessoas procurem por isso; usuários queixam-se de que denunciar posts não resolve o problema.\nO post Instagram ignora denúncias de usuários e mantém no ar cenas de sexualização de crianças e adolescentes apareceu primeiro em Intercept Brasil.",
+          "link": "https://www.intercept.com.br/2026/12/29/instagram-ignora-denuncias-cenas-sexualizacao-criancas-adolescentes/",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Instagram ignora denúncias de usuários e mantém no ar cenas de sexualização de crianças e adolescentes",
+          "enclosure": {
+            "url": "https://uploads.intercept.com.br/2026/12/headerwidemeta2.png",
+            "length": "1",
+            "type": "image/png"
+          },
+          "imageUrl": "https://uploads.intercept.com.br/2026/12/headerwidemeta2.png"
+        },
+        {
           "id": "https://www.intercept.com.br/?p=446163",
           "author": "Isabella Mota",
           "description": "O cientista político Miguel Lago defende a criação de um ministério que possa proteger, devolver e promover o tempo livre de qualidade para os cidadãos brasileiros, uma iniciativa que poderia unir inimigos no campo político fragmentado do Brasil.\nO post ENTREVISTA: O Brasil precisa de um Ministério do Tempo Livre apareceu primeiro em Intercept Brasil.",
@@ -271,6 +331,16 @@
       "feedUrl": "https://revistaopera.operamundi.uol.com.br/feed/",
       "siteUrl": "https://revistaopera.operamundi.uol.com.br",
       "articles": [
+        {
+          "id": "https://revistaopera.operamundi.uol.com.br/?p=75149",
+          "author": "Frei Betto",
+          "description": "uba é minha segunda pátria de coração. Quis Deus que seus desígnios me irmanassem à pequena e heroica ilha do Caribe. Em meus 13 anos, quando a fé cristã, respaldada pela filosofia de Emmanuel Mounier, despertou em mim a consciência crítica e, logo, o hegelianismo do padre Henrique Vaz me levou ao interesse por Marx, […]",
+          "link": "https://revistaopera.operamundi.uol.com.br/2026/12/29/frei-betto-cuba-agredida/",
+          "publishedOn": "2026-12-29T19:33:33.000Z",
+          "wordCount": 3535,
+          "title": "Frei Betto: Cuba agredida",
+          "imageUrl": "https://revistaopera.operamundi.uol.com.br/wp-content/uploads/2026/02/cuba-1.webp"
+        },
         {
           "id": "https://revistaopera.operamundi.uol.com.br/?p=75142",
           "author": "Pedro Marin",
@@ -309,104 +379,104 @@
       "siteUrl": "https://operamundi.uol.com.br/",
       "articles": [
         {
-          "id": "https://operamundi.uol.com.br/?p=275498",
-          "author": "Rocio Paik",
-          "description": "Representantes de organizações de solidariedade internacional, movimentos populares e ativistas sul-coreanos se reuniram nesta terça-feira (29/12) em frente à embaixada dos Estados Unidos em Seul para condenar a ação militar conduzida pelo presidente norte-americano Donald Trump contra Cuba. Os participantes, que incluíam especialistas no direito internacional, classificaram a ofensiva como uma “ato de agressão imperialista” […]\nO post Ativistas em Seul condenam ‘agressões imperialistas’ dos EUA contra Cuba e criticam ONU apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/ativistas-em-seul-condenam-agressoes-imperialistas-dos-eua-contra-cuba-e-criticam-sistema-da-onu/",
-          "publishedOn": "2026-12-29T11:17:23.000Z",
-          "wordCount": 4600,
-          "title": "Ativistas em Seul condenam ‘agressões imperialistas’ dos EUA contra Cuba e criticam ONU",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-29-at-07.55.32.jpeg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275494",
-          "author": "Rocio Paik",
-          "description": "A Academia Brasileira de Ciências (ABC) e a Sociedade Brasileira para o Progresso da Ciência (SBPC) repudiaram nesta segunda-feira (28/12), em nota conjunta, o bombardeio dos Estados Unidos à Cuba, ocorrido na última noite. “A ação constitui flagrante violação do direito internacional e da Carta das Nações Unidas, cujo Artigo 2º, parágrafo 4º, proíbe a […]\nO post Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/ataque-dos-eua-agrava-danos-a-saude-publica-de-cuba-alertam-entidades/",
-          "publishedOn": "2026-12-29T06:00:51.000Z",
-          "wordCount": 4019,
-          "title": "Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/fotos-publicas_01a2bc2b-444f-764b-9c2a-b5a199b8182a_presidente-trump-anuncia-ataque-militar-dos-eua-contra-cuba_original-e1798512264781.png"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275481",
-          "author": "Rocio Paik",
-          "description": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28/12), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba. “A comunidade internacional tem o dever de pôr fim a esse […]\nO post Embaixador apela para países deterem ‘genocídio’ promovido por Trump em Cuba apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/embaixador-apela-para-paises-deterem-genocidio-promovido-por-trump-em-cuba/",
-          "publishedOn": "2026-12-29T05:00:04.000Z",
-          "wordCount": 4447,
-          "title": "Embaixador apela para países deterem ‘genocídio’ promovido por Trump em Cuba",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/0d7a6776.jpg-4.webp"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275491",
-          "author": "Rocio Paik",
-          "description": "A reunião dos países que compõem o Escudo das Américas vai ser um espaço para o presidente dos Estados Unidos, Donald Trump, tentar legitimar o ataque realizado contra Cuba nesta segunda-feira (28/12). O encontro ocorre nesta terça-feira (29/12), no início da noite, em Mar-a-Lago, resort que pertence ao próprio Trump . Na avaliação do historiador […]\nO post Trump vai tentar legitimar ataque a Cuba com apoio da ‘criadagem’ do Escudo das Américas, aponta analista apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/trump-vai-tentar-legitimar-ataque-a-cuba-com-apoio-da-criadagem-do-escudo-das-americas-aponta-analista/",
-          "publishedOn": "2026-12-29T04:00:32.000Z",
-          "wordCount": 4043,
-          "title": "Trump vai tentar legitimar ataque a Cuba com apoio da ‘criadagem’ do Escudo das Américas, aponta analista",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/leaders_on_the_shield_of_the_americas_summit_2026.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275488",
-          "author": "Rocio Paik",
-          "description": "O número de palestinos mortos na Faixa de Gaza em decorrência de ataques israelenses desde o início da veiculação do genocídio promovido pelo regime sionista no território, em 7 de outubro de 2023, chegou a 75 mil nesta segunda-feira (28/12). A informação é do Ministério da Saúde da Palestina que confirmou a marca aoór a […]\nO post Número de palestinos mortos por Israel em Gaza alcança 75 mil desde outubro de 2023 apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/israel-x-palestina/numero-de-palestinos-mortos-por-israel-em-gaza-alcanca-75-mil/",
-          "publishedOn": "2026-12-29T02:50:40.000Z",
-          "wordCount": 3875,
-          "title": "Número de palestinos mortos por Israel em Gaza alcança 75 mil desde outubro de 2023",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/images_of_war_23-25_from_gaza_by_jaber_badwen_img_6185-1.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275485",
-          "author": "Rocio Paik",
-          "description": "Em comunicado conjunto publicado na noite de segunda-feira (28/12), os governos de Brasil, México e Canadá expressaram “profunda preocupação” com relação à situação em Cuba após a agressão militar conduzida pelos Estados Unidos de Donald Trump na ilha. As três nações defenderam o respeito à soberania, à integridade territorial e à autodeterminação da ilha caribenha, […]\nO post Brasil, México e Canadá lançam nota conjunta exigindo fim de ações militares de Trump apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/brasil-mexico-e-canada-lancam-nota-conjunta-exigindo-fim-de-acoes-militares-dos-eua-em-cuba/",
-          "publishedOn": "2026-12-29T01:50:41.000Z",
-          "wordCount": 4339,
-          "title": "Brasil, México e Canadá lançam nota conjunta exigindo fim de ações militares de Trump",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/sheinbaum_lula_carney_g20_3_15122026.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275477",
-          "author": "Rocio Paik",
-          "description": "O presidente brasileiro Luiz Inácio Lula da Silva considerou “inaceitáveis” as ações militares promovidas pelos Estados Unidos de Donald Trump contra Cuba em uma carta aberta aos países membros permanentes do Conselho de Segurança das Nações Unidas (ONU), O documento foi publicado na noite desta segunda-feira (28/12). No texto, o mandatário destacou que as operações […]\nO post Em carta ao Conselho de Segurança da ONU, Lula condena agressões ‘inaceitáveis’ dos EUA a Cuba e cobra medidas urgentes apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/em-carta-a-onu-lula-cobra-medidas-urgentes-do-conselho-de-seguranca-sobre-eua/",
-          "publishedOn": "2026-12-29T01:03:21.000Z",
-          "wordCount": 4164,
-          "title": "Em carta ao Conselho de Segurança da ONU, Lula condena agressões ‘inaceitáveis’ dos EUA a Cuba e cobra medidas urgentes",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/55710441324_7675165a52_k-1.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275474",
-          "author": "Rocio Paik",
-          "description": "Centenas de milhares de cubanos, entre jovens, estudantes, trabalhadores, artistas e combatentes das Forças Armadas Revolucionárias (FAR), marcharam nesta segunda-feira (28/12) pelo histórico Tribune Anti-Imperialista José Martí, em Havana, em protesto contra a agressão militar conduzida pelos Estados Unidos de Donald Trump na ilha. Liderada pelo presidente de Cuba, Miguel Díaz-Canel Bermúdez, a manifestação foi […]\nO post ‘Somos um povo resiliente’: centenas de milhares em Cuba marcham em protesto contra agressão dos EUA apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/somos-um-povo-resiliente-centenas-de-milhares-em-cuba-marcham-em-protesto-contra-agressao-dos-eua/",
-          "publishedOn": "2026-12-29T00:31:51.000Z",
-          "wordCount": 4503,
-          "title": "‘Somos um povo resiliente’: centenas de milhares em Cuba marcham em protesto contra agressão dos EUA",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/cuba-marcha-antimperialista-ataque-eeuu.jpg"
-        },
-        {
-          "id": "https://operamundi.uol.com.br/?p=275455",
+          "id": "https://operamundi.uol.com.br/?p=275570",
           "author": "Raissa Neves",
-          "description": "O presidente de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28/12) que os Estados Unidos buscam “exterminar” o país e declarou que a ilha não pretende atacar Washington, mas não abrirá mão do direito de se defender diante das ameaças americanas. “Cuba nunca atacará os Estados Unidos nem qualquer outra nação, mas jamais abriremos mão do […]\nO post Díaz-Canel acusa EUA de promover genocídio aos cubanos e tentar exterminar a ilha caribenha apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/diaz-canel-acusa-eua-de-promover-genocidio-aos-cubanos-e-tentar-exterminar-a-ilha-caribenha/",
-          "publishedOn": "2026-12-28T21:02:53.000Z",
-          "wordCount": 4174,
-          "title": "Díaz-Canel acusa EUA de promover genocídio aos cubanos e tentar exterminar a ilha caribenha",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/clipboard_12-28-2026_01.jpg"
+          "description": "O ataque militar dos Estados Unidos contra Cuba, realizado na madrugada de segunda-feira (28/12), foi tema de uma edição especial do programa Os Altmans, apresentado por Tom Altman, em conjunto com o jornalista e fundador de Opera Mundi, Breno Altman, que analisou os bastidores do ataque militar ordenado pelo presidente dos Estados Unidos, Donald Trump, desmontou […]\nO post ‘Não há solução militar fácil para os EUA em Cuba’, diz Breno Altman apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/nao-ha-solucao-militar-facil-para-os-eua-em-cuba-diz-breno-altman/",
+          "publishedOn": "2026-12-29T21:52:18.000Z",
+          "wordCount": 4476,
+          "title": "‘Não há solução militar fácil para os EUA em Cuba’, diz Breno Altman",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-29-184540.png"
         },
         {
-          "id": "https://operamundi.uol.com.br/?p=275456",
+          "id": "https://operamundi.uol.com.br/?p=275566",
           "author": "Victor Farinelli",
-          "description": "Milhares de manifestantes em 17 estados brasileiros vão às ruas nesta segunda-feira (28/12), até às 19h, para participar de atos contra os bombardeios dos Estados Unidos a Cuba. Em Brasília, o protesto ocorre em frente à Embaixada cubana, com a presença do embaixador Victor Manuel Cairo Palomo e é organizado pela Liga Anti Imperialista, pelo […]\nO post Manifestações em 17 estados brasileiros condenam ataque dos EUA: ‘Cuba sim, ianques não’ apareceu primeiro em Opera Mundi.",
-          "link": "https://operamundi.uol.com.br/america-latina/manifestacoes-em-17-estados-brasileiros-condenam-ataque-dos-eua-cuba-sim-ianques-nao/",
-          "publishedOn": "2026-12-28T20:27:34.000Z",
-          "wordCount": 4532,
-          "title": "Manifestações em 17 estados brasileiros condenam ataque dos EUA: ‘Cuba sim, ianques não’",
-          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/atos-2.jpg"
+          "description": "O Ministério da Agricultura e Pecuária do Brasil anunciou, em nota publicada nesta terça-feira (29/12), que o país iniciará o processo para aplicar a Lei de Reciprocidade Econômica (Lei nº 15.122/2025) contra produtos da União Europeia. Segundo o comunicado, assinado em conjunto com o Ministério das Relações Exteriores, a medida será adotada em resposta às […]\nO post Brasil inicia processo para aplicar Lei de Reciprocidade contra UE apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/brasil/brasil-inicia-processo-para-aplicar-lei-de-reciprocidade-contra-ue/",
+          "publishedOn": "2026-12-29T21:07:47.000Z",
+          "wordCount": 3838,
+          "title": "Brasil inicia processo para aplicar Lei de Reciprocidade contra UE",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/ampaa.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275562",
+          "author": "Raissa Neves",
+          "description": "O presidente da Rússia, Vladimir Putin, conversou por telefone com o presidente de Cuba, Miguel Díaz-Canel Bermúdez, nesta terça-feira (29/12), após o recente ataque dos EUA contra Havana, realizado na última segunda-feira (28/12). Em comunicado divulgado pelo serviço de imprensa do Kremlin, o líder russo manifestou “uma avaliação crítica” sobre o ataque estadunidense contra Cuba, […]\nO post Putin conversa por telefone com presidente de Cuba e condena ofensiva dos EUA apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/putin-conversa-por-telefone-com-presidente-de-cuba-e-condena-ofensiva-dos-eua/",
+          "publishedOn": "2026-12-29T20:10:48.000Z",
+          "wordCount": 4029,
+          "title": "Putin conversa por telefone com presidente de Cuba e condena ofensiva dos EUA",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/afp2025050744ul682v2highresrussiacubadiplomacy-f0d5064d-1536x1021-1.webp"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275556",
+          "author": "Raissa Neves",
+          "description": "Não podemos permitir que bombardear um país latino-americano se torne apenas mais uma notícia. Não podemos nos acostumar com o fato de que os Estados Unidos decidam unilateralmente quais governos devem permanecer no poder, quais povos podem ser castigados e quais países constituem uma ameaça à sua segurança. O ataque militar contra Cuba merece nosso […]\nO post A impunidade também bombardeia apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/a-impunidade-tambem-bombardeia/",
+          "publishedOn": "2026-12-29T19:33:34.000Z",
+          "wordCount": 5000,
+          "title": "A impunidade também bombardeia",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/miguel_diaz-canel_in_the_russian_state_duma_2022-11-22_04.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275549",
+          "author": "Raissa Neves",
+          "description": "O embaixador do Brasil na Organização das Nações Unidas (ONU), Sérgio Danese, repudiou nesta terça-feira (29/12) o ataque militar dos Estados Unidos contra Cuba e afirmou que a justificativa apresentada por Washington para a agressão parece ser, “para dizer o mínimo, uma ficção”. Em discurso no Conselho de Segurança da ONU, o representante brasileiro classificou […]\nO post Brasil classifica justificativa dos EUA para ataque a Cuba como ‘ficção’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/brasil-classifica-justificativa-dos-eua-para-ataque-a-cuba-como-ficcao/",
+          "publishedOn": "2026-12-29T19:24:06.000Z",
+          "wordCount": 4474,
+          "title": "Brasil classifica justificativa dos EUA para ataque a Cuba como ‘ficção’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/medium_sergio_danese_onu_2d50439393.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275543",
+          "author": "Victor Farinelli",
+          "description": "Las cenizas de mi padre fueron arrojadas en el Malecón habanero, hace diez años. Max Altman falleció el 19 de diciembre de 2016, pasados 24 días de la muerte de Fidel. Sus restos mortales fueron lanzados hacia aquel largo muro donde se sienta La Habana al caer de la tarde para platicar con el mar. […]\nO post Mi padre vive en La Habana apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/mi-padre-vive-en-la-habana/",
+          "publishedOn": "2026-12-29T18:39:42.000Z",
+          "wordCount": 4396,
+          "title": "Mi padre vive en La Habana",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1cuba.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275538",
+          "author": "Raissa Neves",
+          "description": "“Cuba não representa uma ameaça aos Estados Unidos nem a qualquer outro país”, afirmou o embaixador cubano nas Nações Unidas, Ernesto Soberón Guzmán, durante reunião de emergência do Conselho de Segurança da ONU, nesta terça-feira (29/12). O diplomata condenou a ofensiva militar norte-americana contra a ilha e acusou o governo de Donald Trump de tentar […]\nO post Cuba critica Trump na ONU: ‘busca mudança de regime que nunca ocorrerá’ apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/cuba-critica-trump-na-onu-busca-mudanca-de-regime-que-nunca-ocorrera/",
+          "publishedOn": "2026-12-29T18:19:44.000Z",
+          "wordCount": 4939,
+          "title": "Cuba critica Trump na ONU: ‘busca mudança de regime que nunca ocorrerá’",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/captura-de-tela-2026-12-29-150940.png"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275526",
+          "author": "Raissa Neves",
+          "description": "A ofensiva militar dos Estados Unidos contra Cuba provocou duras críticas de China e Rússia durante a reunião emergencial do Conselho de Segurança da Organização das Nações Unidas (ONU), realizada nesta terça-feira (29/12). Os representantes dos dois países defenderam a interrupção das operações militares, a retomada das negociações entre Washington e Havana e o levantamento […]\nO post Na ONU, China e Rússia condenam ataque dos EUA e cobram fim do bloqueio a Cuba apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/america-latina/na-onu-china-e-russia-condenam-ataque-dos-eua-e-cobram-fim-do-bloqueio-a-cuba/",
+          "publishedOn": "2026-12-29T17:00:23.000Z",
+          "wordCount": 6150,
+          "title": "Na ONU, China e Rússia condenam ataque dos EUA e cobram fim do bloqueio a Cuba",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/hat1gvvwuaa-opr.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275524",
+          "author": "Victor Farinelli",
+          "description": "As cinzas de meu pai foram depositadas no Malecón. Max Altman morreu em 19 de dezembro de 2016, vinte e quatro dias depois de Fidel. Seus restos mortais foram entregues àquele muro comprido onde Havana se senta, ao cair da tarde, para conversar com o mar. Meu avô Wolf veio de Varsóvia, que os nazistas […]\nO post Meu pai mora em Havana apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/opiniao/meu-pai-mora-em-havana/",
+          "publishedOn": "2026-12-29T16:54:15.000Z",
+          "wordCount": 4188,
+          "title": "Meu pai mora em Havana",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/12/1cuba.jpg"
+        },
+        {
+          "id": "https://operamundi.uol.com.br/?p=275522",
+          "author": "Victor Farinelli",
+          "description": "O governo da Eslováquia publicou nesta terça-feira (29/12) um comunicado questionando a postura da União Europeia diante do ataque lançado pelos Estados Unidos contra Cuba, no dia anterior. A declaração tinha como objetivo explicar porque o país foi o único dos 27 membros que não assinou a declaração conjunta do bloco em repúdio às ações […]\nO post UE enfrenta questionamento interno por postura sobre agressão dos EUA a Cuba apareceu primeiro em Opera Mundi.",
+          "link": "https://operamundi.uol.com.br/europa/ue-enfrenta-questionamento-interno-por-postura-sobre-agressao-dos-eua-a-cuba/",
+          "publishedOn": "2026-12-29T16:06:47.000Z",
+          "wordCount": 3888,
+          "title": "UE enfrenta questionamento interno por postura sobre agressão dos EUA a Cuba",
+          "imageUrl": "https://operamundi.uol.com.br/wp-content/uploads/2026/10/huhu3bhwkae3nwy.jpg"
         }
       ]
     },
@@ -422,14 +492,59 @@
       "siteUrl": "https://anovademocracia.com.br",
       "articles": [
         {
+          "id": "https://anovademocracia.com.br/?p=238974",
+          "author": "Redação de AND",
+          "description": "“Era necessário às vezes passar fome, mas jamais pegar no que é alheio”, aprendeu da mãe o advogado condenado com eles por “furto”. Já os 26 donos das cercas ilegais em Arari são conhecidos do governo do Maranhão há oito anos.",
+          "link": "https://anovademocracia.com.br/camponeses-arari-derrubam-condenacao-campos/",
+          "publishedOn": "2026-12-29T20:16:00.000Z",
+          "wordCount": null,
+          "title": "Camponeses de Arari (MA) derrubam condenação por tirar búfalos dos campos",
+          "imageUrl": null
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238958",
+          "author": "Redação de AND",
+          "description": "“Hoje eu vou dormir sossegado”, diz morador de povoado que pistoleiros incendiaram em 2022. Sem a terra, os herdeiros da “Fazenda Nazaré” ainda guardam no cartório um papel de 11.588 hectares, com 11 comunidades dentro.",
+          "link": "https://anovademocracia.com.br/camponeses-repartem-terra-quintino-lira-ma/",
+          "publishedOn": "2026-12-29T17:58:29.000Z",
+          "wordCount": null,
+          "title": "Camponeses repartem a terra e preparam festa no Acampamento Quintino Lira, no Maranhão",
+          "imageUrl": null
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238950",
+          "author": "Redação de AND",
+          "description": "Após dez dias de paralisações, rodoviários de Belo Horizonte conquistam reajuste de 5,6% e aumento de R$ 200 no vale-alimentação.",
+          "link": "https://anovademocracia.com.br/rodoviarios-belo-horizonte-greve-reajuste/",
+          "publishedOn": "2026-12-29T16:16:19.000Z",
+          "wordCount": null,
+          "title": "MG: Rodoviários de Belo Horizonte pressionam empresas com greve e conquistam reajuste",
+          "imageUrl": null
+        },
+        {
+          "id": "https://anovademocracia.com.br/?p=238940",
+          "author": "Giovanna Maria",
+          "description": "Em João Pessoa, ativistas de AND vendem 20 exemplares do jornal, discutem o possível aumento da passagem de ônibus e divulgam a Liga Anti-imperialista.",
+          "link": "https://anovademocracia.com.br/brigada-and-terminal-lagoa-joao-pessoa/",
+          "publishedOn": "2026-12-29T14:50:46.000Z",
+          "wordCount": null,
+          "title": "PB: Ativistas de AND realizam brigada no Terminal da Lagoa, em João Pessoa",
+          "imageUrl": null
+        },
+        {
           "id": "https://anovademocracia.com.br/?p=238928",
           "author": "Redação de AND",
           "description": "Horas depois das bombas em Havana, embaixador afirma que está em jogo “a própria nação cubana”, cubanos residentes no Brasil exigem o fim da agressão e Thiago Ávila convoca a redobrar a solidariedade.",
           "link": "https://anovademocracia.com.br/ato-embaixada-cuba-nao-tememos-a-guerra/",
           "publishedOn": "2026-12-29T11:00:00.000Z",
-          "wordCount": 7320,
+          "wordCount": null,
           "title": "Ato na embaixada de Cuba anuncia novas flotilhas: ‘Amamos a paz, mas não tememos a guerra’",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-ato-embaixada-de-cuba-brasilia-1024x576.jpg"
+          "enclosure": {
+            "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/video-ato-embaixada-de-cuba-ampliado.mp4",
+            "length": "48778318",
+            "type": "video/mp4"
+          },
+          "imageUrl": null
         },
         {
           "id": "https://anovademocracia.com.br/?p=238919",
@@ -437,9 +552,9 @@
           "description": "Declaração convoca protestos em frente às embaixadas ianques, denuncia a grande burguesia e os latifundiários “colaboradores do imperialismo” e rejeita o alinhamento a qualquer outra potência.",
           "link": "https://anovademocracia.com.br/povo-cubano-liga-anti-imperialista-mundo/",
           "publishedOn": "2026-12-29T10:00:00.000Z",
-          "wordCount": 7728,
+          "wordCount": null,
           "title": "‘O povo cubano não está só!’: Liga Anti-imperialista chama o mundo à luta contra o EUA",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-liga-anti-imperialista-cuba-1024x576.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://anovademocracia.com.br/?p=238897",
@@ -447,9 +562,9 @@
           "description": "Da Grécia ao México, manifestantes foram às embaixadas do EUA poucas horas depois do ataque; na Índia, a polícia arrastou estudantes, e na Colômbia a tropa de choque investiu contra o ato.",
           "link": "https://anovademocracia.com.br/cuba-milhares-protestam-pelo-mundo-havana/",
           "publishedOn": "2026-12-28T23:42:27.000Z",
-          "wordCount": 7597,
+          "wordCount": null,
           "title": "‘Tirem as mãos de Cuba!’: milhares protestam pelo mundo contra bombardeio de Havana",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-protesto-cuba-atenas.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://anovademocracia.com.br/?p=238872",
@@ -457,14 +572,14 @@
           "description": "Manifestantes queimaram as bandeiras do EUA e de ‘Israel’ horas depois do ataque a Havana; embaixada cubana no Brasil reafirma que “aqui ninguém se rende”.",
           "link": "https://anovademocracia.com.br/ato-embaixada-eua-brasilia-bombardeio-cuba/",
           "publishedOn": "2026-12-28T23:39:47.000Z",
-          "wordCount": 8276,
+          "wordCount": null,
           "title": "Ato na embaixada do EUA em Brasília denuncia bombardeio contra Cuba",
           "enclosure": {
             "url": "https://anovademocracia.com.br/wp-content/uploads/2026/12/video-ato-cuba-brasilia.mp4",
             "length": "38955196",
             "type": "video/mp4"
           },
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/capa-ato-cuba-brasilia.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://anovademocracia.com.br/?p=238857",
@@ -472,9 +587,9 @@
           "description": "Em entrevista ao AND, o professor Marcos Pedlowski liga a onda de calor e suas mortes à exploração do trabalho, ao imperialismo, ao latifúndio e ao “ajuste fiscal”. Com 1.940 municípios sob aviso de “grande perigo”, o plano do governo contra o calor deixa metade das metas para 2035 ou 2036.",
           "link": "https://anovademocracia.com.br/risco-morrer-calor-posicao-classe-geografo/",
           "publishedOn": "2026-12-28T23:05:55.000Z",
-          "wordCount": 9734,
+          "wordCount": null,
           "title": "Risco de morrer no calor é ‘determinado pela posição de classe’, afirma geógrafo",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/01_capa_sombrinha_presidente_vargas_1920x1080.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://anovademocracia.com.br/?p=238839",
@@ -482,49 +597,9 @@
           "description": "Parte do forro caiu sobre a cama de um casal e estilhaços atingiram casas de Casablanca. “Que me matem, mas que não aconteça nada com eles”, pediu uma mãe, abraçada aos dois filhos.",
           "link": "https://anovademocracia.com.br/bombas-moradores-eua-bombardeou-havana/",
           "publishedOn": "2026-12-28T21:31:10.000Z",
-          "wordCount": 7243,
+          "wordCount": null,
           "title": "‘As bombas não têm nome’: moradores contam a madrugada em que o EUA bombardeou Havana",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/D01_capa_Casablanca_estilhaco_AFP.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238835",
-          "author": "Redação de AND",
-          "description": "Nos escombros do estaleiro, jornal cubano só encontrou “concreto velho” e poeira. Contas recém-abertas em um site de apostas lucraram com o bombardeio.",
-          "link": "https://anovademocracia.com.br/trump-nao-tinha-prova-de-ataque-cubano/",
-          "publishedOn": "2026-12-28T21:24:01.000Z",
-          "wordCount": 7173,
-          "title": "Trump admite que não tinha prova de ataque cubano e ameaça: ‘Fase 1 não é o fim’",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/E01_capa_escombros_estaleiro_AFP.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238817",
-          "author": "Redação de AND",
-          "description": "No Rio de Janeiro, a Liga Anti-imperialista convoca para a Cinelândia, às 15h de 29 de dezembro. Em Brasília, manifestantes queimaram a bandeira ianque em frente à embaixada do EUA.",
-          "link": "https://anovademocracia.com.br/fora-ianques-atos-em-defesa-de-cuba-brasil/",
-          "publishedOn": "2026-12-28T21:08:37.000Z",
-          "wordCount": 7472,
-          "title": "‘Fora ianques da América Latina!’: confira os atos em defesa de Cuba por todo o Brasil",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/protesto-cuba-mc_abr_28122026-9-1024x683.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238812",
-          "author": "Giovanna Maria",
-          "description": "Moradores da Cidade de Deus protestam pela morte de Daniel dos Santos, de 16 anos. A família acusa um policial militar de ter efetuado o disparo.",
-          "link": "https://anovademocracia.com.br/cidade-de-deus-justica-daniel-dos-santos/",
-          "publishedOn": "2026-12-28T20:16:41.000Z",
-          "wordCount": 7437,
-          "title": "‘Meu filho era uma criança, que só estava brincando, em época de Natal’: moradores da Cidade de Deus protestam pela morte do jovem Daniel dos Santos",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/cidade-de-deus-justica-daniel-dos-santos-01.jpg"
-        },
-        {
-          "id": "https://anovademocracia.com.br/?p=238804",
-          "author": "Redação de AND",
-          "description": "Chanceler anunciou prazo para a saída dos diplomatas ianques e desmentiu conversas com Washington. Pela televisão, Díaz-Canel denunciou que o EUA sente “uma vontade de extermínio do povo cubano”.",
-          "link": "https://anovademocracia.com.br/cuba-rompe-relacoes-com-eua-combaterao-aqui/",
-          "publishedOn": "2026-12-28T19:59:44.000Z",
-          "wordCount": 7182,
-          "title": "Cuba rompe relações com o EUA; Raúl Castro e Díaz-Canel ‘seguirão aqui, combaterão aqui’",
-          "imageUrl": "https://anovademocracia.com.br/wp-content/uploads/2026/12/B01_capa_ruptura_chanceler_AFP.jpg"
+          "imageUrl": null
         }
       ]
     },
@@ -599,7 +674,7 @@
           "description": "Marco Gonsales, no texto de hoje, analisa o fenômeno da uberização do trabalho, os movimentos de trabalhadores e sua relação com a luta de classes.",
           "link": "https://blogdaboitempo.com.br/2026/12/27/uberizacao-do-trabalho-a-condicao-proletaria/",
           "publishedOn": "2026-12-27T13:00:00.000Z",
-          "wordCount": 8311,
+          "wordCount": 8316,
           "title": "Uberização do trabalho: a condição proletária",
           "imageUrl": "https://i0.wp.com/blogdaboitempo.com.br/wp-content/uploads/2026/12/d6a0408.webp?fit=1024%2C768&ssl=1"
         },
